@@ -1,9 +1,110 @@
 {
-  "checkedSources": "Prüfstand 29.11.2026: BVS QE2nVD 2026/2028 einschließlich jahrgangsspezifischer zeitlicher Gliederung, Übersicht der Leistungsnachweise, Stoffgliederungsplan (Stand Juli 2026) und Hilfsmittelbestimmung; Verkündungsplattform BayMBl. bis Nr. 507 vom 25.11.2026 und GVBl. bis S. 698 vom 16.11.2026; Bayern.Recht; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 47/48 vom 27.11.2026 und öffentliche Ausbildungsinformationen; Regierungsamtsblatt Schwaben Nr. 20 vom 10.11.2026 tatsächlich geprüft. Seit dem letzten tatsächlich verifizierten Prüftag 28.11.2026 keine neue einschlägige Änderung. Die sechs am 28.11.2026 aufgenommenen Augsburger Themenblöcke bleiben unverändert gültig.",
+  "updatedAt": "2026-11-30T06:20:00+01:00",
+  "checkedSources": "Prüfstand 30.11.2026: BVS QE2nVD 2026/2028 einschließlich jahrgangsspezifischer zeitlicher Gliederung, Übersicht der Leistungsnachweise, Stoffgliederungsplan (Stand Juli 2026) und Hilfsmittelbestimmung; Verkündungsplattform BayMBl. bis Nr. 507 vom 25.11.2026 und GVBl. bis S. 720, Ausgabe 22 vom 30.11.2026; Bayern.Recht; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 47/48 vom 27.11.2026 und öffentliche Ausbildungsinformationen; Regierungsamtsblatt Schwaben Nr. 20 vom 10.11.2026 tatsächlich geprüft. Seit dem letzten tatsächlich verifizierten Prüftag 29.11.2026 wurden sechs neue einschlägige Themenblöcke aus GVBl. 2026/22 aufgenommen: BayBG Art. 19, BayEbFöG, BayKlimaG, BBiGHwOV, BaySchFG und AVBaySchFG.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
+      "id": "latest",
+      "label": "Neueste Gesetzesänderungen",
+      "intro": "Amtlicher Prüfstand 30.11.2026: Sechs neue einschlägige Themenblöcke aus GVBl. 2026/22 wurden mit Inkrafttreten, Rückwirkung und Verwaltungsauswirkungen aufgenommen.",
       "changes": [
+        {
+          "title": "Geheilte Krebserkrankung darf gesundheitliche Eignung nicht ausschließen",
+          "kind": "Gesetz · Beamtenrecht",
+          "reference": "GVBl. 2026 S. 709, § 2 – Art. 19 Abs. 1 BayBG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Art. 19 Abs. 1 BayBG erhält den ausdrücklichen Satz, dass der Befund oder die Angabe einer vollständig geheilten Krebserkrankung der Feststellung der gesundheitlichen Eignung nicht entgegenstehen.",
+          "administrationImpact": "Ernennungsbehörden und Personalstellen müssen Eignungsprüfungen, Selbstauskünfte und amtsärztliche Bewertungsmaßstäbe ab 2027 anpassen. Für Anwärter stärkt die Norm die Chancengleichheit bei vollständig geheilter Krebserkrankung.",
+          "checkpoints": [
+            "Personal- und Einstellungsleitfäden bis 01.01.2027 anpassen",
+            "Amtsärztliche Aufträge und Selbstauskünfte auf den neuen Satz prüfen",
+            "Entscheidungen weiterhin individuell dokumentieren; die Regel betrifft vollständig geheilte Erkrankungen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-709/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBG-19"
+        },
+        {
+          "title": "Erwachsenenbildungsförderung wird neu verteilt und rückwirkend angepasst",
+          "kind": "Gesetz · Förder- und Kommunalrecht",
+          "reference": "GVBl. 2026 S. 709, § 1 – Art. 5 bis 8 BayEbFöG",
+          "published": "30.11.2026",
+          "effective": "Rückwirkend zum 01.01.2026",
+          "summary": "Die Förderung erhält einen Sockelbetrag von 100.000 Euro je Förderempfänger, eine Verteilung nach Doppelstunden, Teilnehmenden und Veranstaltungen sowie eine Stabilisierungskomponente. Besondere Leistungen und Rücklagen werden neu geregelt; die Raumüberlassung richtet sich nach allgemeinem staatlichem Haushalts- oder Kommunalrecht.",
+          "administrationImpact": "Kommunale Erwachsenenbildung und Volkshochschulbezug müssen Förderanteile, Nachweise, Rücklagen und Raumüberlassung für 2026 rückwirkend prüfen.",
+          "checkpoints": [
+            "Förderabrechnungen 2026 auf die rückwirkende Neuregelung abgleichen",
+            "Daten zu Doppelstunden, Teilnehmenden und Veranstaltungen vollständig halten",
+            "Raumüberlassungen anhand Haushalts- und Kommunalrecht prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-709/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayEbFoeG/True?view=Print"
+        },
+        {
+          "title": "Bayerisches Klimaschutzgesetz ordnet kommunale Klimaanpassung neu",
+          "kind": "Gesetz · Klima- und Kommunalverwaltung",
+          "reference": "GVBl. 2026 S. 706 – BayKlimaG",
+          "published": "30.11.2026",
+          "effective": "§ 1 ab 01.12.2026; § 2 ab 01.01.2028",
+          "summary": "Klimaziele und Datenübermittlung werden neu gefasst. Kreisfreie Gemeinden und Landkreise müssen vorhandene Klimaanpassungskonzepte bis 31.12.2027 der Regierung vorlegen. Ab 2028 erstellen grundsätzlich die Regierungen Konzepte, soweit kein geeignetes kommunales Konzept besteht; eigene kommunale Erstellung oder Fortschreibung ist unverzüglich mitzuteilen.",
+          "administrationImpact": "Augsburg als kreisfreie Stadt muss vorhandene Konzepte und Zuständigkeiten prüfen, fristgerecht an die Regierung von Schwaben übermitteln und die Entscheidung über ein eigenes Konzept für die 2028er Systematik dokumentieren.",
+          "checkpoints": [
+            "Vorhandenes Klimaanpassungskonzept und §-12-KAnG-Konformität prüfen",
+            "Konzept spätestens 31.12.2027 der Regierung von Schwaben vorlegen",
+            "Eigene Erstellung oder Fortschreibung unverzüglich mitteilen",
+            "Zweckbindung übermittelter Statistikdaten beachten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-706/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayKlimaG"
+        },
+        {
+          "title": "Zuständigkeiten in der Berufsbildung und digitale Prüfungen werden erweitert",
+          "kind": "Verordnung · Berufsbildung im öffentlichen Dienst",
+          "reference": "GVBl. 2026 S. 712 – BBiGHwOV",
+          "published": "30.11.2026",
+          "effective": "01.12.2026; keine besondere Übergangsregel",
+          "summary": "Die Verordnung ergänzt Zuständigkeiten für Prüfungen per Videokonferenz sowie für Verfahren zur Feststellung individueller beruflicher Handlungsfähigkeit, Feststellungstandems und Verfahrensregelungen; weitere Zuständigkeitsverweise werden angepasst.",
+          "administrationImpact": "Kommunale Ausbildungs- und Personalstellen mit BBiG-Ausbildungsberufen müssen neue Zuständigkeiten und mögliche digitale Prüfungsformen beachten. Die beamtenrechtliche QE2-Ausbildung selbst ist keine BBiG-Ausbildung.",
+          "checkpoints": [
+            "Betroffene kommunale BBiG-Ausbildungsberufe identifizieren",
+            "Zuständige Stellen und Prüfungsabläufe ab 01.12.2026 aktualisieren",
+            "QE2-Beamtenausbildung klar von BBiG-Verfahren trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-712/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBBiGHwOV"
+        },
+        {
+          "title": "Bayerisches Schulfinanzierungsgesetz ändert Beträge zum Jahreswechsel",
+          "kind": "Verordnung · Schulfinanzierung",
+          "reference": "GVBl. 2026 S. 719 – Art. 10 Abs. 3 und Art. 19 Abs. 2 BaySchFG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Die Beträge in Art. 10 Abs. 3 Nr. 3 und 4 werden von 975 auf 900 Euro sowie von 1.800 auf 1.675 Euro geändert; der Betrag in Art. 19 Abs. 2 Satz 1 steigt von 850 auf 900 Euro.",
+          "administrationImpact": "Schulverwaltung, Kämmerei und zuständige Fachstellen müssen Berechnungsgrundlagen und Haushaltsansätze für 2027 mit den neuen gesetzlichen Beträgen abgleichen.",
+          "checkpoints": [
+            "Berechnungsvorlagen für Art. 10 und Art. 19 aktualisieren",
+            "Haushalts- und Abrechnungsfälle ab 01.01.2027 abgrenzen",
+            "Betroffene Schulträger und Fachstellen informieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-719/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BaySchFG/true"
+        },
+        {
+          "title": "Ausführungsverordnung zur Schulfinanzierung hebt Sätze an und erlaubt Textform",
+          "kind": "Verordnung · Schulfinanzierung",
+          "reference": "GVBl. 2026 S. 720 – §§ 13c, 22 und 23 AVBaySchFG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Die vier Beträge in § 13c Abs. 3 steigen auf 52,53 Euro, 34,66 Euro, 25,21 Euro und 63,03 Euro. In § 22 Abs. 3 ersetzt Textform die Schriftform; § 23 Satz 3 entfällt.",
+          "administrationImpact": "Kommunale Schul- und Finanzverwaltung muss ab 2027 neue Sätze verwenden und kann die betroffenen Vereinbarungen und Erklärungen in Textform abwickeln.",
+          "checkpoints": [
+            "Tabellen und Fachverfahren auf die neuen §-13c-Sätze umstellen",
+            "Formulare in § 22 von Schriftform auf Textform prüfen",
+            "Wegfall von § 23 Satz 3 in Arbeitshinweisen berücksichtigen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-720/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayAVSchFG"
+        },
         {
           "title": "Augsburg passt den Haushalt 2026 rückwirkend an",
           "kind": "2. Nachtragshaushaltssatzung",
@@ -1895,13 +1996,110 @@
           "summary": "Die Stadt Augsburg ändert Regelungen für Kindertageseinrichtungen und die kooperative Ganztagsbildung, einschließlich Benutzung, Aufnahme und Gebühren.",
           "title": "Augsburg ordnet Kita- und Ganztagsrecht neu"
         }
-      ],
-      "id": "latest",
-      "intro": "Amtlicher Prüfstand 29.11.2026: Seit dem verifizierten Vortag keine neue einschlägige Änderung; die sechs am 28.11.2026 aufgenommenen Augsburger Themenblöcke bleiben gültig.",
-      "label": "Neueste Gesetzesänderungen"
+      ]
     },
     {
+      "id": "important",
+      "label": "Was ist wichtig?",
+      "intro": "Besonders wichtig sind die neue BayBG-Regel zur vollständig geheilten Krebserkrankung, die kommunalen Klimaanpassungsfristen sowie die Änderungen für Berufsbildung und Schulfinanzierung.",
       "changes": [
+        {
+          "title": "Geheilte Krebserkrankung darf gesundheitliche Eignung nicht ausschließen",
+          "kind": "Gesetz · Beamtenrecht",
+          "reference": "GVBl. 2026 S. 709, § 2 – Art. 19 Abs. 1 BayBG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Art. 19 Abs. 1 BayBG erhält den ausdrücklichen Satz, dass der Befund oder die Angabe einer vollständig geheilten Krebserkrankung der Feststellung der gesundheitlichen Eignung nicht entgegenstehen.",
+          "administrationImpact": "Ernennungsbehörden und Personalstellen müssen Eignungsprüfungen, Selbstauskünfte und amtsärztliche Bewertungsmaßstäbe ab 2027 anpassen. Für Anwärter stärkt die Norm die Chancengleichheit bei vollständig geheilter Krebserkrankung.",
+          "checkpoints": [
+            "Personal- und Einstellungsleitfäden bis 01.01.2027 anpassen",
+            "Amtsärztliche Aufträge und Selbstauskünfte auf den neuen Satz prüfen",
+            "Entscheidungen weiterhin individuell dokumentieren; die Regel betrifft vollständig geheilte Erkrankungen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-709/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBG-19"
+        },
+        {
+          "title": "Erwachsenenbildungsförderung wird neu verteilt und rückwirkend angepasst",
+          "kind": "Gesetz · Förder- und Kommunalrecht",
+          "reference": "GVBl. 2026 S. 709, § 1 – Art. 5 bis 8 BayEbFöG",
+          "published": "30.11.2026",
+          "effective": "Rückwirkend zum 01.01.2026",
+          "summary": "Die Förderung erhält einen Sockelbetrag von 100.000 Euro je Förderempfänger, eine Verteilung nach Doppelstunden, Teilnehmenden und Veranstaltungen sowie eine Stabilisierungskomponente. Besondere Leistungen und Rücklagen werden neu geregelt; die Raumüberlassung richtet sich nach allgemeinem staatlichem Haushalts- oder Kommunalrecht.",
+          "administrationImpact": "Kommunale Erwachsenenbildung und Volkshochschulbezug müssen Förderanteile, Nachweise, Rücklagen und Raumüberlassung für 2026 rückwirkend prüfen.",
+          "checkpoints": [
+            "Förderabrechnungen 2026 auf die rückwirkende Neuregelung abgleichen",
+            "Daten zu Doppelstunden, Teilnehmenden und Veranstaltungen vollständig halten",
+            "Raumüberlassungen anhand Haushalts- und Kommunalrecht prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-709/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayEbFoeG/True?view=Print"
+        },
+        {
+          "title": "Bayerisches Klimaschutzgesetz ordnet kommunale Klimaanpassung neu",
+          "kind": "Gesetz · Klima- und Kommunalverwaltung",
+          "reference": "GVBl. 2026 S. 706 – BayKlimaG",
+          "published": "30.11.2026",
+          "effective": "§ 1 ab 01.12.2026; § 2 ab 01.01.2028",
+          "summary": "Klimaziele und Datenübermittlung werden neu gefasst. Kreisfreie Gemeinden und Landkreise müssen vorhandene Klimaanpassungskonzepte bis 31.12.2027 der Regierung vorlegen. Ab 2028 erstellen grundsätzlich die Regierungen Konzepte, soweit kein geeignetes kommunales Konzept besteht; eigene kommunale Erstellung oder Fortschreibung ist unverzüglich mitzuteilen.",
+          "administrationImpact": "Augsburg als kreisfreie Stadt muss vorhandene Konzepte und Zuständigkeiten prüfen, fristgerecht an die Regierung von Schwaben übermitteln und die Entscheidung über ein eigenes Konzept für die 2028er Systematik dokumentieren.",
+          "checkpoints": [
+            "Vorhandenes Klimaanpassungskonzept und §-12-KAnG-Konformität prüfen",
+            "Konzept spätestens 31.12.2027 der Regierung von Schwaben vorlegen",
+            "Eigene Erstellung oder Fortschreibung unverzüglich mitteilen",
+            "Zweckbindung übermittelter Statistikdaten beachten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-706/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayKlimaG"
+        },
+        {
+          "title": "Zuständigkeiten in der Berufsbildung und digitale Prüfungen werden erweitert",
+          "kind": "Verordnung · Berufsbildung im öffentlichen Dienst",
+          "reference": "GVBl. 2026 S. 712 – BBiGHwOV",
+          "published": "30.11.2026",
+          "effective": "01.12.2026; keine besondere Übergangsregel",
+          "summary": "Die Verordnung ergänzt Zuständigkeiten für Prüfungen per Videokonferenz sowie für Verfahren zur Feststellung individueller beruflicher Handlungsfähigkeit, Feststellungstandems und Verfahrensregelungen; weitere Zuständigkeitsverweise werden angepasst.",
+          "administrationImpact": "Kommunale Ausbildungs- und Personalstellen mit BBiG-Ausbildungsberufen müssen neue Zuständigkeiten und mögliche digitale Prüfungsformen beachten. Die beamtenrechtliche QE2-Ausbildung selbst ist keine BBiG-Ausbildung.",
+          "checkpoints": [
+            "Betroffene kommunale BBiG-Ausbildungsberufe identifizieren",
+            "Zuständige Stellen und Prüfungsabläufe ab 01.12.2026 aktualisieren",
+            "QE2-Beamtenausbildung klar von BBiG-Verfahren trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-712/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBBiGHwOV"
+        },
+        {
+          "title": "Bayerisches Schulfinanzierungsgesetz ändert Beträge zum Jahreswechsel",
+          "kind": "Verordnung · Schulfinanzierung",
+          "reference": "GVBl. 2026 S. 719 – Art. 10 Abs. 3 und Art. 19 Abs. 2 BaySchFG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Die Beträge in Art. 10 Abs. 3 Nr. 3 und 4 werden von 975 auf 900 Euro sowie von 1.800 auf 1.675 Euro geändert; der Betrag in Art. 19 Abs. 2 Satz 1 steigt von 850 auf 900 Euro.",
+          "administrationImpact": "Schulverwaltung, Kämmerei und zuständige Fachstellen müssen Berechnungsgrundlagen und Haushaltsansätze für 2027 mit den neuen gesetzlichen Beträgen abgleichen.",
+          "checkpoints": [
+            "Berechnungsvorlagen für Art. 10 und Art. 19 aktualisieren",
+            "Haushalts- und Abrechnungsfälle ab 01.01.2027 abgrenzen",
+            "Betroffene Schulträger und Fachstellen informieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-719/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BaySchFG/true"
+        },
+        {
+          "title": "Ausführungsverordnung zur Schulfinanzierung hebt Sätze an und erlaubt Textform",
+          "kind": "Verordnung · Schulfinanzierung",
+          "reference": "GVBl. 2026 S. 720 – §§ 13c, 22 und 23 AVBaySchFG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Die vier Beträge in § 13c Abs. 3 steigen auf 52,53 Euro, 34,66 Euro, 25,21 Euro und 63,03 Euro. In § 22 Abs. 3 ersetzt Textform die Schriftform; § 23 Satz 3 entfällt.",
+          "administrationImpact": "Kommunale Schul- und Finanzverwaltung muss ab 2027 neue Sätze verwenden und kann die betroffenen Vereinbarungen und Erklärungen in Textform abwickeln.",
+          "checkpoints": [
+            "Tabellen und Fachverfahren auf die neuen §-13c-Sätze umstellen",
+            "Formulare in § 22 von Schriftform auf Textform prüfen",
+            "Wegfall von § 23 Satz 3 in Arbeitshinweisen berücksichtigen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-720/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayAVSchFG"
+        },
         {
           "title": "Augsburg passt den Haushalt 2026 rückwirkend an",
           "kind": "2. Nachtragshaushaltssatzung",
@@ -3696,13 +3894,110 @@
           "summary": "Das Augsburger Amtsblatt 33/34 vom 21.08.2026 bleibt die jüngste gelistete Ausgabe. Für die ZRF-Verbandssatzung ist weiterhin die maßgebliche Bekanntmachung im Regierungsamtsblatt Schwaben zu beobachten.",
           "title": "Augsburger und schwäbische Bekanntmachungen weiter beobachten"
         }
-      ],
-      "id": "important",
-      "intro": "Amtlicher Prüfstand 29.11.2026: Weiter besonders wichtig sind der zweite Nachtragshaushalt 2026, die neuen Rathaus- und Beiratssatzungen sowie die straßen- und baurechtlichen Bekanntmachungen.",
-      "label": "Was ist wichtig?"
+      ]
     },
     {
+      "id": "changes",
+      "label": "Gesetzesänderungen anzeigen",
+      "intro": "GVBl. bis S. 720 geprüft: BayBG, BayEbFöG, BayKlimaG, BBiGHwOV, BaySchFG und AVBaySchFG wurden am 30.11.2026 neu verkündet.",
       "changes": [
+        {
+          "title": "Geheilte Krebserkrankung darf gesundheitliche Eignung nicht ausschließen",
+          "kind": "Gesetz · Beamtenrecht",
+          "reference": "GVBl. 2026 S. 709, § 2 – Art. 19 Abs. 1 BayBG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Art. 19 Abs. 1 BayBG erhält den ausdrücklichen Satz, dass der Befund oder die Angabe einer vollständig geheilten Krebserkrankung der Feststellung der gesundheitlichen Eignung nicht entgegenstehen.",
+          "administrationImpact": "Ernennungsbehörden und Personalstellen müssen Eignungsprüfungen, Selbstauskünfte und amtsärztliche Bewertungsmaßstäbe ab 2027 anpassen. Für Anwärter stärkt die Norm die Chancengleichheit bei vollständig geheilter Krebserkrankung.",
+          "checkpoints": [
+            "Personal- und Einstellungsleitfäden bis 01.01.2027 anpassen",
+            "Amtsärztliche Aufträge und Selbstauskünfte auf den neuen Satz prüfen",
+            "Entscheidungen weiterhin individuell dokumentieren; die Regel betrifft vollständig geheilte Erkrankungen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-709/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBG-19"
+        },
+        {
+          "title": "Erwachsenenbildungsförderung wird neu verteilt und rückwirkend angepasst",
+          "kind": "Gesetz · Förder- und Kommunalrecht",
+          "reference": "GVBl. 2026 S. 709, § 1 – Art. 5 bis 8 BayEbFöG",
+          "published": "30.11.2026",
+          "effective": "Rückwirkend zum 01.01.2026",
+          "summary": "Die Förderung erhält einen Sockelbetrag von 100.000 Euro je Förderempfänger, eine Verteilung nach Doppelstunden, Teilnehmenden und Veranstaltungen sowie eine Stabilisierungskomponente. Besondere Leistungen und Rücklagen werden neu geregelt; die Raumüberlassung richtet sich nach allgemeinem staatlichem Haushalts- oder Kommunalrecht.",
+          "administrationImpact": "Kommunale Erwachsenenbildung und Volkshochschulbezug müssen Förderanteile, Nachweise, Rücklagen und Raumüberlassung für 2026 rückwirkend prüfen.",
+          "checkpoints": [
+            "Förderabrechnungen 2026 auf die rückwirkende Neuregelung abgleichen",
+            "Daten zu Doppelstunden, Teilnehmenden und Veranstaltungen vollständig halten",
+            "Raumüberlassungen anhand Haushalts- und Kommunalrecht prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-709/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayEbFoeG/True?view=Print"
+        },
+        {
+          "title": "Bayerisches Klimaschutzgesetz ordnet kommunale Klimaanpassung neu",
+          "kind": "Gesetz · Klima- und Kommunalverwaltung",
+          "reference": "GVBl. 2026 S. 706 – BayKlimaG",
+          "published": "30.11.2026",
+          "effective": "§ 1 ab 01.12.2026; § 2 ab 01.01.2028",
+          "summary": "Klimaziele und Datenübermittlung werden neu gefasst. Kreisfreie Gemeinden und Landkreise müssen vorhandene Klimaanpassungskonzepte bis 31.12.2027 der Regierung vorlegen. Ab 2028 erstellen grundsätzlich die Regierungen Konzepte, soweit kein geeignetes kommunales Konzept besteht; eigene kommunale Erstellung oder Fortschreibung ist unverzüglich mitzuteilen.",
+          "administrationImpact": "Augsburg als kreisfreie Stadt muss vorhandene Konzepte und Zuständigkeiten prüfen, fristgerecht an die Regierung von Schwaben übermitteln und die Entscheidung über ein eigenes Konzept für die 2028er Systematik dokumentieren.",
+          "checkpoints": [
+            "Vorhandenes Klimaanpassungskonzept und §-12-KAnG-Konformität prüfen",
+            "Konzept spätestens 31.12.2027 der Regierung von Schwaben vorlegen",
+            "Eigene Erstellung oder Fortschreibung unverzüglich mitteilen",
+            "Zweckbindung übermittelter Statistikdaten beachten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-706/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayKlimaG"
+        },
+        {
+          "title": "Zuständigkeiten in der Berufsbildung und digitale Prüfungen werden erweitert",
+          "kind": "Verordnung · Berufsbildung im öffentlichen Dienst",
+          "reference": "GVBl. 2026 S. 712 – BBiGHwOV",
+          "published": "30.11.2026",
+          "effective": "01.12.2026; keine besondere Übergangsregel",
+          "summary": "Die Verordnung ergänzt Zuständigkeiten für Prüfungen per Videokonferenz sowie für Verfahren zur Feststellung individueller beruflicher Handlungsfähigkeit, Feststellungstandems und Verfahrensregelungen; weitere Zuständigkeitsverweise werden angepasst.",
+          "administrationImpact": "Kommunale Ausbildungs- und Personalstellen mit BBiG-Ausbildungsberufen müssen neue Zuständigkeiten und mögliche digitale Prüfungsformen beachten. Die beamtenrechtliche QE2-Ausbildung selbst ist keine BBiG-Ausbildung.",
+          "checkpoints": [
+            "Betroffene kommunale BBiG-Ausbildungsberufe identifizieren",
+            "Zuständige Stellen und Prüfungsabläufe ab 01.12.2026 aktualisieren",
+            "QE2-Beamtenausbildung klar von BBiG-Verfahren trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-712/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBBiGHwOV"
+        },
+        {
+          "title": "Bayerisches Schulfinanzierungsgesetz ändert Beträge zum Jahreswechsel",
+          "kind": "Verordnung · Schulfinanzierung",
+          "reference": "GVBl. 2026 S. 719 – Art. 10 Abs. 3 und Art. 19 Abs. 2 BaySchFG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Die Beträge in Art. 10 Abs. 3 Nr. 3 und 4 werden von 975 auf 900 Euro sowie von 1.800 auf 1.675 Euro geändert; der Betrag in Art. 19 Abs. 2 Satz 1 steigt von 850 auf 900 Euro.",
+          "administrationImpact": "Schulverwaltung, Kämmerei und zuständige Fachstellen müssen Berechnungsgrundlagen und Haushaltsansätze für 2027 mit den neuen gesetzlichen Beträgen abgleichen.",
+          "checkpoints": [
+            "Berechnungsvorlagen für Art. 10 und Art. 19 aktualisieren",
+            "Haushalts- und Abrechnungsfälle ab 01.01.2027 abgrenzen",
+            "Betroffene Schulträger und Fachstellen informieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-719/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BaySchFG/true"
+        },
+        {
+          "title": "Ausführungsverordnung zur Schulfinanzierung hebt Sätze an und erlaubt Textform",
+          "kind": "Verordnung · Schulfinanzierung",
+          "reference": "GVBl. 2026 S. 720 – §§ 13c, 22 und 23 AVBaySchFG",
+          "published": "30.11.2026",
+          "effective": "01.01.2027; keine besondere Übergangsregel",
+          "summary": "Die vier Beträge in § 13c Abs. 3 steigen auf 52,53 Euro, 34,66 Euro, 25,21 Euro und 63,03 Euro. In § 22 Abs. 3 ersetzt Textform die Schriftform; § 23 Satz 3 entfällt.",
+          "administrationImpact": "Kommunale Schul- und Finanzverwaltung muss ab 2027 neue Sätze verwenden und kann die betroffenen Vereinbarungen und Erklärungen in Textform abwickeln.",
+          "checkpoints": [
+            "Tabellen und Fachverfahren auf die neuen §-13c-Sätze umstellen",
+            "Formulare in § 22 von Schriftform auf Textform prüfen",
+            "Wegfall von § 23 Satz 3 in Arbeitshinweisen berücksichtigen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-720/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayAVSchFG"
+        },
         {
           "title": "Augsburg passt den Haushalt 2026 rückwirkend an",
           "kind": "2. Nachtragshaushaltssatzung",
@@ -5626,11 +5921,7 @@
           "summary": "Geändert werden unter anderem Heilbehandlungen, Hilfsmittel, Pflegeleistungen und Teile der Psychotherapie.",
           "title": "Bayerische Beihilfeverordnung geändert"
         }
-      ],
-      "id": "changes",
-      "intro": "Amtlicher Prüfstand 29.11.2026: BayMBl. bis Nr. 507, GVBl. bis S. 698, Augsburg bis Amtsblatt Nr. 47/48 und RABl. Schwaben bis Nr. 20 geprüft; keine neue einschlägige Änderung.",
-      "label": "Gesetzesänderungen anzeigen"
+      ]
     }
-  ],
-  "updatedAt": "2026-11-29T06:01:00+01:00"
+  ]
 }
