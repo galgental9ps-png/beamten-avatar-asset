@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-30T06:20:00+01:00",
-  "checkedSources": "Prüfstand 30.11.2026: BVS QE2nVD 2026/2028 einschließlich jahrgangsspezifischer zeitlicher Gliederung, Übersicht der Leistungsnachweise, Stoffgliederungsplan (Stand Juli 2026) und Hilfsmittelbestimmung; Verkündungsplattform BayMBl. bis Nr. 507 vom 25.11.2026 und GVBl. bis S. 720, Ausgabe 22 vom 30.11.2026; Bayern.Recht; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 47/48 vom 27.11.2026 und öffentliche Ausbildungsinformationen; Regierungsamtsblatt Schwaben Nr. 20 vom 10.11.2026 tatsächlich geprüft. Seit dem letzten tatsächlich verifizierten Prüftag 29.11.2026 wurden sechs neue einschlägige Themenblöcke aus GVBl. 2026/22 aufgenommen: BayBG Art. 19, BayEbFöG, BayKlimaG, BBiGHwOV, BaySchFG und AVBaySchFG.",
+  "updatedAt": "2026-12-01T06:00:32+01:00",
+  "checkedSources": "Prüfstand 01.12.2026: BVS QE2nVD 2026/2028 einschließlich jahrgangsspezifischer zeitlicher Gliederung, Übersicht der Leistungsnachweise mit 20 Nummern und den Teilaufgaben 14.1/14.2 sowie 20.1/20.2, Stoffgliederungsplan (Stand Juli 2026) und Hilfsmittelbestimmung; Verkündungsplattform BayMBl. bis Nr. 507 vom 25.11.2026 und GVBl. bis S. 720, Ausgabe 22 vom 30.11.2026; Bayern.Recht; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 47/48 vom 27.11.2026 und öffentliche Ausbildungsinformationen; Regierungsamtsblatt Schwaben Nr. 20 vom 10.11.2026 tatsächlich geprüft. Seit dem letzten tatsächlich verifizierten Prüftag 30.11.2026 wurde keine neue einschlägige Veröffentlichung festgestellt; die sechs am Vortag aufgenommenen GVBl.-Themenblöcke bleiben gültig.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Amtlicher Prüfstand 30.11.2026: Sechs neue einschlägige Themenblöcke aus GVBl. 2026/22 wurden mit Inkrafttreten, Rückwirkung und Verwaltungsauswirkungen aufgenommen.",
+      "intro": "Amtlicher Prüfstand 01.12.2026: Seit dem verifizierten Vortag wurde keine neue einschlägige Veröffentlichung festgestellt; die sechs Themenblöcke aus GVBl. 2026/22 bleiben gültig.",
       "changes": [
         {
           "title": "Geheilte Krebserkrankung darf gesundheitliche Eignung nicht ausschließen",
@@ -3899,7 +3899,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "GVBl. bis S. 720 geprüft: BayBG, BayEbFöG, BayKlimaG, BBiGHwOV, BaySchFG und AVBaySchFG wurden am 30.11.2026 neu verkündet.",
+      "intro": "GVBl. bis S. 720 und BayMBl. bis Nr. 507 am 01.12.2026 erneut geprüft; seit dem verifizierten Vortag keine neue einschlägige Veröffentlichung.",
       "changes": [
         {
           "title": "Geheilte Krebserkrankung darf gesundheitliche Eignung nicht ausschließen",
