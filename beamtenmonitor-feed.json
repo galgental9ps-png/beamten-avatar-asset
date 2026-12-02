@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-01T06:00:32+01:00",
-  "checkedSources": "Prüfstand 01.12.2026: BVS QE2nVD 2026/2028 einschließlich jahrgangsspezifischer zeitlicher Gliederung, Übersicht der Leistungsnachweise mit 20 Nummern und den Teilaufgaben 14.1/14.2 sowie 20.1/20.2, Stoffgliederungsplan (Stand Juli 2026) und Hilfsmittelbestimmung; Verkündungsplattform BayMBl. bis Nr. 507 vom 25.11.2026 und GVBl. bis S. 720, Ausgabe 22 vom 30.11.2026; Bayern.Recht; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 47/48 vom 27.11.2026 und öffentliche Ausbildungsinformationen; Regierungsamtsblatt Schwaben Nr. 20 vom 10.11.2026 tatsächlich geprüft. Seit dem letzten tatsächlich verifizierten Prüftag 30.11.2026 wurde keine neue einschlägige Veröffentlichung festgestellt; die sechs am Vortag aufgenommenen GVBl.-Themenblöcke bleiben gültig.",
+  "updatedAt": "2026-12-02T06:02:07+01:00",
+  "checkedSources": "Prüfstand 02.12.2026: BVS QE2nVD 2026/2028 einschließlich jahrgangsspezifischer zeitlicher Gliederung, Übersicht der 20 Leistungsnachweise, Stoffgliederungsplan (Stand Juli 2026) und Hilfsmittelbestimmung; Verkündungsplattform Bayern BayMBl. bis Nr. 507 und GVBl. bis S. 720; Bayern.Recht; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 47/48 und öffentliche Ausbildungsinformationen; Regierungsamtsblatt Schwaben Nr. 20. Seit dem verifizierten Stand vom 01.12.2026 keine neue einschlägige Veröffentlichung festgestellt.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Amtlicher Prüfstand 01.12.2026: Seit dem verifizierten Vortag wurde keine neue einschlägige Veröffentlichung festgestellt; die sechs Themenblöcke aus GVBl. 2026/22 bleiben gültig.",
+      "intro": "Prüfstand 02.12.2026: Seit dem verifizierten Stand vom 01.12.2026 wurde keine neue einschlägige Veröffentlichung festgestellt. Die zuletzt aufgenommenen Änderungen bleiben gültig.",
       "changes": [
         {
           "title": "Geheilte Krebserkrankung darf gesundheitliche Eignung nicht ausschließen",
@@ -3899,7 +3899,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "GVBl. bis S. 720 und BayMBl. bis Nr. 507 am 01.12.2026 erneut geprüft; seit dem verifizierten Vortag keine neue einschlägige Veröffentlichung.",
+      "intro": "Seit der Tagesprüfung vom 01.12.2026 keine neue einschlägige Veröffentlichung; die bereits verifizierten Änderungen bleiben nach Inkrafttreten, Übergang und Verwaltungswirkung geordnet.",
       "changes": [
         {
           "title": "Geheilte Krebserkrankung darf gesundheitliche Eignung nicht ausschließen",
