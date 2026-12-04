@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:03:51+01:00",
-  "checkedSources": "Geprüft am 03.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 523 – neun einschlägige neue Themen aus Nr. 508, 509, 510, 512, 519, 520 sowie RABl. Schwaben Nr. 21 erfasst; GVBl. bis S. 720 – keine neue Ausgabe; Bayern.Recht – konsolidierte Lesefassungen geprüft, ErgBBayBhV bildet die neue Nr. 512 am frühen Prüftag noch nicht ab; Stadt Augsburg Stadtrecht, Amtsblatt bis Nr. 47/48 und öffentliche Ausbildungsinformationen – keine Änderung; RABl. Schwaben Nr. 21 – drei einschlägige Vorgänge erfasst.",
+  "updatedAt": "2026-12-04T06:10:00+01:00",
+  "checkedSources": "Geprüft am 04.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 523 – keine neue Veröffentlichung seit 02.12.2026; GVBl. bis S. 720 – keine neue Ausgabe seit 30.11.2026; Bayern.Recht – erreichbar, die konsolidierte ErgBBayBhV-Lesefassung bildet BayMBl. Nr. 512 weiterhin noch nicht ab; Stadt Augsburg Stadtrecht, Amtsblatt bis Nr. 47/48 und öffentliche Ausbildungsinformationen – keine Änderung; RABl. Schwaben bis Nr. 21 – keine neue Ausgabe. Keine neue relevante Änderung seit dem verifizierten Prüftag 03.12.2026.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 03.12.2026: Neun neue einschlägige Änderungen aus BayMBl. und RABl. Schwaben sind amtlich verifiziert; die BVS-Jahrgangsdokumente und Augsburger Ausbildungsinformationen blieben unverändert.",
+      "intro": "Prüfstand 04.12.2026: Keine neue relevante Änderung seit 03.12.2026; die neun am Vortag amtlich verifizierten Änderungen bleiben aktuell.",
       "changes": [
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
@@ -2145,7 +2145,7 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Heute besonders wichtig: rückwirkende Beihilfe-Beträge, die neue Kita-Qualifikationsliste und die Aufhebung der alten Betäubungsmittel-Vollzugsvorschrift.",
+      "intro": "Weiter wichtig: rückwirkende Beihilfe-Beträge, die neue Kita-Qualifikationsliste und die Aufhebung der alten Betäubungsmittel-Vollzugsvorschrift.",
       "changes": [
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
@@ -4123,7 +4123,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Neun seit der Tagesprüfung vom 02.12.2026 neu erfasste Änderungen mit Inkrafttreten, Übergangsregeln, Verwaltungsauswirkungen und Handlungspunkten.",
+      "intro": "Keine neue relevante Änderung am 04.12.2026; die neun am 03.12.2026 erfassten Änderungen mit Inkrafttreten, Übergangsregeln, Verwaltungsauswirkungen und Handlungspunkten bleiben gültig.",
       "changes": [
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
