@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-06T05:59:00+01:00",
-  "checkedSources": "Geprüft am 06.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 523 – keine neue Veröffentlichung seit 02.12.2026; GVBl. bis S. 720 – keine neue Ausgabe seit 30.11.2026; Bayern.Recht – erreichbar, die konsolidierte ErgBBayBhV bildet BayMBl. Nr. 512 weiterhin noch nicht ab; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 47/48 und öffentliche Ausbildungsinformationen – keine Änderung; Regierungsamtsblatt Schwaben bis Nr. 21 – keine neue Ausgabe.",
+  "updatedAt": "2026-12-07T06:08:00+01:00",
+  "checkedSources": "Geprüft am 07.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 523 – keine neue Veröffentlichung seit 02.12.2026; GVBl. bis S. 720 – keine neue Ausgabe seit 30.11.2026; Bayern.Recht – erreichbar, die konsolidierte ErgBBayBhV bildet BayMBl. Nr. 512 weiterhin noch nicht ab; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 47/48 und öffentliche Ausbildungsinformationen – keine Änderung; Regierungsamtsblatt Schwaben bis Nr. 21 – keine neue Ausgabe.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 06.12.2026: Keine neue relevante Änderung seit 05.12.2026; die neun am 03.12.2026 amtlich verifizierten Änderungen bleiben aktuell.",
+      "intro": "Prüfstand 07.12.2026: Keine neue relevante Änderung seit 06.12.2026; die neun am 03.12.2026 amtlich verifizierten Änderungen bleiben aktuell.",
       "changes": [
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
@@ -2145,7 +2145,7 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Am 06.12.2026 erneut geprüft: Für Anwärter und Kommunalverwaltung bestehen keine neuen Handlungspunkte gegenüber dem Vortag. Die bereits erfassten Änderungen und Fristen bleiben maßgeblich.",
+      "intro": "Am 07.12.2026 erneut geprüft: Für Anwärter und Kommunalverwaltung bestehen keine neuen Handlungspunkte gegenüber dem Vortag. Die bereits erfassten Änderungen und Fristen bleiben maßgeblich.",
       "changes": [
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
@@ -4123,7 +4123,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Keine neue relevante Änderung am 06.12.2026; die neun am 03.12.2026 erfassten Änderungen mit Inkrafttreten, Übergangsregeln, Verwaltungsauswirkungen und Handlungspunkten bleiben dokumentiert.",
+      "intro": "Keine neue relevante Änderung am 07.12.2026; die neun am 03.12.2026 erfassten Änderungen mit Inkrafttreten, Übergangsregeln, Verwaltungsauswirkungen und Handlungspunkten bleiben dokumentiert.",
       "changes": [
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
