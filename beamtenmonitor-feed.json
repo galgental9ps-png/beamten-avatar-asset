@@ -1,13 +1,141 @@
 {
-  "updatedAt": "2026-12-08T06:05:05+01:00",
-  "checkedSources": "Geprüft am 08.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 523 – keine neue Veröffentlichung seit 02.12.2026; GVBl. bis S. 720 – keine neue Ausgabe seit 30.11.2026; Bayern.Recht – erreichbar, ErgBBayBhV nun konsolidiert mit „Text gilt ab: 01.10.2026“, der bisherige Nachführungswarnhinweis zu BayMBl. Nr. 512 ist erledigt; Stadt Augsburg Stadtrecht (zuletzt aktualisiert 09.06.2026), Amtsblatt Nr. 47/48 und öffentliche Ausbildungsinformationen (zuletzt aktualisiert 06.10.2026) – keine Änderung; Regierungsamtsblatt Schwaben bis Nr. 21 – keine neue Ausgabe.",
+  "updatedAt": "2026-12-09T06:07:50+01:00",
+  "checkedSources": "Geprüft am 09.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. Nr. 524–547, veröffentlicht am 09.12.2026, vollständig geprüft – acht relevante Änderungen (Nr. 547, 545, 544, 536, 531, 527, 526 und 524); GVBl. bis S. 720 – keine neue Ausgabe; Bayern.Recht – erreichbar, keine neue einschlägige Konsolidierung; Stadt Augsburg Stadtrecht (zuletzt aktualisiert 09.06.2026), Amtsblatt Nr. 47/48 und öffentliche Ausbildungsinformationen (zuletzt aktualisiert 06.10.2026) – keine Änderung; Regierungsamtsblatt Schwaben bis Nr. 21 – keine neue Ausgabe. Alle festgelegten Quellen waren abrufbar.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 08.12.2026: Keine neue relevante Änderung seit 07.12.2026; die neun am 03.12.2026 amtlich verifizierten Änderungen bleiben aktuell. Bayern.Recht führt die ErgBBayBhV nun konsolidiert mit Geltung ab 01.10.2026.",
+      "intro": "Prüfstand 09.12.2026: Acht neue relevante BayMBl.-Änderungen amtlich verifiziert.",
       "changes": [
+        {
+          "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
+          "kind": "Verwaltungsvorschrift · Feuerwehrrecht",
+          "reference": "BayMBl. 2026 Nr. 547; Bekanntmachung vom 26.11.2026",
+          "published": "09.12.2026",
+          "effective": "Rückwirkend ab 01.10.2026; weitere Stufen 01.09.2027 und 01.01.2028; bisherige Bekanntmachung endet 30.09.2026",
+          "summary": "Die Entschädigungssätze nach dem BayFwG werden neu festgesetzt, darunter 36,80 € für Fahrzeuggruppe A, 61,70 € für Gruppe B und 18,40 € je Stunde ab Oktober 2026.",
+          "administrationImpact": "Kommunen und Landkreise müssen rückwirkende Nachzahlungen, Abrechnungssysteme und Haushaltsansätze für die Folgejahre anpassen.",
+          "checkpoints": [
+            "Abrechnungsfälle seit 01.10.2026 ermitteln",
+            "Differenzen auszahlen",
+            "Folgestufen 2027 und 2028 vormerken"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-547/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Vier Verwaltungsvorschriften im Gesundheitsbereich aufgehoben",
+          "kind": "Verwaltungsvorschrift · Gesundheitsverwaltung",
+          "reference": "BayMBl. 2026 Nr. 545; Bekanntmachung vom 23.11.2026",
+          "published": "09.12.2026",
+          "effective": "10.12.2026; keine besondere Übergangsregel",
+          "summary": "Verwaltungsvorschriften zu Tuberkulose, Gesundheitszeugnissen, Ausbildungsförderung und TFG-Mitteilungen werden aufgehoben.",
+          "administrationImpact": "Gesundheitsämter sowie Personal- und Förderstellen müssen Verweise, Formulare und interne Arbeitsanweisungen bereinigen.",
+          "checkpoints": [
+            "Dienstanweisungen nach alten Fundstellen durchsuchen",
+            "Vorlagen aktualisieren",
+            "Ab 10.12.2026 nur aktuelle Grundlagen verwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-545/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Bayerisches Energieforschungsprogramm verlängert",
+          "kind": "Verwaltungsvorschrift · Förderrecht/Energie",
+          "reference": "BayMBl. 2026 Nr. 544; Bekanntmachung vom 27.11.2026",
+          "published": "09.12.2026",
+          "effective": "31.12.2026; Programmlaufzeit bis 30.06.2027",
+          "summary": "Das Energieforschungsprogramm wird um sechs Monate bis Ende Juni 2027 verlängert.",
+          "administrationImpact": "Kommunale Unternehmen, Hochschulen und Projektpartner erhalten zusätzliche Zeit für förderfähige Vorhaben.",
+          "checkpoints": [
+            "Offene Projekte auf Förderfähigkeit prüfen",
+            "Antragsfristen aktualisieren",
+            "Projektpläne auf 30.06.2027 ausrichten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-544/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Richtlinie „Junges Wohnen“",
+          "kind": "Förderrichtlinie · Wohnraum für Studierende und Auszubildende",
+          "reference": "BayMBl. 2026 Nr. 536; Bekanntmachung vom 23.11.2026",
+          "published": "09.12.2026",
+          "effective": "01.01.2027 bis 31.12.2029; bestimmte Altverfahren nach altem Recht, Bewilligung spätestens 31.12.2028",
+          "summary": "Die Förderung wird vereinheitlicht: bis 45.000 € je Wohnplatz bei 25 Jahren oder 75.000 € bei 40 Jahren Bindung, mindestens 15 % Eigenleistung und gestaffelte Mietobergrenzen.",
+          "administrationImpact": "Augsburg ist bei Auszubildendenwohnraum Bewilligungsstelle; bei Studierendenwohnraum prüft die Kreisverwaltungsbehörde Vollständigkeit und Baurecht.",
+          "checkpoints": [
+            "Formblatt „Junges Wohnen“ verwenden",
+            "Keinen vorzeitigen Maßnahmenbeginn ohne Genehmigung zulassen",
+            "Alt- und Neuverfahren sauber trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-536/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "LFGB-Vollzugshinweise verlängert und Anhörungsmuster ersetzt",
+          "kind": "Verwaltungsvorschrift · Lebensmittelrecht",
+          "reference": "BayMBl. 2026 Nr. 531; Bekanntmachung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "31.12.2026; Geltung bis 31.12.2030 verlängert",
+          "summary": "Die Hinweise zu Veröffentlichungen nach § 40 Abs. 1a LFGB gelten bis 2030; Anlage 1 mit dem Anhörungsmuster wird neu gefasst.",
+          "administrationImpact": "Lebensmittelüberwachungsbehörden müssen standardisierte Anhörungen und Veröffentlichungsvorgänge anpassen.",
+          "checkpoints": [
+            "Neues Anhörungsmuster ab 31.12.2026 einsetzen",
+            "Vorlagenbestand austauschen",
+            "Laufende Verfahren auf Verfahrensstand prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-531/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue BayKiBiG-Förderwerte für 2027",
+          "kind": "Bekanntmachung · Kinderbetreuungsförderung",
+          "reference": "BayMBl. 2026 Nr. 527; Bekanntmachung vom 19.11.2026",
+          "published": "09.12.2026",
+          "effective": "01.01.2027; getrennte Werte für Endabrechnung 2026 und Abschläge 2027",
+          "summary": "Basiswert 2026: 1.563,88 €, Abschläge 2027: 1.611,94 €, Tagespflege 2026: 1.462,36 €; Qualitätsbonus 2026: 268,01 € und 2027: 693,28 €.",
+          "administrationImpact": "Jugendamt, Kämmerei, Träger und Abrechnungsstellen müssen die unterschiedlichen Rechenwerte korrekt zuordnen.",
+          "checkpoints": [
+            "Fachverfahren aktualisieren",
+            "Haushaltsplanung 2027 anpassen",
+            "Endabrechnung und Abschlagswerte nicht vermischen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-527/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "LStVG-Vollzugshinweise geändert",
+          "kind": "Verwaltungsvorschrift · Sicherheits- und Veranstaltungsrecht",
+          "reference": "BayMBl. 2026 Nr. 526; Bekanntmachung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "10.12.2026; Wintersport-Bekanntmachung von 1974 aufgehoben",
+          "summary": "Neue Hinweise betreffen Wildtiere, Fahrradsport, Sammelanzeigen wiederkehrender Veranstaltungen, § 12 GastG, Motorsport sowie Ski- und Rodelveranstaltungen.",
+          "administrationImpact": "Ordnungsämter müssen Antragsprüfung, Zuständigkeiten, Sicherheitskonzepte und Merkblätter aktualisieren.",
+          "checkpoints": [
+            "Neue Hinweise ab 10.12.2026 anwenden",
+            "Altmerkblätter ersetzen",
+            "Sicherheitskonzepte bei Motorsport strikt prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-526/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Bayerisches Anschlussticket bis Jahresende verlängert",
+          "kind": "Allgemeinverfügung · Öffentlicher Personennahverkehr",
+          "reference": "BayMBl. 2026 Nr. 524; Allgemeinverfügung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "Verlängert bis 31.12.2026; neue Grundlage ab 01.01.2027 angekündigt",
+          "summary": "Die bestehende Allgemeinverfügung zum Bayerischen Anschlussticket wird für Dezember 2026 verlängert.",
+          "administrationImpact": "Hochschulen, Verkehrsunternehmen und Auskunftsstellen müssen die kurze Verlängerung und den Systemwechsel korrekt kommunizieren.",
+          "checkpoints": [
+            "Hinweise bis 31.12.2026 befristen",
+            "Umstellung zum 01.01.2027 vorbereiten",
+            "Ab Jahreswechsel neue Grundlage prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-524/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
           "kind": "Verwaltungsvorschrift · Beamtenrecht/Beihilfe",
@@ -2145,8 +2273,136 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Am 08.12.2026 erneut geprüft: Für Anwärter und Kommunalverwaltung bestehen keine neuen Handlungspunkte gegenüber dem Vortag. Die bereits erfassten Änderungen und Fristen bleiben maßgeblich; die frühere ErgBBayBhV-Nachführungswarnung ist erledigt.",
+      "intro": "Am 09.12.2026 besonders wichtig: Feuerwehr-Entschädigungen rückwirkend abrechnen, BayKiBiG-Werte und LStVG-Vollzug zum Jahreswechsel aktualisieren sowie „Junges Wohnen“ vorbereiten.",
       "changes": [
+        {
+          "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
+          "kind": "Verwaltungsvorschrift · Feuerwehrrecht",
+          "reference": "BayMBl. 2026 Nr. 547; Bekanntmachung vom 26.11.2026",
+          "published": "09.12.2026",
+          "effective": "Rückwirkend ab 01.10.2026; weitere Stufen 01.09.2027 und 01.01.2028; bisherige Bekanntmachung endet 30.09.2026",
+          "summary": "Die Entschädigungssätze nach dem BayFwG werden neu festgesetzt, darunter 36,80 € für Fahrzeuggruppe A, 61,70 € für Gruppe B und 18,40 € je Stunde ab Oktober 2026.",
+          "administrationImpact": "Kommunen und Landkreise müssen rückwirkende Nachzahlungen, Abrechnungssysteme und Haushaltsansätze für die Folgejahre anpassen.",
+          "checkpoints": [
+            "Abrechnungsfälle seit 01.10.2026 ermitteln",
+            "Differenzen auszahlen",
+            "Folgestufen 2027 und 2028 vormerken"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-547/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Vier Verwaltungsvorschriften im Gesundheitsbereich aufgehoben",
+          "kind": "Verwaltungsvorschrift · Gesundheitsverwaltung",
+          "reference": "BayMBl. 2026 Nr. 545; Bekanntmachung vom 23.11.2026",
+          "published": "09.12.2026",
+          "effective": "10.12.2026; keine besondere Übergangsregel",
+          "summary": "Verwaltungsvorschriften zu Tuberkulose, Gesundheitszeugnissen, Ausbildungsförderung und TFG-Mitteilungen werden aufgehoben.",
+          "administrationImpact": "Gesundheitsämter sowie Personal- und Förderstellen müssen Verweise, Formulare und interne Arbeitsanweisungen bereinigen.",
+          "checkpoints": [
+            "Dienstanweisungen nach alten Fundstellen durchsuchen",
+            "Vorlagen aktualisieren",
+            "Ab 10.12.2026 nur aktuelle Grundlagen verwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-545/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Bayerisches Energieforschungsprogramm verlängert",
+          "kind": "Verwaltungsvorschrift · Förderrecht/Energie",
+          "reference": "BayMBl. 2026 Nr. 544; Bekanntmachung vom 27.11.2026",
+          "published": "09.12.2026",
+          "effective": "31.12.2026; Programmlaufzeit bis 30.06.2027",
+          "summary": "Das Energieforschungsprogramm wird um sechs Monate bis Ende Juni 2027 verlängert.",
+          "administrationImpact": "Kommunale Unternehmen, Hochschulen und Projektpartner erhalten zusätzliche Zeit für förderfähige Vorhaben.",
+          "checkpoints": [
+            "Offene Projekte auf Förderfähigkeit prüfen",
+            "Antragsfristen aktualisieren",
+            "Projektpläne auf 30.06.2027 ausrichten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-544/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Richtlinie „Junges Wohnen“",
+          "kind": "Förderrichtlinie · Wohnraum für Studierende und Auszubildende",
+          "reference": "BayMBl. 2026 Nr. 536; Bekanntmachung vom 23.11.2026",
+          "published": "09.12.2026",
+          "effective": "01.01.2027 bis 31.12.2029; bestimmte Altverfahren nach altem Recht, Bewilligung spätestens 31.12.2028",
+          "summary": "Die Förderung wird vereinheitlicht: bis 45.000 € je Wohnplatz bei 25 Jahren oder 75.000 € bei 40 Jahren Bindung, mindestens 15 % Eigenleistung und gestaffelte Mietobergrenzen.",
+          "administrationImpact": "Augsburg ist bei Auszubildendenwohnraum Bewilligungsstelle; bei Studierendenwohnraum prüft die Kreisverwaltungsbehörde Vollständigkeit und Baurecht.",
+          "checkpoints": [
+            "Formblatt „Junges Wohnen“ verwenden",
+            "Keinen vorzeitigen Maßnahmenbeginn ohne Genehmigung zulassen",
+            "Alt- und Neuverfahren sauber trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-536/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "LFGB-Vollzugshinweise verlängert und Anhörungsmuster ersetzt",
+          "kind": "Verwaltungsvorschrift · Lebensmittelrecht",
+          "reference": "BayMBl. 2026 Nr. 531; Bekanntmachung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "31.12.2026; Geltung bis 31.12.2030 verlängert",
+          "summary": "Die Hinweise zu Veröffentlichungen nach § 40 Abs. 1a LFGB gelten bis 2030; Anlage 1 mit dem Anhörungsmuster wird neu gefasst.",
+          "administrationImpact": "Lebensmittelüberwachungsbehörden müssen standardisierte Anhörungen und Veröffentlichungsvorgänge anpassen.",
+          "checkpoints": [
+            "Neues Anhörungsmuster ab 31.12.2026 einsetzen",
+            "Vorlagenbestand austauschen",
+            "Laufende Verfahren auf Verfahrensstand prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-531/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue BayKiBiG-Förderwerte für 2027",
+          "kind": "Bekanntmachung · Kinderbetreuungsförderung",
+          "reference": "BayMBl. 2026 Nr. 527; Bekanntmachung vom 19.11.2026",
+          "published": "09.12.2026",
+          "effective": "01.01.2027; getrennte Werte für Endabrechnung 2026 und Abschläge 2027",
+          "summary": "Basiswert 2026: 1.563,88 €, Abschläge 2027: 1.611,94 €, Tagespflege 2026: 1.462,36 €; Qualitätsbonus 2026: 268,01 € und 2027: 693,28 €.",
+          "administrationImpact": "Jugendamt, Kämmerei, Träger und Abrechnungsstellen müssen die unterschiedlichen Rechenwerte korrekt zuordnen.",
+          "checkpoints": [
+            "Fachverfahren aktualisieren",
+            "Haushaltsplanung 2027 anpassen",
+            "Endabrechnung und Abschlagswerte nicht vermischen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-527/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "LStVG-Vollzugshinweise geändert",
+          "kind": "Verwaltungsvorschrift · Sicherheits- und Veranstaltungsrecht",
+          "reference": "BayMBl. 2026 Nr. 526; Bekanntmachung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "10.12.2026; Wintersport-Bekanntmachung von 1974 aufgehoben",
+          "summary": "Neue Hinweise betreffen Wildtiere, Fahrradsport, Sammelanzeigen wiederkehrender Veranstaltungen, § 12 GastG, Motorsport sowie Ski- und Rodelveranstaltungen.",
+          "administrationImpact": "Ordnungsämter müssen Antragsprüfung, Zuständigkeiten, Sicherheitskonzepte und Merkblätter aktualisieren.",
+          "checkpoints": [
+            "Neue Hinweise ab 10.12.2026 anwenden",
+            "Altmerkblätter ersetzen",
+            "Sicherheitskonzepte bei Motorsport strikt prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-526/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Bayerisches Anschlussticket bis Jahresende verlängert",
+          "kind": "Allgemeinverfügung · Öffentlicher Personennahverkehr",
+          "reference": "BayMBl. 2026 Nr. 524; Allgemeinverfügung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "Verlängert bis 31.12.2026; neue Grundlage ab 01.01.2027 angekündigt",
+          "summary": "Die bestehende Allgemeinverfügung zum Bayerischen Anschlussticket wird für Dezember 2026 verlängert.",
+          "administrationImpact": "Hochschulen, Verkehrsunternehmen und Auskunftsstellen müssen die kurze Verlängerung und den Systemwechsel korrekt kommunizieren.",
+          "checkpoints": [
+            "Hinweise bis 31.12.2026 befristen",
+            "Umstellung zum 01.01.2027 vorbereiten",
+            "Ab Jahreswechsel neue Grundlage prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-524/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
           "kind": "Verwaltungsvorschrift · Beamtenrecht/Beihilfe",
@@ -4123,8 +4379,136 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Keine neue relevante Änderung am 08.12.2026; die neun am 03.12.2026 erfassten Änderungen mit Inkrafttreten, Übergangsregeln, Verwaltungsauswirkungen und Handlungspunkten bleiben dokumentiert.",
+      "intro": "Acht neue Änderungen mit Inkrafttreten, Übergangsregeln, Verwaltungsauswirkungen und konkreten Handlungspunkten.",
       "changes": [
+        {
+          "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
+          "kind": "Verwaltungsvorschrift · Feuerwehrrecht",
+          "reference": "BayMBl. 2026 Nr. 547; Bekanntmachung vom 26.11.2026",
+          "published": "09.12.2026",
+          "effective": "Rückwirkend ab 01.10.2026; weitere Stufen 01.09.2027 und 01.01.2028; bisherige Bekanntmachung endet 30.09.2026",
+          "summary": "Die Entschädigungssätze nach dem BayFwG werden neu festgesetzt, darunter 36,80 € für Fahrzeuggruppe A, 61,70 € für Gruppe B und 18,40 € je Stunde ab Oktober 2026.",
+          "administrationImpact": "Kommunen und Landkreise müssen rückwirkende Nachzahlungen, Abrechnungssysteme und Haushaltsansätze für die Folgejahre anpassen.",
+          "checkpoints": [
+            "Abrechnungsfälle seit 01.10.2026 ermitteln",
+            "Differenzen auszahlen",
+            "Folgestufen 2027 und 2028 vormerken"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-547/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Vier Verwaltungsvorschriften im Gesundheitsbereich aufgehoben",
+          "kind": "Verwaltungsvorschrift · Gesundheitsverwaltung",
+          "reference": "BayMBl. 2026 Nr. 545; Bekanntmachung vom 23.11.2026",
+          "published": "09.12.2026",
+          "effective": "10.12.2026; keine besondere Übergangsregel",
+          "summary": "Verwaltungsvorschriften zu Tuberkulose, Gesundheitszeugnissen, Ausbildungsförderung und TFG-Mitteilungen werden aufgehoben.",
+          "administrationImpact": "Gesundheitsämter sowie Personal- und Förderstellen müssen Verweise, Formulare und interne Arbeitsanweisungen bereinigen.",
+          "checkpoints": [
+            "Dienstanweisungen nach alten Fundstellen durchsuchen",
+            "Vorlagen aktualisieren",
+            "Ab 10.12.2026 nur aktuelle Grundlagen verwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-545/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Bayerisches Energieforschungsprogramm verlängert",
+          "kind": "Verwaltungsvorschrift · Förderrecht/Energie",
+          "reference": "BayMBl. 2026 Nr. 544; Bekanntmachung vom 27.11.2026",
+          "published": "09.12.2026",
+          "effective": "31.12.2026; Programmlaufzeit bis 30.06.2027",
+          "summary": "Das Energieforschungsprogramm wird um sechs Monate bis Ende Juni 2027 verlängert.",
+          "administrationImpact": "Kommunale Unternehmen, Hochschulen und Projektpartner erhalten zusätzliche Zeit für förderfähige Vorhaben.",
+          "checkpoints": [
+            "Offene Projekte auf Förderfähigkeit prüfen",
+            "Antragsfristen aktualisieren",
+            "Projektpläne auf 30.06.2027 ausrichten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-544/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Richtlinie „Junges Wohnen“",
+          "kind": "Förderrichtlinie · Wohnraum für Studierende und Auszubildende",
+          "reference": "BayMBl. 2026 Nr. 536; Bekanntmachung vom 23.11.2026",
+          "published": "09.12.2026",
+          "effective": "01.01.2027 bis 31.12.2029; bestimmte Altverfahren nach altem Recht, Bewilligung spätestens 31.12.2028",
+          "summary": "Die Förderung wird vereinheitlicht: bis 45.000 € je Wohnplatz bei 25 Jahren oder 75.000 € bei 40 Jahren Bindung, mindestens 15 % Eigenleistung und gestaffelte Mietobergrenzen.",
+          "administrationImpact": "Augsburg ist bei Auszubildendenwohnraum Bewilligungsstelle; bei Studierendenwohnraum prüft die Kreisverwaltungsbehörde Vollständigkeit und Baurecht.",
+          "checkpoints": [
+            "Formblatt „Junges Wohnen“ verwenden",
+            "Keinen vorzeitigen Maßnahmenbeginn ohne Genehmigung zulassen",
+            "Alt- und Neuverfahren sauber trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-536/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "LFGB-Vollzugshinweise verlängert und Anhörungsmuster ersetzt",
+          "kind": "Verwaltungsvorschrift · Lebensmittelrecht",
+          "reference": "BayMBl. 2026 Nr. 531; Bekanntmachung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "31.12.2026; Geltung bis 31.12.2030 verlängert",
+          "summary": "Die Hinweise zu Veröffentlichungen nach § 40 Abs. 1a LFGB gelten bis 2030; Anlage 1 mit dem Anhörungsmuster wird neu gefasst.",
+          "administrationImpact": "Lebensmittelüberwachungsbehörden müssen standardisierte Anhörungen und Veröffentlichungsvorgänge anpassen.",
+          "checkpoints": [
+            "Neues Anhörungsmuster ab 31.12.2026 einsetzen",
+            "Vorlagenbestand austauschen",
+            "Laufende Verfahren auf Verfahrensstand prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-531/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue BayKiBiG-Förderwerte für 2027",
+          "kind": "Bekanntmachung · Kinderbetreuungsförderung",
+          "reference": "BayMBl. 2026 Nr. 527; Bekanntmachung vom 19.11.2026",
+          "published": "09.12.2026",
+          "effective": "01.01.2027; getrennte Werte für Endabrechnung 2026 und Abschläge 2027",
+          "summary": "Basiswert 2026: 1.563,88 €, Abschläge 2027: 1.611,94 €, Tagespflege 2026: 1.462,36 €; Qualitätsbonus 2026: 268,01 € und 2027: 693,28 €.",
+          "administrationImpact": "Jugendamt, Kämmerei, Träger und Abrechnungsstellen müssen die unterschiedlichen Rechenwerte korrekt zuordnen.",
+          "checkpoints": [
+            "Fachverfahren aktualisieren",
+            "Haushaltsplanung 2027 anpassen",
+            "Endabrechnung und Abschlagswerte nicht vermischen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-527/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "LStVG-Vollzugshinweise geändert",
+          "kind": "Verwaltungsvorschrift · Sicherheits- und Veranstaltungsrecht",
+          "reference": "BayMBl. 2026 Nr. 526; Bekanntmachung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "10.12.2026; Wintersport-Bekanntmachung von 1974 aufgehoben",
+          "summary": "Neue Hinweise betreffen Wildtiere, Fahrradsport, Sammelanzeigen wiederkehrender Veranstaltungen, § 12 GastG, Motorsport sowie Ski- und Rodelveranstaltungen.",
+          "administrationImpact": "Ordnungsämter müssen Antragsprüfung, Zuständigkeiten, Sicherheitskonzepte und Merkblätter aktualisieren.",
+          "checkpoints": [
+            "Neue Hinweise ab 10.12.2026 anwenden",
+            "Altmerkblätter ersetzen",
+            "Sicherheitskonzepte bei Motorsport strikt prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-526/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Bayerisches Anschlussticket bis Jahresende verlängert",
+          "kind": "Allgemeinverfügung · Öffentlicher Personennahverkehr",
+          "reference": "BayMBl. 2026 Nr. 524; Allgemeinverfügung vom 20.11.2026",
+          "published": "09.12.2026",
+          "effective": "Verlängert bis 31.12.2026; neue Grundlage ab 01.01.2027 angekündigt",
+          "summary": "Die bestehende Allgemeinverfügung zum Bayerischen Anschlussticket wird für Dezember 2026 verlängert.",
+          "administrationImpact": "Hochschulen, Verkehrsunternehmen und Auskunftsstellen müssen die kurze Verlängerung und den Systemwechsel korrekt kommunizieren.",
+          "checkpoints": [
+            "Hinweise bis 31.12.2026 befristen",
+            "Umstellung zum 01.01.2027 vorbereiten",
+            "Ab Jahreswechsel neue Grundlage prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-524/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Beihilfe-Beträge in ErgBBayBhV in drei Stufen angehoben",
           "kind": "Verwaltungsvorschrift · Beamtenrecht/Beihilfe",
