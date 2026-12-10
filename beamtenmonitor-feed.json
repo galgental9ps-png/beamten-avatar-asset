@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09T06:07:50+01:00",
-  "checkedSources": "Geprüft am 09.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. Nr. 524–547, veröffentlicht am 09.12.2026, vollständig geprüft – acht relevante Änderungen (Nr. 547, 545, 544, 536, 531, 527, 526 und 524); GVBl. bis S. 720 – keine neue Ausgabe; Bayern.Recht – erreichbar, keine neue einschlägige Konsolidierung; Stadt Augsburg Stadtrecht (zuletzt aktualisiert 09.06.2026), Amtsblatt Nr. 47/48 und öffentliche Ausbildungsinformationen (zuletzt aktualisiert 06.10.2026) – keine Änderung; Regierungsamtsblatt Schwaben bis Nr. 21 – keine neue Ausgabe. Alle festgelegten Quellen waren abrufbar.",
+  "updatedAt": "2026-12-10T06:01:09.163+01:00",
+  "checkedSources": "Geprüft am 10.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 547 – keine neue Veröffentlichung seit 09.12.2026; GVBl. bis S. 720 – keine neue Ausgabe seit 30.11.2026; Bayern.Recht – erreichbar, keine neue einschlägige Konsolidierung; Stadt Augsburg Stadtrecht (zuletzt aktualisiert 09.06.2026), Amtsblatt Nr. 47/48 und öffentliche Ausbildungsinformationen – keine Änderung; Regierungsamtsblatt Schwaben bis Nr. 21 – keine neue Ausgabe. Alle festgelegten Quellen waren abrufbar.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 09.12.2026: Acht neue relevante BayMBl.-Änderungen amtlich verifiziert.",
+      "intro": "Prüfstand 10.12.2026: Keine neue relevante Änderung seit 09.12.2026; die acht gestern verifizierten BayMBl.-Änderungen bleiben aktuell.",
       "changes": [
         {
           "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
@@ -2273,7 +2273,7 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Am 09.12.2026 besonders wichtig: Feuerwehr-Entschädigungen rückwirkend abrechnen, BayKiBiG-Werte und LStVG-Vollzug zum Jahreswechsel aktualisieren sowie „Junges Wohnen“ vorbereiten.",
+      "intro": "Am 10.12.2026 erneut geprüft: Die Handlungspunkte zu Feuerwehr-Entschädigungen, BayKiBiG, LStVG und „Junges Wohnen“ bleiben unverändert maßgeblich.",
       "changes": [
         {
           "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
@@ -4379,7 +4379,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Acht neue Änderungen mit Inkrafttreten, Übergangsregeln, Verwaltungsauswirkungen und konkreten Handlungspunkten.",
+      "intro": "Keine neue relevante Änderung am 10.12.2026; die acht am 09.12.2026 erfassten Änderungen bleiben mit Inkrafttreten, Übergangsregeln und Handlungspunkten dokumentiert.",
       "changes": [
         {
           "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
