@@ -1,13 +1,30 @@
 {
-  "updatedAt": "2026-12-11T06:04:46.641+01:00",
-  "checkedSources": "Geprüft am 11.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung, jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neue Veröffentlichung; GVBl. bis S. 720 vom 30.11.2026 – keine neue Ausgabe; Bayern.Recht – erreichbar, keine neue einschlägige Konsolidierung; Stadt Augsburg Stadtrecht, Amtsblatt bis Nr. 47/48 vom 27.11.2026 und öffentliche Ausbildungsinformationen – keine Änderung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neue Ausgabe. Alle festgelegten Quellen waren abrufbar.",
+  "updatedAt": "2026-12-12T06:04:36+01:00",
+  "checkedSources": "Geprüft am 12.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neuere Veröffentlichung; GVBl. bis S. 720 vom 30.11.2026 – keine neuere Ausgabe; Bayern.Recht – erreichbar, keine neue einschlägige Konsolidierung; Stadt Augsburg Stadtrecht und öffentliche Ausbildungsinformationen – keine Änderung; Amtsblatt Nr. 49/50 vom 11.12.2026 neu geprüft: Allgemeinverfügung zur Samstagsöffnung des Stadtmarkts bis 17 Uhr für 01.01.–31.07.2027, Inkrafttreten 12.12.2026; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten Quellen waren abrufbar.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 11.12.2026: Keine neue relevante Änderung seit 10.12.2026; die acht am 09.12.2026 verifizierten BayMBl.-Änderungen bleiben aktuell.",
+      "intro": "Prüfstand 12.12.2026: Neue Allgemeinverfügung im Augsburger Amtsblatt Nr. 49/50; Samstagsöffnung des Stadtmarkts für Januar bis Juli 2027 verlängert.",
       "changes": [
+        {
+          "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
+          "kind": "Allgemeinverfügung · kommunales Marktrecht",
+          "reference": "Amtsblatt Stadt Augsburg Nr. 49/50 vom 11.12.2026, S. 344–345; § 29 Stadtmarktsatzung",
+          "published": "11.12.2026",
+          "effective": "Inkrafttreten 12.12.2026; verlängerte Verkaufszeit gilt 01.01.–31.07.2027; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Die bisherige Pilotregelung wird fortgeführt: Beschicker dürfen samstags freiwillig bis 17 Uhr verkaufen; die Kernverkaufszeit bleibt bis 14 Uhr. Über eine dauerhafte Regelung soll der Stadtrat 2027 beraten.",
+          "administrationImpact": "Marktamt und Beschicker müssen Öffnungszeiten und Informationen zum 01.01.2027 anpassen, die freiwillige Teilnahme koordinieren und die befristete Erprobung bis 31.07.2027 für die Stadtratsentscheidung auswerten.",
+          "checkpoints": [
+            "Öffnungszeiten und öffentliche Hinweise für den Zeitraum 01.01.–31.07.2027 aktualisieren",
+            "Beschicker über Freiwilligkeit und unveränderte Kernverkaufszeit bis 14 Uhr informieren",
+            "Auswertung und Stadtratsbefassung zur dauerhaften Regelung 2027 vormerken",
+            "In Prüfungsfällen Bekanntgabe, Inkrafttreten und Monatsfrist der Rechtsbehelfsbelehrung unterscheiden"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-49-50_vom-11-12-2026_.pdf",
+          "consolidatedUrl": "https://www.augsburg.de/fileadmin/user_upload/buergerservice_rathaus/rathaus/stadtrecht/pdf/73/7300.pdf"
+        },
         {
           "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
           "kind": "Verwaltungsvorschrift · Feuerwehrrecht",
@@ -2273,8 +2290,25 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Am 11.12.2026 erneut geprüft: Die Handlungspunkte zu Feuerwehr-Entschädigungen, BayKiBiG, LStVG und „Junges Wohnen“ bleiben unverändert maßgeblich.",
+      "intro": "Am 12.12.2026 neu: Öffnungszeiten und Kommunikation des Stadtmarkts zum 01.01.2027 anpassen; bestehende Handlungspunkte zu Feuerwehr-Entschädigungen, BayKiBiG, LStVG und „Junges Wohnen“ bleiben maßgeblich.",
       "changes": [
+        {
+          "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
+          "kind": "Allgemeinverfügung · kommunales Marktrecht",
+          "reference": "Amtsblatt Stadt Augsburg Nr. 49/50 vom 11.12.2026, S. 344–345; § 29 Stadtmarktsatzung",
+          "published": "11.12.2026",
+          "effective": "Inkrafttreten 12.12.2026; verlängerte Verkaufszeit gilt 01.01.–31.07.2027; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Die bisherige Pilotregelung wird fortgeführt: Beschicker dürfen samstags freiwillig bis 17 Uhr verkaufen; die Kernverkaufszeit bleibt bis 14 Uhr. Über eine dauerhafte Regelung soll der Stadtrat 2027 beraten.",
+          "administrationImpact": "Marktamt und Beschicker müssen Öffnungszeiten und Informationen zum 01.01.2027 anpassen, die freiwillige Teilnahme koordinieren und die befristete Erprobung bis 31.07.2027 für die Stadtratsentscheidung auswerten.",
+          "checkpoints": [
+            "Öffnungszeiten und öffentliche Hinweise für den Zeitraum 01.01.–31.07.2027 aktualisieren",
+            "Beschicker über Freiwilligkeit und unveränderte Kernverkaufszeit bis 14 Uhr informieren",
+            "Auswertung und Stadtratsbefassung zur dauerhaften Regelung 2027 vormerken",
+            "In Prüfungsfällen Bekanntgabe, Inkrafttreten und Monatsfrist der Rechtsbehelfsbelehrung unterscheiden"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-49-50_vom-11-12-2026_.pdf",
+          "consolidatedUrl": "https://www.augsburg.de/fileadmin/user_upload/buergerservice_rathaus/rathaus/stadtrecht/pdf/73/7300.pdf"
+        },
         {
           "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
           "kind": "Verwaltungsvorschrift · Feuerwehrrecht",
@@ -4379,8 +4413,25 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Keine neue relevante Änderung am 11.12.2026; die acht am 09.12.2026 erfassten Änderungen bleiben mit Inkrafttreten, Übergangsregeln und Handlungspunkten dokumentiert.",
+      "intro": "Eine neue einschlägige Änderung seit 11.12.2026: die Augsburger Stadtmarkt-Allgemeinverfügung mit Inkrafttreten am 12.12.2026 und Befristung bis 31.07.2027.",
       "changes": [
+        {
+          "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
+          "kind": "Allgemeinverfügung · kommunales Marktrecht",
+          "reference": "Amtsblatt Stadt Augsburg Nr. 49/50 vom 11.12.2026, S. 344–345; § 29 Stadtmarktsatzung",
+          "published": "11.12.2026",
+          "effective": "Inkrafttreten 12.12.2026; verlängerte Verkaufszeit gilt 01.01.–31.07.2027; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Die bisherige Pilotregelung wird fortgeführt: Beschicker dürfen samstags freiwillig bis 17 Uhr verkaufen; die Kernverkaufszeit bleibt bis 14 Uhr. Über eine dauerhafte Regelung soll der Stadtrat 2027 beraten.",
+          "administrationImpact": "Marktamt und Beschicker müssen Öffnungszeiten und Informationen zum 01.01.2027 anpassen, die freiwillige Teilnahme koordinieren und die befristete Erprobung bis 31.07.2027 für die Stadtratsentscheidung auswerten.",
+          "checkpoints": [
+            "Öffnungszeiten und öffentliche Hinweise für den Zeitraum 01.01.–31.07.2027 aktualisieren",
+            "Beschicker über Freiwilligkeit und unveränderte Kernverkaufszeit bis 14 Uhr informieren",
+            "Auswertung und Stadtratsbefassung zur dauerhaften Regelung 2027 vormerken",
+            "In Prüfungsfällen Bekanntgabe, Inkrafttreten und Monatsfrist der Rechtsbehelfsbelehrung unterscheiden"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-49-50_vom-11-12-2026_.pdf",
+          "consolidatedUrl": "https://www.augsburg.de/fileadmin/user_upload/buergerservice_rathaus/rathaus/stadtrecht/pdf/73/7300.pdf"
+        },
         {
           "title": "Entschädigungen für Feuerwehr-Führungskräfte steigen",
           "kind": "Verwaltungsvorschrift · Feuerwehrrecht",
