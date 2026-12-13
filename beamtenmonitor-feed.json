@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T06:04:36+01:00",
-  "checkedSources": "Geprüft am 12.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neuere Veröffentlichung; GVBl. bis S. 720 vom 30.11.2026 – keine neuere Ausgabe; Bayern.Recht – erreichbar, keine neue einschlägige Konsolidierung; Stadt Augsburg Stadtrecht und öffentliche Ausbildungsinformationen – keine Änderung; Amtsblatt Nr. 49/50 vom 11.12.2026 neu geprüft: Allgemeinverfügung zur Samstagsöffnung des Stadtmarkts bis 17 Uhr für 01.01.–31.07.2027, Inkrafttreten 12.12.2026; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten Quellen waren abrufbar.",
+  "updatedAt": "2026-12-13T06:05:55+01:00",
+  "checkedSources": "Geprüft am 13.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neuere Veröffentlichung; GVBl. bis S. 720 vom 30.11.2026 – keine neuere Ausgabe; Bayern.Recht – erreichbar, keine neue einschlägige Konsolidierung; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine Änderung seit dem verifizierten Stand vom 12.12.2026; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten Quellen waren abrufbar; heute wurde keine neue einschlägige Änderung festgestellt.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 12.12.2026: Neue Allgemeinverfügung im Augsburger Amtsblatt Nr. 49/50; Samstagsöffnung des Stadtmarkts für Januar bis Juli 2027 verlängert.",
+      "intro": "Prüfstand 13.12.2026: Keine neue einschlägige Veröffentlichung seit dem verifizierten Stand vom 12.12.2026; jüngste relevante Änderung bleibt die Augsburger Stadtmarkt-Allgemeinverfügung.",
       "changes": [
         {
           "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
@@ -2290,7 +2290,7 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Am 12.12.2026 neu: Öffnungszeiten und Kommunikation des Stadtmarkts zum 01.01.2027 anpassen; bestehende Handlungspunkte zu Feuerwehr-Entschädigungen, BayKiBiG, LStVG und „Junges Wohnen“ bleiben maßgeblich.",
+      "intro": "Am 13.12.2026 keine neuen Handlungspunkte. Die Stadtmarkt-Öffnungszeiten zum 01.01.2027 sowie die bestehenden Punkte zu Feuerwehr-Entschädigungen, BayKiBiG, LStVG und „Junges Wohnen“ bleiben maßgeblich.",
       "changes": [
         {
           "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
@@ -4413,7 +4413,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Eine neue einschlägige Änderung seit 11.12.2026: die Augsburger Stadtmarkt-Allgemeinverfügung mit Inkrafttreten am 12.12.2026 und Befristung bis 31.07.2027.",
+      "intro": "Keine neue einschlägige Änderung seit 12.12.2026. Jüngste Änderung bleibt die Augsburger Stadtmarkt-Allgemeinverfügung mit Inkrafttreten am 12.12.2026 und Befristung bis 31.07.2027.",
       "changes": [
         {
           "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
