@@ -1,13 +1,177 @@
 {
-  "updatedAt": "2026-12-13T06:05:55+01:00",
-  "checkedSources": "Geprüft am 13.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), jahrgangsspezifischen Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neuere Veröffentlichung; GVBl. bis S. 720 vom 30.11.2026 – keine neuere Ausgabe; Bayern.Recht – erreichbar, keine neue einschlägige Konsolidierung; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine Änderung seit dem verifizierten Stand vom 12.12.2026; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten Quellen waren abrufbar; heute wurde keine neue einschlägige Änderung festgestellt.",
+  "updatedAt": "2026-12-14T06:02:00+01:00",
+  "checkedSources": "Geprüft am 14.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neuere Veröffentlichung; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – elf für Ausbildung oder Verwaltungspraxis relevante Änderungspakete neu erfasst; Bayern.Recht – erreichbar, neue konsolidierte Fassungen teilweise noch nicht auf den heute verkündeten Stand fortgeschrieben; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten Quellen waren abrufbar.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 13.12.2026: Keine neue einschlägige Veröffentlichung seit dem verifizierten Stand vom 12.12.2026; jüngste relevante Änderung bleibt die Augsburger Stadtmarkt-Allgemeinverfügung.",
+      "intro": "Prüfstand 14.12.2026: GVBl. Nr. 23 bringt elf neu erfasste, für Ausbildung oder Verwaltungspraxis relevante Änderungspakete; die wichtigsten treten am 15.12.2026 oder 01.01.2027 in Kraft.",
       "changes": [
+        {
+          "title": "Fünftes Modernisierungsgesetz Bayern",
+          "kind": "Gesetz · allgemeines Verwaltungs- und Kommunalrecht",
+          "reference": "GVBl. 2026 S. 726; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "Überwiegend 15.12.2026; §§ 4–5 am 01.01.2027; § 19 am 15.03.2027; keine Rückwirkung",
+          "summary": "Vollautomatisierte Verwaltungsverfahren und KI werden grundsätzlich zugelassen, automatische Verwaltungsakte ausdrücklich ermöglicht, Dritt-Einwendungen können bei Genehmigungen auf konkrete Tatsachen begrenzt werden, und ein Sicherungsbescheid kann Rechtslage und Technikstand festhalten. Kommunale Notbekanntmachungen werden abgesichert; zahlreiche Original- und Beglaubigungspflichten entfallen.",
+          "administrationImpact": "Kommunen müssen Verfahrensanweisungen, Kontroll- und Datenschutzkonzepte, Bescheidvorlagen, Planungsabläufe und Notbekanntmachungen anpassen; Anwärter sollten Amtsermittlung, Automation, Sicherungsbescheid und gestuftes Inkrafttreten beherrschen.",
+          "checkpoints": [
+            "Automatisierte Entscheidungen nur mit Rechts-, Datenschutz- und Qualitätskontrolle einsetzen",
+            "Art. 42b BayVwVfG und Stichtag 15.12.2026 in Genehmigungsverfahren vormerken",
+            "Elektronische Form- und Zustellungsänderungen erst ab 01.01.2027 anwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-726/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayVwVfG"
+        },
+        {
+          "title": "Bayerisches Bauturbo-Gesetz",
+          "kind": "Gesetz · Bauordnungsrecht",
+          "reference": "GVBl. 2026 S. 745; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; Genehmigungsfiktion nur für ab 01.01.2027 eingereichte Anträge; keine Rückwirkung",
+          "summary": "Wohnraumschaffung erhält überragendes öffentliches Interesse. Die BayBO erleichtert Aufstockungen, Dachausbau und Umbau zu Wohnraum und führt für bestimmte Verfahren eine Genehmigungsfiktion ein.",
+          "administrationImpact": "Bauordnung, Stadtplanung, Wohnungsbau und Feuerwehr müssen Prüfroutinen, Fristen, Brandschutzschnittstellen und Antragsinformationen bis Jahreswechsel aktualisieren.",
+          "checkpoints": [
+            "Eingangsdatum ab 01.01.2027 für die Fiktionsregel dokumentieren",
+            "Vorlagen und Online-Hinweise auf neue Wohnraumprivilegien prüfen",
+            "Brandschutz- und Nachweiszuständigkeiten im Einzelfall abgrenzen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-745/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBO"
+        },
+        {
+          "title": "Pflege- und Wohnqualitätsgesetz umfassend neu gefasst",
+          "kind": "Gesetz · Pflege-, Wohn- und Ordnungsrecht",
+          "reference": "GVBl. 2026 S. 750; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel",
+          "summary": "Anwendungsbereiche, Anforderungen an stationäre Einrichtungen und besondere Wohnformen, Prüf- und Eingriffsbefugnisse, ambulant betreute Wohnformen sowie Weiterbildung und Hygiene werden neu strukturiert.",
+          "administrationImpact": "FQA/Heimaufsicht muss Prüfschemata, Anzeigen, Beratung, Anordnungen, Formulare und Verweise auf die neue Artikelstruktur umstellen.",
+          "checkpoints": [
+            "Offene Verfahren zum Stichtag 01.01.2027 nach neuer Artikelstruktur prüfen",
+            "Formulare, Merkblätter und Prüfkataloge aktualisieren",
+            "Träger über neue Wohnform- und Qualitätsanforderungen informieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-750/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayPfleWoqG"
+        },
+        {
+          "title": "BayBG-Höchstbetrag für Sachschäden steigt",
+          "kind": "Verordnung · Beamtenrecht",
+          "reference": "GVBl. 2026 S. 836; Verordnung vom 16.11.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Der Höchstbetrag in Art. 96 Abs. 1 Satz 1 BayBG wird von 22.648 € auf 23.608 € angehoben.",
+          "administrationImpact": "Personalstellen kommunaler Dienstherren müssen Richtwerte, Prüfschemata und interne Hinweise für Sachschäden im Dienst ab 2027 aktualisieren; der neue Betrag ist ausbildungsrelevant.",
+          "checkpoints": [
+            "Schadensfälle nach maßgeblichem Ereignisdatum trennen",
+            "Personalhandbuch und Berechnungshilfen zum 01.01.2027 aktualisieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-836/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBG"
+        },
+        {
+          "title": "Bayerische Modellregionen festgesetzt",
+          "kind": "Verordnung · Kommunalrecht/Modellregionen",
+          "reference": "GVBl. 2026 S. 857 mit Anlage; BayMoV vom 30.11.2026",
+          "published": "14.12.2026",
+          "effective": "15.12.2026 bis spätestens 15.05.2031; einzelne Freistellungen enden früher",
+          "summary": "Benannte Kommunen und Landratsämter werden befristet von einzelnen landesrechtlichen Vorschriften freigestellt. In Schwaben betrifft dies den Landkreis Augsburg und die Stadt Memmingen; die Stadt Augsburg selbst ist nicht genannt.",
+          "administrationImpact": "Keine unmittelbare Freistellung für die Stadt Augsburg. Schnittstellen zum Landkreis Augsburg müssen dessen konkrete Schulbeförderungs-Ausnahme beachten.",
+          "checkpoints": [
+            "Stadt und Landkreis Augsburg nicht verwechseln",
+            "Freistellungsumfang und Laufzeit ausschließlich aus der Anlage bestimmen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-857/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Gewässerabgaben-Zuweisung und Heilquellenverfahren geändert",
+          "kind": "Verordnung · Wasser- und Verfahrensrecht",
+          "reference": "GVBl. 2026 S. 847; Verordnung vom 20.11.2026",
+          "published": "14.12.2026",
+          "effective": "15.12.2026; Sonderzahlungsfrist für Zuweisungen 2026 bis 20.12.2026; keine Rückwirkung",
+          "summary": "Die Zuweisungsverordnung wird auf Gewässerbenutzungsabgaben und aktuelle Besoldungsbestandteile umgestellt. Heilquellenanträge und Beteiligungen erfolgen künftig digital.",
+          "administrationImpact": "Umwelt-, Finanz- und Gesundheitsstellen müssen Abrechnungsgrundlagen, digitale Einreichungswege und Veröffentlichungsverweise anpassen.",
+          "checkpoints": [
+            "Sonderzahlungsfrist 20.12.2026 beachten",
+            "Heilquellen-Unterlagen ab 15.12.2026 digital führen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-847/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Zuständigkeiten für elektronische Aufenthaltsüberwachung geregelt",
+          "kind": "Verordnung · Zuständigkeit/Gewaltschutz",
+          "reference": "GVBl. 2026 S. 833; Verordnung vom 01.12.2026",
+          "published": "14.12.2026",
+          "effective": "Zuständigkeitsregel 01.07.2027; Gerichtszahlungsänderung 01.01.2027",
+          "summary": "Für elektronische Aufenthaltsüberwachung nach dem Gewaltschutzgesetz werden die Gemeinsame Überwachungsstelle der Länder und die örtlichen Polizeipräsidien zuständig.",
+          "administrationImpact": "Kommunale Sicherheits- und Sozialstellen erhalten keine Hauptzuständigkeit, sollten aber Verweis- und Kooperationswege zu Polizei und Hilfesystemen aktualisieren.",
+          "checkpoints": [
+            "Neue Zuständigkeiten erst zum 01.07.2027 anwenden",
+            "Kooperations- und Notfallkontakte prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-833/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustV"
+        },
+        {
+          "title": "IHK-Zuständigkeitsregel bis 2030 verlängert",
+          "kind": "Verordnung · Zuständigkeitsrecht",
+          "reference": "GVBl. 2026 S. 845; Verordnung vom 19.11.2026",
+          "published": "14.12.2026",
+          "effective": "31.12.2026; keine Rückwirkung",
+          "summary": "In § 100 Abs. 2 ZustV wird die Befristung von 2026 auf 2030 verschoben.",
+          "administrationImpact": "Wirtschaftsverwaltung und Gewerbestellen können die bestehende Zuordnung weiterverwenden, müssen aber Befristungshinweise aktualisieren.",
+          "checkpoints": [
+            "Fristvermerke und Zuständigkeitsübersichten auf 2030 ändern"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-845/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustV"
+        },
+        {
+          "title": "Stadt Landsberg am Lech in die Digitale Bauantragsverordnung aufgenommen",
+          "kind": "Verordnung · digitaler Bauantrag",
+          "reference": "GVBl. 2026 S. 846; Verordnung vom 20.11.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Landsberg am Lech wird in § 1 Abs. 3 DBauV aufgenommen; für die Stadt Augsburg ändert sich dadurch keine Zuständigkeit.",
+          "administrationImpact": "Bei interkommunalen Verweisen und Zuständigkeitsauskünften ist die erweiterte Liste ab 2027 zu beachten.",
+          "checkpoints": [
+            "Keine Änderung des Augsburger Bauantragswegs behaupten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-846/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayDBauV"
+        },
+        {
+          "title": "Steuer-Zuständigkeitsverordnung neu geordnet",
+          "kind": "Verordnung · Steuerverwaltung",
+          "reference": "GVBl. 2026 S. 851; Verordnung vom 24.11.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Bezeichnungen und besondere Zuständigkeiten staatlicher Finanzämter werden umfangreich neu geordnet.",
+          "administrationImpact": "Kommunale Kassen und Steuerämter haben keine neue eigene Zuständigkeit, müssen bei Weiterleitungen und Schnittstellen aber die aktuelle Finanzamtszuständigkeit verwenden.",
+          "checkpoints": [
+            "Adress- und Weiterleitungsverzeichnisse zum Jahreswechsel aktualisieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-851/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustVSt"
+        },
+        {
+          "title": "Lehrerwochenstunden für Realschulen neu berechnet",
+          "kind": "Verordnung · Schulfinanzierung",
+          "reference": "GVBl. 2026 S. 861; Verordnung vom 01.12.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Art. 17 Abs. 2 Nr. 2 BaySchFG erhält neue Staffelwerte für Realschulen.",
+          "administrationImpact": "Schulverwaltung, Kämmerei und kommunale Realschulträger müssen die neuen Lehrerwochenstundenwerte in Planung und Abrechnung ab 2027 einpflegen.",
+          "checkpoints": [
+            "Rechenblätter und Haushaltsansätze auf die neue Staffel prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-861/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BaySchFG"
+        },
         {
           "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
           "kind": "Allgemeinverfügung · kommunales Marktrecht",
@@ -2290,8 +2454,101 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Am 13.12.2026 keine neuen Handlungspunkte. Die Stadtmarkt-Öffnungszeiten zum 01.01.2027 sowie die bestehenden Punkte zu Feuerwehr-Entschädigungen, BayKiBiG, LStVG und „Junges Wohnen“ bleiben maßgeblich.",
+      "intro": "Jetzt wichtig: Modernisierungsgesetz ab 15.12.2026, Bauturbo, Pflege- und Wohnqualitätsrecht sowie neuer BayBG-Höchstbetrag ab 01.01.2027 in Arbeitsunterlagen und Prüfungsvorbereitung übernehmen.",
       "changes": [
+        {
+          "title": "Fünftes Modernisierungsgesetz Bayern",
+          "kind": "Gesetz · allgemeines Verwaltungs- und Kommunalrecht",
+          "reference": "GVBl. 2026 S. 726; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "Überwiegend 15.12.2026; §§ 4–5 am 01.01.2027; § 19 am 15.03.2027; keine Rückwirkung",
+          "summary": "Vollautomatisierte Verwaltungsverfahren und KI werden grundsätzlich zugelassen, automatische Verwaltungsakte ausdrücklich ermöglicht, Dritt-Einwendungen können bei Genehmigungen auf konkrete Tatsachen begrenzt werden, und ein Sicherungsbescheid kann Rechtslage und Technikstand festhalten. Kommunale Notbekanntmachungen werden abgesichert; zahlreiche Original- und Beglaubigungspflichten entfallen.",
+          "administrationImpact": "Kommunen müssen Verfahrensanweisungen, Kontroll- und Datenschutzkonzepte, Bescheidvorlagen, Planungsabläufe und Notbekanntmachungen anpassen; Anwärter sollten Amtsermittlung, Automation, Sicherungsbescheid und gestuftes Inkrafttreten beherrschen.",
+          "checkpoints": [
+            "Automatisierte Entscheidungen nur mit Rechts-, Datenschutz- und Qualitätskontrolle einsetzen",
+            "Art. 42b BayVwVfG und Stichtag 15.12.2026 in Genehmigungsverfahren vormerken",
+            "Elektronische Form- und Zustellungsänderungen erst ab 01.01.2027 anwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-726/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayVwVfG"
+        },
+        {
+          "title": "Bayerisches Bauturbo-Gesetz",
+          "kind": "Gesetz · Bauordnungsrecht",
+          "reference": "GVBl. 2026 S. 745; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; Genehmigungsfiktion nur für ab 01.01.2027 eingereichte Anträge; keine Rückwirkung",
+          "summary": "Wohnraumschaffung erhält überragendes öffentliches Interesse. Die BayBO erleichtert Aufstockungen, Dachausbau und Umbau zu Wohnraum und führt für bestimmte Verfahren eine Genehmigungsfiktion ein.",
+          "administrationImpact": "Bauordnung, Stadtplanung, Wohnungsbau und Feuerwehr müssen Prüfroutinen, Fristen, Brandschutzschnittstellen und Antragsinformationen bis Jahreswechsel aktualisieren.",
+          "checkpoints": [
+            "Eingangsdatum ab 01.01.2027 für die Fiktionsregel dokumentieren",
+            "Vorlagen und Online-Hinweise auf neue Wohnraumprivilegien prüfen",
+            "Brandschutz- und Nachweiszuständigkeiten im Einzelfall abgrenzen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-745/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBO"
+        },
+        {
+          "title": "Pflege- und Wohnqualitätsgesetz umfassend neu gefasst",
+          "kind": "Gesetz · Pflege-, Wohn- und Ordnungsrecht",
+          "reference": "GVBl. 2026 S. 750; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel",
+          "summary": "Anwendungsbereiche, Anforderungen an stationäre Einrichtungen und besondere Wohnformen, Prüf- und Eingriffsbefugnisse, ambulant betreute Wohnformen sowie Weiterbildung und Hygiene werden neu strukturiert.",
+          "administrationImpact": "FQA/Heimaufsicht muss Prüfschemata, Anzeigen, Beratung, Anordnungen, Formulare und Verweise auf die neue Artikelstruktur umstellen.",
+          "checkpoints": [
+            "Offene Verfahren zum Stichtag 01.01.2027 nach neuer Artikelstruktur prüfen",
+            "Formulare, Merkblätter und Prüfkataloge aktualisieren",
+            "Träger über neue Wohnform- und Qualitätsanforderungen informieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-750/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayPfleWoqG"
+        },
+        {
+          "title": "BayBG-Höchstbetrag für Sachschäden steigt",
+          "kind": "Verordnung · Beamtenrecht",
+          "reference": "GVBl. 2026 S. 836; Verordnung vom 16.11.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Der Höchstbetrag in Art. 96 Abs. 1 Satz 1 BayBG wird von 22.648 € auf 23.608 € angehoben.",
+          "administrationImpact": "Personalstellen kommunaler Dienstherren müssen Richtwerte, Prüfschemata und interne Hinweise für Sachschäden im Dienst ab 2027 aktualisieren; der neue Betrag ist ausbildungsrelevant.",
+          "checkpoints": [
+            "Schadensfälle nach maßgeblichem Ereignisdatum trennen",
+            "Personalhandbuch und Berechnungshilfen zum 01.01.2027 aktualisieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-836/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBG"
+        },
+        {
+          "title": "Bayerische Modellregionen festgesetzt",
+          "kind": "Verordnung · Kommunalrecht/Modellregionen",
+          "reference": "GVBl. 2026 S. 857 mit Anlage; BayMoV vom 30.11.2026",
+          "published": "14.12.2026",
+          "effective": "15.12.2026 bis spätestens 15.05.2031; einzelne Freistellungen enden früher",
+          "summary": "Benannte Kommunen und Landratsämter werden befristet von einzelnen landesrechtlichen Vorschriften freigestellt. In Schwaben betrifft dies den Landkreis Augsburg und die Stadt Memmingen; die Stadt Augsburg selbst ist nicht genannt.",
+          "administrationImpact": "Keine unmittelbare Freistellung für die Stadt Augsburg. Schnittstellen zum Landkreis Augsburg müssen dessen konkrete Schulbeförderungs-Ausnahme beachten.",
+          "checkpoints": [
+            "Stadt und Landkreis Augsburg nicht verwechseln",
+            "Freistellungsumfang und Laufzeit ausschließlich aus der Anlage bestimmen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-857/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Gewässerabgaben-Zuweisung und Heilquellenverfahren geändert",
+          "kind": "Verordnung · Wasser- und Verfahrensrecht",
+          "reference": "GVBl. 2026 S. 847; Verordnung vom 20.11.2026",
+          "published": "14.12.2026",
+          "effective": "15.12.2026; Sonderzahlungsfrist für Zuweisungen 2026 bis 20.12.2026; keine Rückwirkung",
+          "summary": "Die Zuweisungsverordnung wird auf Gewässerbenutzungsabgaben und aktuelle Besoldungsbestandteile umgestellt. Heilquellenanträge und Beteiligungen erfolgen künftig digital.",
+          "administrationImpact": "Umwelt-, Finanz- und Gesundheitsstellen müssen Abrechnungsgrundlagen, digitale Einreichungswege und Veröffentlichungsverweise anpassen.",
+          "checkpoints": [
+            "Sonderzahlungsfrist 20.12.2026 beachten",
+            "Heilquellen-Unterlagen ab 15.12.2026 digital führen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-847/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
           "kind": "Allgemeinverfügung · kommunales Marktrecht",
@@ -4413,8 +4670,172 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Keine neue einschlägige Änderung seit 12.12.2026. Jüngste Änderung bleibt die Augsburger Stadtmarkt-Allgemeinverfügung mit Inkrafttreten am 12.12.2026 und Befristung bis 31.07.2027.",
+      "intro": "Alle heute neu erfassten Änderungen aus GVBl. Nr. 23 vom 14.12.2026 mit Fundstelle, Inkrafttreten, Verwaltungsauswirkung und Prüfpunkten.",
       "changes": [
+        {
+          "title": "Fünftes Modernisierungsgesetz Bayern",
+          "kind": "Gesetz · allgemeines Verwaltungs- und Kommunalrecht",
+          "reference": "GVBl. 2026 S. 726; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "Überwiegend 15.12.2026; §§ 4–5 am 01.01.2027; § 19 am 15.03.2027; keine Rückwirkung",
+          "summary": "Vollautomatisierte Verwaltungsverfahren und KI werden grundsätzlich zugelassen, automatische Verwaltungsakte ausdrücklich ermöglicht, Dritt-Einwendungen können bei Genehmigungen auf konkrete Tatsachen begrenzt werden, und ein Sicherungsbescheid kann Rechtslage und Technikstand festhalten. Kommunale Notbekanntmachungen werden abgesichert; zahlreiche Original- und Beglaubigungspflichten entfallen.",
+          "administrationImpact": "Kommunen müssen Verfahrensanweisungen, Kontroll- und Datenschutzkonzepte, Bescheidvorlagen, Planungsabläufe und Notbekanntmachungen anpassen; Anwärter sollten Amtsermittlung, Automation, Sicherungsbescheid und gestuftes Inkrafttreten beherrschen.",
+          "checkpoints": [
+            "Automatisierte Entscheidungen nur mit Rechts-, Datenschutz- und Qualitätskontrolle einsetzen",
+            "Art. 42b BayVwVfG und Stichtag 15.12.2026 in Genehmigungsverfahren vormerken",
+            "Elektronische Form- und Zustellungsänderungen erst ab 01.01.2027 anwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-726/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayVwVfG"
+        },
+        {
+          "title": "Bayerisches Bauturbo-Gesetz",
+          "kind": "Gesetz · Bauordnungsrecht",
+          "reference": "GVBl. 2026 S. 745; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; Genehmigungsfiktion nur für ab 01.01.2027 eingereichte Anträge; keine Rückwirkung",
+          "summary": "Wohnraumschaffung erhält überragendes öffentliches Interesse. Die BayBO erleichtert Aufstockungen, Dachausbau und Umbau zu Wohnraum und führt für bestimmte Verfahren eine Genehmigungsfiktion ein.",
+          "administrationImpact": "Bauordnung, Stadtplanung, Wohnungsbau und Feuerwehr müssen Prüfroutinen, Fristen, Brandschutzschnittstellen und Antragsinformationen bis Jahreswechsel aktualisieren.",
+          "checkpoints": [
+            "Eingangsdatum ab 01.01.2027 für die Fiktionsregel dokumentieren",
+            "Vorlagen und Online-Hinweise auf neue Wohnraumprivilegien prüfen",
+            "Brandschutz- und Nachweiszuständigkeiten im Einzelfall abgrenzen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-745/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBO"
+        },
+        {
+          "title": "Pflege- und Wohnqualitätsgesetz umfassend neu gefasst",
+          "kind": "Gesetz · Pflege-, Wohn- und Ordnungsrecht",
+          "reference": "GVBl. 2026 S. 750; Gesetz vom 08.12.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel",
+          "summary": "Anwendungsbereiche, Anforderungen an stationäre Einrichtungen und besondere Wohnformen, Prüf- und Eingriffsbefugnisse, ambulant betreute Wohnformen sowie Weiterbildung und Hygiene werden neu strukturiert.",
+          "administrationImpact": "FQA/Heimaufsicht muss Prüfschemata, Anzeigen, Beratung, Anordnungen, Formulare und Verweise auf die neue Artikelstruktur umstellen.",
+          "checkpoints": [
+            "Offene Verfahren zum Stichtag 01.01.2027 nach neuer Artikelstruktur prüfen",
+            "Formulare, Merkblätter und Prüfkataloge aktualisieren",
+            "Träger über neue Wohnform- und Qualitätsanforderungen informieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-750/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayPfleWoqG"
+        },
+        {
+          "title": "BayBG-Höchstbetrag für Sachschäden steigt",
+          "kind": "Verordnung · Beamtenrecht",
+          "reference": "GVBl. 2026 S. 836; Verordnung vom 16.11.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Der Höchstbetrag in Art. 96 Abs. 1 Satz 1 BayBG wird von 22.648 € auf 23.608 € angehoben.",
+          "administrationImpact": "Personalstellen kommunaler Dienstherren müssen Richtwerte, Prüfschemata und interne Hinweise für Sachschäden im Dienst ab 2027 aktualisieren; der neue Betrag ist ausbildungsrelevant.",
+          "checkpoints": [
+            "Schadensfälle nach maßgeblichem Ereignisdatum trennen",
+            "Personalhandbuch und Berechnungshilfen zum 01.01.2027 aktualisieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-836/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBG"
+        },
+        {
+          "title": "Bayerische Modellregionen festgesetzt",
+          "kind": "Verordnung · Kommunalrecht/Modellregionen",
+          "reference": "GVBl. 2026 S. 857 mit Anlage; BayMoV vom 30.11.2026",
+          "published": "14.12.2026",
+          "effective": "15.12.2026 bis spätestens 15.05.2031; einzelne Freistellungen enden früher",
+          "summary": "Benannte Kommunen und Landratsämter werden befristet von einzelnen landesrechtlichen Vorschriften freigestellt. In Schwaben betrifft dies den Landkreis Augsburg und die Stadt Memmingen; die Stadt Augsburg selbst ist nicht genannt.",
+          "administrationImpact": "Keine unmittelbare Freistellung für die Stadt Augsburg. Schnittstellen zum Landkreis Augsburg müssen dessen konkrete Schulbeförderungs-Ausnahme beachten.",
+          "checkpoints": [
+            "Stadt und Landkreis Augsburg nicht verwechseln",
+            "Freistellungsumfang und Laufzeit ausschließlich aus der Anlage bestimmen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-857/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Gewässerabgaben-Zuweisung und Heilquellenverfahren geändert",
+          "kind": "Verordnung · Wasser- und Verfahrensrecht",
+          "reference": "GVBl. 2026 S. 847; Verordnung vom 20.11.2026",
+          "published": "14.12.2026",
+          "effective": "15.12.2026; Sonderzahlungsfrist für Zuweisungen 2026 bis 20.12.2026; keine Rückwirkung",
+          "summary": "Die Zuweisungsverordnung wird auf Gewässerbenutzungsabgaben und aktuelle Besoldungsbestandteile umgestellt. Heilquellenanträge und Beteiligungen erfolgen künftig digital.",
+          "administrationImpact": "Umwelt-, Finanz- und Gesundheitsstellen müssen Abrechnungsgrundlagen, digitale Einreichungswege und Veröffentlichungsverweise anpassen.",
+          "checkpoints": [
+            "Sonderzahlungsfrist 20.12.2026 beachten",
+            "Heilquellen-Unterlagen ab 15.12.2026 digital führen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-847/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Zuständigkeiten für elektronische Aufenthaltsüberwachung geregelt",
+          "kind": "Verordnung · Zuständigkeit/Gewaltschutz",
+          "reference": "GVBl. 2026 S. 833; Verordnung vom 01.12.2026",
+          "published": "14.12.2026",
+          "effective": "Zuständigkeitsregel 01.07.2027; Gerichtszahlungsänderung 01.01.2027",
+          "summary": "Für elektronische Aufenthaltsüberwachung nach dem Gewaltschutzgesetz werden die Gemeinsame Überwachungsstelle der Länder und die örtlichen Polizeipräsidien zuständig.",
+          "administrationImpact": "Kommunale Sicherheits- und Sozialstellen erhalten keine Hauptzuständigkeit, sollten aber Verweis- und Kooperationswege zu Polizei und Hilfesystemen aktualisieren.",
+          "checkpoints": [
+            "Neue Zuständigkeiten erst zum 01.07.2027 anwenden",
+            "Kooperations- und Notfallkontakte prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-833/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustV"
+        },
+        {
+          "title": "IHK-Zuständigkeitsregel bis 2030 verlängert",
+          "kind": "Verordnung · Zuständigkeitsrecht",
+          "reference": "GVBl. 2026 S. 845; Verordnung vom 19.11.2026",
+          "published": "14.12.2026",
+          "effective": "31.12.2026; keine Rückwirkung",
+          "summary": "In § 100 Abs. 2 ZustV wird die Befristung von 2026 auf 2030 verschoben.",
+          "administrationImpact": "Wirtschaftsverwaltung und Gewerbestellen können die bestehende Zuordnung weiterverwenden, müssen aber Befristungshinweise aktualisieren.",
+          "checkpoints": [
+            "Fristvermerke und Zuständigkeitsübersichten auf 2030 ändern"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-845/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustV"
+        },
+        {
+          "title": "Stadt Landsberg am Lech in die Digitale Bauantragsverordnung aufgenommen",
+          "kind": "Verordnung · digitaler Bauantrag",
+          "reference": "GVBl. 2026 S. 846; Verordnung vom 20.11.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Landsberg am Lech wird in § 1 Abs. 3 DBauV aufgenommen; für die Stadt Augsburg ändert sich dadurch keine Zuständigkeit.",
+          "administrationImpact": "Bei interkommunalen Verweisen und Zuständigkeitsauskünften ist die erweiterte Liste ab 2027 zu beachten.",
+          "checkpoints": [
+            "Keine Änderung des Augsburger Bauantragswegs behaupten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-846/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayDBauV"
+        },
+        {
+          "title": "Steuer-Zuständigkeitsverordnung neu geordnet",
+          "kind": "Verordnung · Steuerverwaltung",
+          "reference": "GVBl. 2026 S. 851; Verordnung vom 24.11.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Bezeichnungen und besondere Zuständigkeiten staatlicher Finanzämter werden umfangreich neu geordnet.",
+          "administrationImpact": "Kommunale Kassen und Steuerämter haben keine neue eigene Zuständigkeit, müssen bei Weiterleitungen und Schnittstellen aber die aktuelle Finanzamtszuständigkeit verwenden.",
+          "checkpoints": [
+            "Adress- und Weiterleitungsverzeichnisse zum Jahreswechsel aktualisieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-851/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustVSt"
+        },
+        {
+          "title": "Lehrerwochenstunden für Realschulen neu berechnet",
+          "kind": "Verordnung · Schulfinanzierung",
+          "reference": "GVBl. 2026 S. 861; Verordnung vom 01.12.2026",
+          "published": "14.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Art. 17 Abs. 2 Nr. 2 BaySchFG erhält neue Staffelwerte für Realschulen.",
+          "administrationImpact": "Schulverwaltung, Kämmerei und kommunale Realschulträger müssen die neuen Lehrerwochenstundenwerte in Planung und Abrechnung ab 2027 einpflegen.",
+          "checkpoints": [
+            "Rechenblätter und Haushaltsansätze auf die neue Staffel prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-861/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BaySchFG"
+        },
         {
           "title": "Samstagsöffnung des Augsburger Stadtmarkts bis Juli 2027 verlängert",
           "kind": "Allgemeinverfügung · kommunales Marktrecht",
