@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-14T06:02:00+01:00",
-  "checkedSources": "Geprüft am 14.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neuere Veröffentlichung; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – elf für Ausbildung oder Verwaltungspraxis relevante Änderungspakete neu erfasst; Bayern.Recht – erreichbar, neue konsolidierte Fassungen teilweise noch nicht auf den heute verkündeten Stand fortgeschrieben; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten Quellen waren abrufbar.",
+  "updatedAt": "2026-12-15T06:02:00+01:00",
+  "checkedSources": "Geprüft am 15.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung vom 06.04.2022 – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neuere Veröffentlichung; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – keine neuere Veröffentlichung; Bayern.Recht – erreichbar, konsolidierte Gültigkeitsstände geprüft; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Gegenüber dem verifizierten Prüftag 14.12.2026 keine neue einschlägige Veröffentlichung. Wesentliche Teile des Fünften Modernisierungsgesetzes sowie die Gewässerabgaben-/Heilquellen- und Modellregionenverordnungen gelten ab 15.12.2026. Alle festgelegten Quellen waren abrufbar.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 14.12.2026: GVBl. Nr. 23 bringt elf neu erfasste, für Ausbildung oder Verwaltungspraxis relevante Änderungspakete; die wichtigsten treten am 15.12.2026 oder 01.01.2027 in Kraft.",
+      "intro": "Prüfstand 15.12.2026: Keine neue einschlägige Veröffentlichung seit dem verifizierten Vortag; die elf am 14.12.2026 erfassten GVBl.-Änderungspakete bleiben aktuell, mehrere Regelungen gelten ab heute.",
       "changes": [
         {
           "title": "Fünftes Modernisierungsgesetz Bayern",
@@ -2454,7 +2454,7 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Jetzt wichtig: Modernisierungsgesetz ab 15.12.2026, Bauturbo, Pflege- und Wohnqualitätsrecht sowie neuer BayBG-Höchstbetrag ab 01.01.2027 in Arbeitsunterlagen und Prüfungsvorbereitung übernehmen.",
+      "intro": "Jetzt wichtig: Wesentliche Teile des Modernisierungsgesetzes sowie die Gewässerabgaben-/Heilquellen- und Modellregionenverordnungen gelten seit 15.12.2026; Bauturbo, Pflege- und Wohnqualitätsrecht sowie der neue BayBG-Höchstbetrag folgen am 01.01.2027.",
       "changes": [
         {
           "title": "Fünftes Modernisierungsgesetz Bayern",
@@ -4670,7 +4670,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Alle heute neu erfassten Änderungen aus GVBl. Nr. 23 vom 14.12.2026 mit Fundstelle, Inkrafttreten, Verwaltungsauswirkung und Prüfpunkten.",
+      "intro": "Keine neue einschlägige Veröffentlichung seit dem 14.12.2026. Nachstehend bleiben alle verifizierten Änderungen mit Fundstelle, Inkrafttreten, Verwaltungsauswirkung und Prüfpunkten erhalten.",
       "changes": [
         {
           "title": "Fünftes Modernisierungsgesetz Bayern",
