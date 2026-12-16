@@ -1,13 +1,141 @@
 {
-  "updatedAt": "2026-12-15T06:02:00+01:00",
-  "checkedSources": "Geprüft am 15.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung vom 06.04.2022 – keine Änderung; BayMBl. bis Nr. 547 vom 09.12.2026 – keine neuere Veröffentlichung; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – keine neuere Veröffentlichung; Bayern.Recht – erreichbar, konsolidierte Gültigkeitsstände geprüft; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Gegenüber dem verifizierten Prüftag 14.12.2026 keine neue einschlägige Veröffentlichung. Wesentliche Teile des Fünften Modernisierungsgesetzes sowie die Gewässerabgaben-/Heilquellen- und Modellregionenverordnungen gelten ab 15.12.2026. Alle festgelegten Quellen waren abrufbar.",
+  "updatedAt": "2026-12-16T06:06:59.071+01:00",
+  "checkedSources": "Geprüft am 16.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung vom 06.04.2022 – keine Änderung; BayMBl. bis Nr. 574 vom 16.12.2026 – acht für Ausbildung oder Kommunalverwaltung relevante Neuveröffentlichungen erfasst; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – keine neuere Veröffentlichung; Bayern.Recht – erreichbar, konsolidierte Fassungen geprüft; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten amtlichen Quellen waren abrufbar.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 15.12.2026: Keine neue einschlägige Veröffentlichung seit dem verifizierten Vortag; die elf am 14.12.2026 erfassten GVBl.-Änderungspakete bleiben aktuell, mehrere Regelungen gelten ab heute.",
+      "intro": "Prüfstand 16.12.2026: Acht neue einschlägige Veröffentlichungen im BayMBl. bis Nr. 574 wurden verifiziert und eingeordnet.",
       "changes": [
+        {
+          "title": "Kommunale Schwimmbadförderung wird angepasst",
+          "kind": "Verwaltungsvorschrift · kommunale Förderung",
+          "reference": "BayMBl. 2026 Nr. 574; Bekanntmachung vom 04.12.2026",
+          "published": "16.12.2026",
+          "effective": "31.12.2026; keine Rückwirkung",
+          "summary": "Das Sonderprogramm wird an die neuen VV zu Art. 44 BayHO angepasst. Neue Antrags-, Finanzierungs- und Nachweisformulare werden verbindlich; bei mehreren Kommunen sind getrennte Finanzübersichten nötig. Die Kostenrichtwerte steigen auf 17.330 Euro beziehungsweise 8,666 Mio. Euro, die Geltung wird bis 2029 verlängert.",
+          "administrationImpact": "Bau-, Sport-, Finanz- und Förderstellen müssen Formulare, Beschlussunterlagen, Kostenaufteilungen und Verwendungsnachweise umstellen. Für Augsburg ist dies bei eigenen oder interkommunalen Schwimmbadprojekten unmittelbar prüfenswert.",
+          "checkpoints": [
+            "Neue SPSF-Formblätter und kommunalen Organbeschluss verwenden",
+            "Förderfähige und nicht förderfähige Kosten getrennt ermitteln",
+            "Verwendungsnachweis innerhalb von sechs Monaten nach Bewilligungszeitraum vorlegen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-574/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Förderrichtlinie Demenz und Teilhabe geändert",
+          "kind": "Verwaltungsvorschrift · Sozialförderung",
+          "reference": "BayMBl. 2026 Nr. 573; Bekanntmachung vom 03.12.2026",
+          "published": "16.12.2026",
+          "effective": "31.12.2026; keine Rückwirkung",
+          "summary": "Nachweise sind künftig um eine Belegliste zu ergänzen. Der Bayerische Demenzpreis wird nur noch alle zwei Jahre mit bis zu drei Preisen vergeben; die maßgebliche Altersangabe wird von 18 auf 30 erhöht. Die Richtlinie läuft nun bis Ende 2029.",
+          "administrationImpact": "Kommunale Sozialplanung, Seniorenarbeit und geförderte Träger sollten Antrags- und Verwendungsnachweise sowie Fristen und Projektkommunikation anpassen.",
+          "checkpoints": [
+            "Belegliste in Nachweisverfahren ergänzen",
+            "Zweijahresrhythmus des Demenzpreises berücksichtigen",
+            "Förder- und Projektunterlagen auf Laufzeit bis 2029 aktualisieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-573/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Modulare Qualifizierung im Gesundheitsressort geregelt",
+          "kind": "Verwaltungsvorschrift · Beamtenlaufbahnrecht",
+          "reference": "BayMBl. 2026 Nr. 572; Bekanntmachung vom 02.12.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026; keine Rückwirkung",
+          "summary": "Für das Staatsministerium für Gesundheit, Pflege und Prävention und dessen Geschäftsbereich wird ein eigenes Konzept zur modularen Qualifizierung eingeführt. Es regelt Auswahl, Mindestdauer, Anrechnung, Barrierefreiheit, Prüfungen und den Abschluss für Ämter ab A 7, A 10 und A 14.",
+          "administrationImpact": "Keine unmittelbare Geltung für die Stadt Augsburg. Für Anwärter ist die Systematik des Art. 20 LlbG und der späteren modularen Qualifizierung ein nützliches Vergleichsbeispiel; kommunale Personalstellen dürfen sie nicht ungeprüft übernehmen.",
+          "checkpoints": [
+            "Geltungsbereich auf StMGP und dessen Geschäftsbereich begrenzen",
+            "Nicht mit kommunalen Qualifizierungskonzepten verwechseln",
+            "Barrierefreiheit und Nachteilsausgleich als Verfahrenspflicht beachten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-572/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Landesausschuss für Berufsbildung wird digitaler",
+          "kind": "Verwaltungsvorschrift · Berufsbildungsorganisation",
+          "reference": "BayMBl. 2026 Nr. 571; Bekanntmachung vom 03.12.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026; keine Rückwirkung",
+          "summary": "Anträge, Erklärungen, Abstimmungen und Unterzeichnungen in der Geschäftsordnung können künftig neben der Schriftform auch elektronisch erfolgen.",
+          "administrationImpact": "Die Änderung gilt unmittelbar nur für den Landesausschuss für Berufsbildung. Sie zeigt aber den fortschreitenden Ersatz rein schriftlicher Abläufe durch elektronische Verfahren in öffentlichen Gremien.",
+          "checkpoints": [
+            "Elektronische Form in den betroffenen Geschäftsordnungsvorgängen zulassen",
+            "Authentizität und nachvollziehbare Aktenführung sichern",
+            "Keine automatische Übertragung auf andere Gremienordnungen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-571/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Arzneimittel-Einzelhandel: neue Vollzugshinweise für Gemeinden und Kreisverwaltungsbehörden",
+          "kind": "Verwaltungsvorschrift · Gesundheits- und Ordnungsrecht",
+          "reference": "BayMBl. 2026 Nr. 569; Bekanntmachung vom 30.11.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026 bis 16.12.2031; Vorgängerbekanntmachungen treten mit Ablauf des 16.12.2026 außer Kraft",
+          "summary": "Die Bekanntmachung bündelt Zuständigkeiten und Verfahren für Anzeigen des Arzneimittel-Einzelhandels außerhalb von Apotheken, regelmäßige unangemeldete Kontrollen, Proben, Mängelmaßnahmen, Ordnungswidrigkeiten sowie Schengen-Bescheinigungen für Betäubungsmittel.",
+          "administrationImpact": "Für die kreisfreie Stadt Augsburg ist die Regelung direkt relevant: Als Gemeinde nimmt sie Anzeigen entgegen, als Kreisverwaltungsbehörde überwacht sie Betriebe und verfolgt Verstöße; das Gesundheitsamt beglaubigt Schengen-Bescheinigungen.",
+          "checkpoints": [
+            "Anzeigeverfahren und dreifache Formularbearbeitung einrichten",
+            "Betriebe grundsätzlich im Zweijahresrhythmus unangemeldet kontrollieren",
+            "Vorgängererlasse ab 17.12.2026 nicht mehr verwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-569/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Dorferneuerungsrichtlinien bis Ende 2028 verlängert",
+          "kind": "Verwaltungsvorschrift · Dorfentwicklung",
+          "reference": "BayMBl. 2026 Nr. 568; Bekanntmachung vom 25.11.2026",
+          "published": "16.12.2026",
+          "effective": "mit Wirkung vom 31.12.2026; keine Rückwirkung auf abgeschlossene Sachverhalte",
+          "summary": "Die bisher bis Ende 2026 befristeten Dorferneuerungsrichtlinien gelten bis zum 31.12.2028 weiter, sofern nicht vorher eine Nachfolgeregelung erlassen wird.",
+          "administrationImpact": "Für ländliche Gemeinden, Ämter für Ländliche Entwicklung und beteiligte kommunale Projektträger bleibt die Fördergrundlage erhalten. Für die Stadt Augsburg besteht regelmäßig keine unmittelbare Antragsrelevanz.",
+          "checkpoints": [
+            "Projekt- und Förderplanung auf neue Laufzeit ausrichten",
+            "Vor Antrag prüfen, ob inzwischen eine Nachfolgeregelung gilt",
+            "Keine unmittelbare Augsburg-Wirkung unterstellen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-568/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Veraltete bayerische IfSG-Schulbekanntmachung wird aufgehoben",
+          "kind": "Verwaltungsvorschrift · Schulgesundheit",
+          "reference": "BayMBl. 2026 Nr. 567; gemeinsame Bekanntmachung vom 26.11.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Die bayerische Vollzugsbekanntmachung von 2002/2003 zu §§ 33 bis 36 IfSG in Schulen wird ersatzlos aufgehoben. Maßgeblich bleiben das aktuelle Bundesrecht und aktuelle fachliche Vollzugshinweise.",
+          "administrationImpact": "Schulverwaltung, Gesundheitsamt, Schulträger und Gebäudemanagement müssen alte Verweise aus Merkblättern, Abläufen und Vorlagen entfernen und bei Infektionsfällen die aktuellen Rechts- und Fachgrundlagen nutzen.",
+          "checkpoints": [
+            "Alte Bekanntmachung ab 17.12.2026 nicht mehr zitieren",
+            "Schul- und Gesundheitsamtsvorlagen auf aktuelle Grundlagen prüfen",
+            "Zuständigkeiten zwischen Schule, Gesundheitsamt und Sachaufwandsträger sauber trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-567/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Vollzugsvorschrift zur Förderung der Erwachsenenbildung",
+          "kind": "Verwaltungsvorschrift · Bildungs- und Zuwendungsrecht",
+          "reference": "BayMBl. 2026 Nr. 566; Bekanntmachung vom 02.12.2026",
+          "published": "16.12.2026",
+          "effective": "rückwirkend zum 01.01.2026; Außerkrafttreten 31.12.2029",
+          "summary": "Die Vorschrift regelt institutionelle Förderung, Textform und elektronische Kommunikation, Qualitätsmanagement, interne Kontrollen, Eigenanteile, Verwendungsnachweise, Mindestleistungsdaten, Online-Lernen und zusätzliche Teilhabeförderung. Kommunale Regiearbeiten sind grundsätzlich nicht förderfähig.",
+          "administrationImpact": "Kommunale Volkshochschulen, Bildungsstellen, Kämmereien und geförderte Träger müssen Organisation, Statistik, Kostenstellen, Nachweise und digitale Kommunikation an die neuen Vorgaben anpassen; die Rückwirkung auf das Förderjahr 2026 ist besonders zu prüfen.",
+          "checkpoints": [
+            "Förderjahr 2026 rückwirkend anhand der neuen Regeln prüfen",
+            "Verbindliche Formulare und elektronische Nachweise verwenden",
+            "Mindestens zehn Prozent der Letztempfänger-Nachweise vertieft prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-566/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Fünftes Modernisierungsgesetz Bayern",
           "kind": "Gesetz · allgemeines Verwaltungs- und Kommunalrecht",
@@ -2454,8 +2582,88 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Jetzt wichtig: Wesentliche Teile des Modernisierungsgesetzes sowie die Gewässerabgaben-/Heilquellen- und Modellregionenverordnungen gelten seit 15.12.2026; Bauturbo, Pflege- und Wohnqualitätsrecht sowie der neue BayBG-Höchstbetrag folgen am 01.01.2027.",
+      "intro": "Jetzt wichtig: Ab 17.12.2026 gelten neue kommunale Vollzugshinweise zum Arzneimittel-Einzelhandel; die alte IfSG-Schulbekanntmachung entfällt. Schwimmbad-, Demenz- und Dorferneuerungsförderung ändern sich zum Jahresende.",
       "changes": [
+        {
+          "title": "Kommunale Schwimmbadförderung wird angepasst",
+          "kind": "Verwaltungsvorschrift · kommunale Förderung",
+          "reference": "BayMBl. 2026 Nr. 574; Bekanntmachung vom 04.12.2026",
+          "published": "16.12.2026",
+          "effective": "31.12.2026; keine Rückwirkung",
+          "summary": "Das Sonderprogramm wird an die neuen VV zu Art. 44 BayHO angepasst. Neue Antrags-, Finanzierungs- und Nachweisformulare werden verbindlich; bei mehreren Kommunen sind getrennte Finanzübersichten nötig. Die Kostenrichtwerte steigen auf 17.330 Euro beziehungsweise 8,666 Mio. Euro, die Geltung wird bis 2029 verlängert.",
+          "administrationImpact": "Bau-, Sport-, Finanz- und Förderstellen müssen Formulare, Beschlussunterlagen, Kostenaufteilungen und Verwendungsnachweise umstellen. Für Augsburg ist dies bei eigenen oder interkommunalen Schwimmbadprojekten unmittelbar prüfenswert.",
+          "checkpoints": [
+            "Neue SPSF-Formblätter und kommunalen Organbeschluss verwenden",
+            "Förderfähige und nicht förderfähige Kosten getrennt ermitteln",
+            "Verwendungsnachweis innerhalb von sechs Monaten nach Bewilligungszeitraum vorlegen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-574/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Förderrichtlinie Demenz und Teilhabe geändert",
+          "kind": "Verwaltungsvorschrift · Sozialförderung",
+          "reference": "BayMBl. 2026 Nr. 573; Bekanntmachung vom 03.12.2026",
+          "published": "16.12.2026",
+          "effective": "31.12.2026; keine Rückwirkung",
+          "summary": "Nachweise sind künftig um eine Belegliste zu ergänzen. Der Bayerische Demenzpreis wird nur noch alle zwei Jahre mit bis zu drei Preisen vergeben; die maßgebliche Altersangabe wird von 18 auf 30 erhöht. Die Richtlinie läuft nun bis Ende 2029.",
+          "administrationImpact": "Kommunale Sozialplanung, Seniorenarbeit und geförderte Träger sollten Antrags- und Verwendungsnachweise sowie Fristen und Projektkommunikation anpassen.",
+          "checkpoints": [
+            "Belegliste in Nachweisverfahren ergänzen",
+            "Zweijahresrhythmus des Demenzpreises berücksichtigen",
+            "Förder- und Projektunterlagen auf Laufzeit bis 2029 aktualisieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-573/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Arzneimittel-Einzelhandel: neue Vollzugshinweise für Gemeinden und Kreisverwaltungsbehörden",
+          "kind": "Verwaltungsvorschrift · Gesundheits- und Ordnungsrecht",
+          "reference": "BayMBl. 2026 Nr. 569; Bekanntmachung vom 30.11.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026 bis 16.12.2031; Vorgängerbekanntmachungen treten mit Ablauf des 16.12.2026 außer Kraft",
+          "summary": "Die Bekanntmachung bündelt Zuständigkeiten und Verfahren für Anzeigen des Arzneimittel-Einzelhandels außerhalb von Apotheken, regelmäßige unangemeldete Kontrollen, Proben, Mängelmaßnahmen, Ordnungswidrigkeiten sowie Schengen-Bescheinigungen für Betäubungsmittel.",
+          "administrationImpact": "Für die kreisfreie Stadt Augsburg ist die Regelung direkt relevant: Als Gemeinde nimmt sie Anzeigen entgegen, als Kreisverwaltungsbehörde überwacht sie Betriebe und verfolgt Verstöße; das Gesundheitsamt beglaubigt Schengen-Bescheinigungen.",
+          "checkpoints": [
+            "Anzeigeverfahren und dreifache Formularbearbeitung einrichten",
+            "Betriebe grundsätzlich im Zweijahresrhythmus unangemeldet kontrollieren",
+            "Vorgängererlasse ab 17.12.2026 nicht mehr verwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-569/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Veraltete bayerische IfSG-Schulbekanntmachung wird aufgehoben",
+          "kind": "Verwaltungsvorschrift · Schulgesundheit",
+          "reference": "BayMBl. 2026 Nr. 567; gemeinsame Bekanntmachung vom 26.11.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Die bayerische Vollzugsbekanntmachung von 2002/2003 zu §§ 33 bis 36 IfSG in Schulen wird ersatzlos aufgehoben. Maßgeblich bleiben das aktuelle Bundesrecht und aktuelle fachliche Vollzugshinweise.",
+          "administrationImpact": "Schulverwaltung, Gesundheitsamt, Schulträger und Gebäudemanagement müssen alte Verweise aus Merkblättern, Abläufen und Vorlagen entfernen und bei Infektionsfällen die aktuellen Rechts- und Fachgrundlagen nutzen.",
+          "checkpoints": [
+            "Alte Bekanntmachung ab 17.12.2026 nicht mehr zitieren",
+            "Schul- und Gesundheitsamtsvorlagen auf aktuelle Grundlagen prüfen",
+            "Zuständigkeiten zwischen Schule, Gesundheitsamt und Sachaufwandsträger sauber trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-567/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Vollzugsvorschrift zur Förderung der Erwachsenenbildung",
+          "kind": "Verwaltungsvorschrift · Bildungs- und Zuwendungsrecht",
+          "reference": "BayMBl. 2026 Nr. 566; Bekanntmachung vom 02.12.2026",
+          "published": "16.12.2026",
+          "effective": "rückwirkend zum 01.01.2026; Außerkrafttreten 31.12.2029",
+          "summary": "Die Vorschrift regelt institutionelle Förderung, Textform und elektronische Kommunikation, Qualitätsmanagement, interne Kontrollen, Eigenanteile, Verwendungsnachweise, Mindestleistungsdaten, Online-Lernen und zusätzliche Teilhabeförderung. Kommunale Regiearbeiten sind grundsätzlich nicht förderfähig.",
+          "administrationImpact": "Kommunale Volkshochschulen, Bildungsstellen, Kämmereien und geförderte Träger müssen Organisation, Statistik, Kostenstellen, Nachweise und digitale Kommunikation an die neuen Vorgaben anpassen; die Rückwirkung auf das Förderjahr 2026 ist besonders zu prüfen.",
+          "checkpoints": [
+            "Förderjahr 2026 rückwirkend anhand der neuen Regeln prüfen",
+            "Verbindliche Formulare und elektronische Nachweise verwenden",
+            "Mindestens zehn Prozent der Letztempfänger-Nachweise vertieft prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-566/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Fünftes Modernisierungsgesetz Bayern",
           "kind": "Gesetz · allgemeines Verwaltungs- und Kommunalrecht",
@@ -4670,8 +4878,136 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Keine neue einschlägige Veröffentlichung seit dem 14.12.2026. Nachstehend bleiben alle verifizierten Änderungen mit Fundstelle, Inkrafttreten, Verwaltungsauswirkung und Prüfpunkten erhalten.",
+      "intro": "Acht neue BayMBl.-Veröffentlichungen vom 16.12.2026 mit Fundstelle, Inkrafttreten, Verwaltungsauswirkung und Handlungspunkten; frühere verifizierte Änderungen bleiben erhalten.",
       "changes": [
+        {
+          "title": "Kommunale Schwimmbadförderung wird angepasst",
+          "kind": "Verwaltungsvorschrift · kommunale Förderung",
+          "reference": "BayMBl. 2026 Nr. 574; Bekanntmachung vom 04.12.2026",
+          "published": "16.12.2026",
+          "effective": "31.12.2026; keine Rückwirkung",
+          "summary": "Das Sonderprogramm wird an die neuen VV zu Art. 44 BayHO angepasst. Neue Antrags-, Finanzierungs- und Nachweisformulare werden verbindlich; bei mehreren Kommunen sind getrennte Finanzübersichten nötig. Die Kostenrichtwerte steigen auf 17.330 Euro beziehungsweise 8,666 Mio. Euro, die Geltung wird bis 2029 verlängert.",
+          "administrationImpact": "Bau-, Sport-, Finanz- und Förderstellen müssen Formulare, Beschlussunterlagen, Kostenaufteilungen und Verwendungsnachweise umstellen. Für Augsburg ist dies bei eigenen oder interkommunalen Schwimmbadprojekten unmittelbar prüfenswert.",
+          "checkpoints": [
+            "Neue SPSF-Formblätter und kommunalen Organbeschluss verwenden",
+            "Förderfähige und nicht förderfähige Kosten getrennt ermitteln",
+            "Verwendungsnachweis innerhalb von sechs Monaten nach Bewilligungszeitraum vorlegen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-574/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Förderrichtlinie Demenz und Teilhabe geändert",
+          "kind": "Verwaltungsvorschrift · Sozialförderung",
+          "reference": "BayMBl. 2026 Nr. 573; Bekanntmachung vom 03.12.2026",
+          "published": "16.12.2026",
+          "effective": "31.12.2026; keine Rückwirkung",
+          "summary": "Nachweise sind künftig um eine Belegliste zu ergänzen. Der Bayerische Demenzpreis wird nur noch alle zwei Jahre mit bis zu drei Preisen vergeben; die maßgebliche Altersangabe wird von 18 auf 30 erhöht. Die Richtlinie läuft nun bis Ende 2029.",
+          "administrationImpact": "Kommunale Sozialplanung, Seniorenarbeit und geförderte Träger sollten Antrags- und Verwendungsnachweise sowie Fristen und Projektkommunikation anpassen.",
+          "checkpoints": [
+            "Belegliste in Nachweisverfahren ergänzen",
+            "Zweijahresrhythmus des Demenzpreises berücksichtigen",
+            "Förder- und Projektunterlagen auf Laufzeit bis 2029 aktualisieren"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-573/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Modulare Qualifizierung im Gesundheitsressort geregelt",
+          "kind": "Verwaltungsvorschrift · Beamtenlaufbahnrecht",
+          "reference": "BayMBl. 2026 Nr. 572; Bekanntmachung vom 02.12.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026; keine Rückwirkung",
+          "summary": "Für das Staatsministerium für Gesundheit, Pflege und Prävention und dessen Geschäftsbereich wird ein eigenes Konzept zur modularen Qualifizierung eingeführt. Es regelt Auswahl, Mindestdauer, Anrechnung, Barrierefreiheit, Prüfungen und den Abschluss für Ämter ab A 7, A 10 und A 14.",
+          "administrationImpact": "Keine unmittelbare Geltung für die Stadt Augsburg. Für Anwärter ist die Systematik des Art. 20 LlbG und der späteren modularen Qualifizierung ein nützliches Vergleichsbeispiel; kommunale Personalstellen dürfen sie nicht ungeprüft übernehmen.",
+          "checkpoints": [
+            "Geltungsbereich auf StMGP und dessen Geschäftsbereich begrenzen",
+            "Nicht mit kommunalen Qualifizierungskonzepten verwechseln",
+            "Barrierefreiheit und Nachteilsausgleich als Verfahrenspflicht beachten"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-572/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Landesausschuss für Berufsbildung wird digitaler",
+          "kind": "Verwaltungsvorschrift · Berufsbildungsorganisation",
+          "reference": "BayMBl. 2026 Nr. 571; Bekanntmachung vom 03.12.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026; keine Rückwirkung",
+          "summary": "Anträge, Erklärungen, Abstimmungen und Unterzeichnungen in der Geschäftsordnung können künftig neben der Schriftform auch elektronisch erfolgen.",
+          "administrationImpact": "Die Änderung gilt unmittelbar nur für den Landesausschuss für Berufsbildung. Sie zeigt aber den fortschreitenden Ersatz rein schriftlicher Abläufe durch elektronische Verfahren in öffentlichen Gremien.",
+          "checkpoints": [
+            "Elektronische Form in den betroffenen Geschäftsordnungsvorgängen zulassen",
+            "Authentizität und nachvollziehbare Aktenführung sichern",
+            "Keine automatische Übertragung auf andere Gremienordnungen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-571/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Arzneimittel-Einzelhandel: neue Vollzugshinweise für Gemeinden und Kreisverwaltungsbehörden",
+          "kind": "Verwaltungsvorschrift · Gesundheits- und Ordnungsrecht",
+          "reference": "BayMBl. 2026 Nr. 569; Bekanntmachung vom 30.11.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026 bis 16.12.2031; Vorgängerbekanntmachungen treten mit Ablauf des 16.12.2026 außer Kraft",
+          "summary": "Die Bekanntmachung bündelt Zuständigkeiten und Verfahren für Anzeigen des Arzneimittel-Einzelhandels außerhalb von Apotheken, regelmäßige unangemeldete Kontrollen, Proben, Mängelmaßnahmen, Ordnungswidrigkeiten sowie Schengen-Bescheinigungen für Betäubungsmittel.",
+          "administrationImpact": "Für die kreisfreie Stadt Augsburg ist die Regelung direkt relevant: Als Gemeinde nimmt sie Anzeigen entgegen, als Kreisverwaltungsbehörde überwacht sie Betriebe und verfolgt Verstöße; das Gesundheitsamt beglaubigt Schengen-Bescheinigungen.",
+          "checkpoints": [
+            "Anzeigeverfahren und dreifache Formularbearbeitung einrichten",
+            "Betriebe grundsätzlich im Zweijahresrhythmus unangemeldet kontrollieren",
+            "Vorgängererlasse ab 17.12.2026 nicht mehr verwenden"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-569/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Dorferneuerungsrichtlinien bis Ende 2028 verlängert",
+          "kind": "Verwaltungsvorschrift · Dorfentwicklung",
+          "reference": "BayMBl. 2026 Nr. 568; Bekanntmachung vom 25.11.2026",
+          "published": "16.12.2026",
+          "effective": "mit Wirkung vom 31.12.2026; keine Rückwirkung auf abgeschlossene Sachverhalte",
+          "summary": "Die bisher bis Ende 2026 befristeten Dorferneuerungsrichtlinien gelten bis zum 31.12.2028 weiter, sofern nicht vorher eine Nachfolgeregelung erlassen wird.",
+          "administrationImpact": "Für ländliche Gemeinden, Ämter für Ländliche Entwicklung und beteiligte kommunale Projektträger bleibt die Fördergrundlage erhalten. Für die Stadt Augsburg besteht regelmäßig keine unmittelbare Antragsrelevanz.",
+          "checkpoints": [
+            "Projekt- und Förderplanung auf neue Laufzeit ausrichten",
+            "Vor Antrag prüfen, ob inzwischen eine Nachfolgeregelung gilt",
+            "Keine unmittelbare Augsburg-Wirkung unterstellen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-568/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Veraltete bayerische IfSG-Schulbekanntmachung wird aufgehoben",
+          "kind": "Verwaltungsvorschrift · Schulgesundheit",
+          "reference": "BayMBl. 2026 Nr. 567; gemeinsame Bekanntmachung vom 26.11.2026",
+          "published": "16.12.2026",
+          "effective": "17.12.2026; keine Übergangs- oder Rückwirkungsregel",
+          "summary": "Die bayerische Vollzugsbekanntmachung von 2002/2003 zu §§ 33 bis 36 IfSG in Schulen wird ersatzlos aufgehoben. Maßgeblich bleiben das aktuelle Bundesrecht und aktuelle fachliche Vollzugshinweise.",
+          "administrationImpact": "Schulverwaltung, Gesundheitsamt, Schulträger und Gebäudemanagement müssen alte Verweise aus Merkblättern, Abläufen und Vorlagen entfernen und bei Infektionsfällen die aktuellen Rechts- und Fachgrundlagen nutzen.",
+          "checkpoints": [
+            "Alte Bekanntmachung ab 17.12.2026 nicht mehr zitieren",
+            "Schul- und Gesundheitsamtsvorlagen auf aktuelle Grundlagen prüfen",
+            "Zuständigkeiten zwischen Schule, Gesundheitsamt und Sachaufwandsträger sauber trennen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-567/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Vollzugsvorschrift zur Förderung der Erwachsenenbildung",
+          "kind": "Verwaltungsvorschrift · Bildungs- und Zuwendungsrecht",
+          "reference": "BayMBl. 2026 Nr. 566; Bekanntmachung vom 02.12.2026",
+          "published": "16.12.2026",
+          "effective": "rückwirkend zum 01.01.2026; Außerkrafttreten 31.12.2029",
+          "summary": "Die Vorschrift regelt institutionelle Förderung, Textform und elektronische Kommunikation, Qualitätsmanagement, interne Kontrollen, Eigenanteile, Verwendungsnachweise, Mindestleistungsdaten, Online-Lernen und zusätzliche Teilhabeförderung. Kommunale Regiearbeiten sind grundsätzlich nicht förderfähig.",
+          "administrationImpact": "Kommunale Volkshochschulen, Bildungsstellen, Kämmereien und geförderte Träger müssen Organisation, Statistik, Kostenstellen, Nachweise und digitale Kommunikation an die neuen Vorgaben anpassen; die Rückwirkung auf das Förderjahr 2026 ist besonders zu prüfen.",
+          "checkpoints": [
+            "Förderjahr 2026 rückwirkend anhand der neuen Regeln prüfen",
+            "Verbindliche Formulare und elektronische Nachweise verwenden",
+            "Mindestens zehn Prozent der Letztempfänger-Nachweise vertieft prüfen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-566/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Fünftes Modernisierungsgesetz Bayern",
           "kind": "Gesetz · allgemeines Verwaltungs- und Kommunalrecht",
