@@ -1,13 +1,29 @@
 {
-  "updatedAt": "2026-12-16T06:06:59.071+01:00",
-  "checkedSources": "Geprüft am 16.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung vom 06.04.2022 – keine Änderung; BayMBl. bis Nr. 574 vom 16.12.2026 – acht für Ausbildung oder Kommunalverwaltung relevante Neuveröffentlichungen erfasst; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – keine neuere Veröffentlichung; Bayern.Recht – erreichbar, konsolidierte Fassungen geprüft; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten amtlichen Quellen waren abrufbar.",
+  "updatedAt": "2026-12-17T06:04:25+01:00",
+  "checkedSources": "Geprüft am 17.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung vom 06.04.2022 – keine Änderung; BayMBl. bis Nr. 574 vom 16.12.2026 – keine neuere Veröffentlichung, die bereits erfassten Nrn. 572, 571, 569 und 567 treten heute in Kraft; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – keine neuere Veröffentlichung; Bayern.Recht – erreichbar, konsolidierte Fassungen geprüft; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Alle festgelegten amtlichen Quellen waren abrufbar.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 16.12.2026: Acht neue einschlägige Veröffentlichungen im BayMBl. bis Nr. 574 wurden verifiziert und eingeordnet.",
+      "intro": "Prüfstand 17.12.2026: Keine neue einschlägige Veröffentlichung; vier bereits erfasste BayMBl.-Bekanntmachungen gelten ab heute.",
       "changes": [
+        {
+          "title": "Tagesprüfung 17.12.2026: keine neue einschlägige Veröffentlichung",
+          "kind": "Amtliche Tagesprüfung",
+          "reference": "BVS QE2nVD 2026/2028; BayMBl. bis Nr. 574; GVBl. bis S. 861; Augsburg Amtsblatt Nr. 49/50; RABl. Schwaben Nr. 21",
+          "published": "17.12.2026 (Prüftag; keine neue Veröffentlichung)",
+          "effective": "Keine neue Rechtsänderung; BayMBl. Nrn. 572, 571, 569 und 567 gelten ab 17.12.2026",
+          "summary": "Seit dem verifizierten Prüfstand vom 16.12.2026 ist in den festgelegten amtlichen Primärquellen keine neue einschlägige Veröffentlichung erschienen. Alle Quellen waren erreichbar. Vier bereits am Vortag erfasste BayMBl.-Bekanntmachungen gelten ab heute.",
+          "administrationImpact": "Aus der heutigen Veröffentlichungslage entsteht kein zusätzlicher Umstellungsbedarf. Kommunalverwaltung und Ausbildung sollten die bereits erfassten, heute wirksam werdenden Vorgaben zu modularer Qualifizierung, elektronischen Verfahren, Arzneimittel-Einzelhandel und IfSG-Schulhinweisen beachten.",
+          "checkpoints": [
+            "BayMBl. Nrn. 572, 571, 569 und 567 ab heute im Vollzug berücksichtigen",
+            "Keine neue Publikation als Rechtsänderung ausgeben",
+            "Amtliche Quellen beim nächsten Prüflauf erneut vollständig abgleichen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
         {
           "title": "Kommunale Schwimmbadförderung wird angepasst",
           "kind": "Verwaltungsvorschrift · kommunale Förderung",
@@ -2582,8 +2598,24 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Jetzt wichtig: Ab 17.12.2026 gelten neue kommunale Vollzugshinweise zum Arzneimittel-Einzelhandel; die alte IfSG-Schulbekanntmachung entfällt. Schwimmbad-, Demenz- und Dorferneuerungsförderung ändern sich zum Jahresende.",
+      "intro": "Jetzt wichtig: Die bereits erfassten BayMBl. Nrn. 572, 571, 569 und 567 gelten ab 17.12.2026; aus der heutigen Veröffentlichungslage entsteht kein weiterer Umstellungsbedarf.",
       "changes": [
+        {
+          "title": "Tagesprüfung 17.12.2026: keine neue einschlägige Veröffentlichung",
+          "kind": "Amtliche Tagesprüfung",
+          "reference": "BVS QE2nVD 2026/2028; BayMBl. bis Nr. 574; GVBl. bis S. 861; Augsburg Amtsblatt Nr. 49/50; RABl. Schwaben Nr. 21",
+          "published": "17.12.2026 (Prüftag; keine neue Veröffentlichung)",
+          "effective": "Keine neue Rechtsänderung; BayMBl. Nrn. 572, 571, 569 und 567 gelten ab 17.12.2026",
+          "summary": "Seit dem verifizierten Prüfstand vom 16.12.2026 ist in den festgelegten amtlichen Primärquellen keine neue einschlägige Veröffentlichung erschienen. Alle Quellen waren erreichbar. Vier bereits am Vortag erfasste BayMBl.-Bekanntmachungen gelten ab heute.",
+          "administrationImpact": "Aus der heutigen Veröffentlichungslage entsteht kein zusätzlicher Umstellungsbedarf. Kommunalverwaltung und Ausbildung sollten die bereits erfassten, heute wirksam werdenden Vorgaben zu modularer Qualifizierung, elektronischen Verfahren, Arzneimittel-Einzelhandel und IfSG-Schulhinweisen beachten.",
+          "checkpoints": [
+            "BayMBl. Nrn. 572, 571, 569 und 567 ab heute im Vollzug berücksichtigen",
+            "Keine neue Publikation als Rechtsänderung ausgeben",
+            "Amtliche Quellen beim nächsten Prüflauf erneut vollständig abgleichen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
         {
           "title": "Kommunale Schwimmbadförderung wird angepasst",
           "kind": "Verwaltungsvorschrift · kommunale Förderung",
@@ -4878,8 +4910,24 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Acht neue BayMBl.-Veröffentlichungen vom 16.12.2026 mit Fundstelle, Inkrafttreten, Verwaltungsauswirkung und Handlungspunkten; frühere verifizierte Änderungen bleiben erhalten.",
+      "intro": "Tagesprüfung 17.12.2026 ohne neue einschlägige Veröffentlichung; frühere verifizierte Änderungen bleiben mit Fundstelle und Handlungspunkten erhalten.",
       "changes": [
+        {
+          "title": "Tagesprüfung 17.12.2026: keine neue einschlägige Veröffentlichung",
+          "kind": "Amtliche Tagesprüfung",
+          "reference": "BVS QE2nVD 2026/2028; BayMBl. bis Nr. 574; GVBl. bis S. 861; Augsburg Amtsblatt Nr. 49/50; RABl. Schwaben Nr. 21",
+          "published": "17.12.2026 (Prüftag; keine neue Veröffentlichung)",
+          "effective": "Keine neue Rechtsänderung; BayMBl. Nrn. 572, 571, 569 und 567 gelten ab 17.12.2026",
+          "summary": "Seit dem verifizierten Prüfstand vom 16.12.2026 ist in den festgelegten amtlichen Primärquellen keine neue einschlägige Veröffentlichung erschienen. Alle Quellen waren erreichbar. Vier bereits am Vortag erfasste BayMBl.-Bekanntmachungen gelten ab heute.",
+          "administrationImpact": "Aus der heutigen Veröffentlichungslage entsteht kein zusätzlicher Umstellungsbedarf. Kommunalverwaltung und Ausbildung sollten die bereits erfassten, heute wirksam werdenden Vorgaben zu modularer Qualifizierung, elektronischen Verfahren, Arzneimittel-Einzelhandel und IfSG-Schulhinweisen beachten.",
+          "checkpoints": [
+            "BayMBl. Nrn. 572, 571, 569 und 567 ab heute im Vollzug berücksichtigen",
+            "Keine neue Publikation als Rechtsänderung ausgeben",
+            "Amtliche Quellen beim nächsten Prüflauf erneut vollständig abgleichen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
         {
           "title": "Kommunale Schwimmbadförderung wird angepasst",
           "kind": "Verwaltungsvorschrift · kommunale Förderung",
