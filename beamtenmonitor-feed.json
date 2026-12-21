@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T06:06:55.430+01:00",
-  "checkedSources": "Geprüft am 20.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Jahrgangsseite (bestehender Hinweis auf digitale Skripte im DataStore), Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung vom 06.04.2022 – keine Änderung; BayMBl. bis Nr. 574 vom 16.12.2026 – keine neuere Veröffentlichung; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – keine neuere Veröffentlichung; Bayern.Recht – erreichbar, konsolidierte Fassungen geprüft; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Seit dem verifizierten Prüftag 19.12.2026 keine neue einschlägige Veröffentlichung. Alle festgelegten amtlichen Quellen waren abrufbar.",
+  "updatedAt": "2026-12-21T06:08:00+01:00",
+  "checkedSources": "Geprüft am 21.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Jahrgangsseite (bestehender Hinweis auf digitale Skripte im DataStore), Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung vom 06.04.2022 – keine Änderung; BayMBl. bis Nr. 574 vom 16.12.2026 – keine neuere Veröffentlichung; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – keine neuere Veröffentlichung; Bayern.Recht – erreichbar, konsolidierte Fassungen geprüft; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Seit dem verifizierten Prüftag 20.12.2026 keine neue einschlägige Veröffentlichung. Alle festgelegten amtlichen Quellen waren abrufbar.",
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
@@ -8,6 +8,22 @@
       "label": "Neueste Gesetzesänderungen",
       "intro": "Prüfstand 20.12.2026: Keine neue einschlägige Veröffentlichung seit dem vollständig verifizierten Vortag.",
       "changes": [
+        {
+          "title": "Tagesprüfung 21.12.2026: keine neue einschlägige Veröffentlichung",
+          "kind": "Amtliche Tagesprüfung",
+          "reference": "BVS QE2nVD 2026/2028; BayMBl. bis Nr. 574; GVBl. bis S. 861; Augsburg Amtsblatt Nr. 49/50; RABl. Schwaben Nr. 21",
+          "published": "21.12.2026 (Prüftag; keine neue Veröffentlichung)",
+          "effective": "Keine neue Rechtsänderung oder zusätzliche Übergangsregel festgestellt",
+          "summary": "Seit dem verifizierten Prüfstand vom 20.12.2026 ist in den festgelegten amtlichen Primärquellen keine neue einschlägige Veröffentlichung erschienen. Alle Quellen waren erreichbar.",
+          "administrationImpact": "Aus der heutigen Veröffentlichungslage entsteht kein zusätzlicher Umstellungsbedarf für Anwärter oder Kommunalverwaltung. Die bereits dokumentierten Änderungen und ihre jeweiligen Inkrafttretensregeln bleiben maßgeblich.",
+          "checkpoints": [
+            "Keine neue Publikation als Rechtsänderung ausgeben",
+            "Bereits dokumentierte Inkrafttretens- und Übergangsregeln weiterhin beachten",
+            "Amtliche Quellen beim nächsten Prüflauf erneut vollständig abgleichen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
         {
           "title": "Tagesprüfung 20.12.2026: keine neue einschlägige Veröffentlichung",
           "kind": "Amtliche Tagesprüfung",
@@ -2649,6 +2665,22 @@
       "intro": "Jetzt wichtig: Aus der heutigen Veröffentlichungslage entsteht kein zusätzlicher Umstellungsbedarf; die bereits dokumentierten Änderungen bleiben maßgeblich.",
       "changes": [
         {
+          "title": "Tagesprüfung 21.12.2026: keine neue einschlägige Veröffentlichung",
+          "kind": "Amtliche Tagesprüfung",
+          "reference": "BVS QE2nVD 2026/2028; BayMBl. bis Nr. 574; GVBl. bis S. 861; Augsburg Amtsblatt Nr. 49/50; RABl. Schwaben Nr. 21",
+          "published": "21.12.2026 (Prüftag; keine neue Veröffentlichung)",
+          "effective": "Keine neue Rechtsänderung oder zusätzliche Übergangsregel festgestellt",
+          "summary": "Seit dem verifizierten Prüfstand vom 20.12.2026 ist in den festgelegten amtlichen Primärquellen keine neue einschlägige Veröffentlichung erschienen. Alle Quellen waren erreichbar.",
+          "administrationImpact": "Aus der heutigen Veröffentlichungslage entsteht kein zusätzlicher Umstellungsbedarf für Anwärter oder Kommunalverwaltung. Die bereits dokumentierten Änderungen und ihre jeweiligen Inkrafttretensregeln bleiben maßgeblich.",
+          "checkpoints": [
+            "Keine neue Publikation als Rechtsänderung ausgeben",
+            "Bereits dokumentierte Inkrafttretens- und Übergangsregeln weiterhin beachten",
+            "Amtliche Quellen beim nächsten Prüflauf erneut vollständig abgleichen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
           "title": "Tagesprüfung 20.12.2026: keine neue einschlägige Veröffentlichung",
           "kind": "Amtliche Tagesprüfung",
           "reference": "BVS QE2nVD 2026/2028; BayMBl. bis Nr. 574; GVBl. bis S. 861; Augsburg Amtsblatt Nr. 49/50; RABl. Schwaben Nr. 21",
@@ -5008,6 +5040,22 @@
       "label": "Gesetzesänderungen anzeigen",
       "intro": "Tagesprüfung 20.12.2026 ohne neue einschlägige Veröffentlichung; frühere verifizierte Änderungen bleiben mit Fundstelle und Handlungspunkten erhalten.",
       "changes": [
+        {
+          "title": "Tagesprüfung 21.12.2026: keine neue einschlägige Veröffentlichung",
+          "kind": "Amtliche Tagesprüfung",
+          "reference": "BVS QE2nVD 2026/2028; BayMBl. bis Nr. 574; GVBl. bis S. 861; Augsburg Amtsblatt Nr. 49/50; RABl. Schwaben Nr. 21",
+          "published": "21.12.2026 (Prüftag; keine neue Veröffentlichung)",
+          "effective": "Keine neue Rechtsänderung oder zusätzliche Übergangsregel festgestellt",
+          "summary": "Seit dem verifizierten Prüfstand vom 20.12.2026 ist in den festgelegten amtlichen Primärquellen keine neue einschlägige Veröffentlichung erschienen. Alle Quellen waren erreichbar.",
+          "administrationImpact": "Aus der heutigen Veröffentlichungslage entsteht kein zusätzlicher Umstellungsbedarf für Anwärter oder Kommunalverwaltung. Die bereits dokumentierten Änderungen und ihre jeweiligen Inkrafttretensregeln bleiben maßgeblich.",
+          "checkpoints": [
+            "Keine neue Publikation als Rechtsänderung ausgeben",
+            "Bereits dokumentierte Inkrafttretens- und Übergangsregeln weiterhin beachten",
+            "Amtliche Quellen beim nächsten Prüflauf erneut vollständig abgleichen"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
         {
           "title": "Tagesprüfung 20.12.2026: keine neue einschlägige Veröffentlichung",
           "kind": "Amtliche Tagesprüfung",
