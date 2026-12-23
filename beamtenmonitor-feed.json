@@ -1,13 +1,243 @@
 {
-  "updatedAt": "2026-12-22T06:01:15+01:00",
-  "checkedSources": "Geprüft am 22.12.2026: BVS QE2nVD Jahrgang 2026/2028 mit Jahrgangsseite (bestehender Hinweis auf digitale Skripte im DataStore), Stoffgliederungsplan (Stand Juli 2026), zeitlicher Gliederung (Stand März 2026), Leistungsnachweisen Nr. 1–20 und Hilfsmittelbestimmung vom 06.04.2022 – keine Änderung; BayMBl. bis Nr. 574 vom 16.12.2026 – keine neuere Veröffentlichung; GVBl. Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 – keine neuere Veröffentlichung; Bayern.Recht – erreichbar, konsolidierte Fassungen geprüft; Stadt Augsburg Stadtrecht, Amtsblatt Nr. 49/50 vom 11.12.2026 und öffentliche Ausbildungsinformationen – keine neue Veröffentlichung; Regierungsamtsblatt Schwaben bis Nr. 21 vom 01.12.2026 – keine neuere Ausgabe. Seit dem verifizierten Prüftag 21.12.2026 keine neue einschlägige Veröffentlichung. Alle festgelegten amtlichen Quellen waren abrufbar.",
+  "updatedAt": "2026-12-23T06:40:00+01:00",
+  "checkedSources": [
+    "BVS QE2nVD 2026/2028: Jahrgangsseite, Stoffgliederungsplan (Stand Juli 2026), Zeitliche Gliederung (Stand März 2026), Übersicht Leistungsnachweise 1–20 einschließlich 14.1/14.2 und 20.1/20.2 sowie Hilfsmittelbestimmung vom 06.04.2022 geprüft; keine neue Fassung festgestellt.",
+    "BayMBl.: Veröffentlichungen vom 23.12.2026 bis Nr. 613 geprüft; sieben für Verwaltung oder kommunale Praxis relevante Bekanntmachungen neu aufgenommen.",
+    "GVBl.: Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 erneut geprüft; seit 22.12.2026 kein neuer Stand.",
+    "Bayern.Recht: konsolidierte Lesefassungen und Nachführungshinweise geprüft; bei heute verkündeten Verwaltungsvorschriften kann die Konsolidierung noch nachlaufen.",
+    "Stadt Augsburg Stadtrecht: amtliche Fundstellenlogik und Sammlung geprüft; neue Satzungen aus Amtsblatt Nr. 51/52 sind dort noch nicht als konsolidierte Einzelfassung bestätigt.",
+    "Stadt Augsburg Amtsblatt: neue Ausgabe Nr. 51/52 vom 22.12.2026 vollständig ausgewertet; sechs kommunale Regelungspakete aufgenommen.",
+    "Stadt Augsburg öffentliche Ausbildungsinformationen: Ausbildungsseite und Personalamt-Informationen geprüft; keine fachliche Änderung festgestellt.",
+    "Regierungsamtsblatt Schwaben: amtliche Übersichtsseite geprüft; Nr. 22 mit angekündigtem Erscheinungstag 22.12.2026 war noch nicht verlinkt und daher inhaltlich nicht abrufbar. Letzter abrufbarer Stand Nr. 21 vom 01.12.2026."
+  ],
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 22.12.2026: Keine neue einschlägige Veröffentlichung seit dem vollständig verifizierten Vortag.",
+      "intro": "Stand 23. Dezember 2026: 13 neue einschlägige Veröffentlichungen seit dem verifizierten Prüftag 22. Dezember.",
       "changes": [
+        {
+          "title": "Vier ältere Katastrophen- und Zivilschutzvorschriften aufgehoben",
+          "kind": "Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 613",
+          "published": "23.12.2026",
+          "effective": "28.12.2026; keine Rückwirkung oder Übergangsregel angeordnet",
+          "summary": "Aufgehoben werden Vorschriften zum Zivilschutzkennzeichen, zu Rundfunkdurchsagen bei Katastrophen und Sirenenfehlauslösungen, zur staatseigenen Katastrophenschutzausstattung sowie zur Erstattung fortgewährter Leistungen und des Verdienstausfalls selbstständiger Helfer.",
+          "administrationImpact": "Katastrophenschutz-, Sicherheits- und Finanzstellen müssen Verweise, Formulare und Dienstanweisungen bereinigen und die aktuelle Rechtsgrundlage für Warnung, Ausstattung und Helferentschädigung bestimmen.",
+          "checkpoints": [
+            "Diese vier alten Vollzugstexte dürfen ab dem Stichtag nicht mehr als geltende Verwaltungsvorschriften verwendet werden.",
+            "Katastrophenschutz-, Sicherheits- und Finanzstellen müssen Verweise, Formulare und Dienstanweisungen bereinigen und die aktuelle Rechtsgrundlage für Warnung, Ausstattung und Helferentschädigung bestimmen.",
+            "Altverweise bis 28. Dezember kennzeichnen; Ersatzregelungen in Bayern.Recht und den aktuellen Vollzugshinweisen prüfen.",
+            "28.12.2026; keine Rückwirkung oder Übergangsregel angeordnet"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-613/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Wasserrahmenrichtlinie: Maßnahmenprogramme 2028–2033 liegen aus",
+          "kind": "Sonstige Bekanntmachung / Öffentlichkeitsbeteiligung",
+          "reference": "BayMBl. 2026 Nr. 612",
+          "published": "23.12.2026",
+          "effective": "Auslegung ab 23.12.2026; Einsicht bis 22.05.2027; Stellungnahmen bis 22.06.2027",
+          "summary": "Die Entwürfe der Maßnahmenprogramme für Donau, Rhein, Elbe und Weser sowie die Umweltberichte werden veröffentlicht. Für Elbe und Weser stehen die Umweltberichte ab 22.03.2027 bereit.",
+          "administrationImpact": "Kommunale Wasser-, Umwelt-, Planungs- und Tiefbaustellen sollten prüfen, ob Vorhaben, Gewässerunterhaltung oder Abwasserplanung berührt sind. Die Regierung von Schwaben ist Auslegungsort für Donau und Rhein.",
+          "checkpoints": [
+            "Es gilt noch kein neues Maßnahmenprogramm; jetzt läuft das gesetzliche Beteiligungsverfahren.",
+            "Kommunale Wasser-, Umwelt-, Planungs- und Tiefbaustellen sollten prüfen, ob Vorhaben, Gewässerunterhaltung oder Abwasserplanung berührt sind. Die Regierung von Schwaben ist Auslegungsort für Donau und Rhein.",
+            "Betroffenheit fachlich dokumentieren und eine abgestimmte Stellungnahme rechtzeitig vor dem 22. Juni 2027 vorbereiten.",
+            "Auslegung ab 23.12.2026; Einsicht bis 22.05.2027; Stellungnahmen bis 22.06.2027"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-612/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Aufforstungsrichtlinien vollständig neu gefasst",
+          "kind": "Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 610",
+          "published": "23.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Die ErstAuffR heißen künftig Richtlinien zur Aufforstung. Verfahren, Beteiligung, dreimonatige Entscheidungsfrist mit Erlaubnisfiktion, Geltungsdauer, Ersatzaufforstungen und der Umgang mit unerlaubten Aufforstungen werden neu geordnet.",
+          "administrationImpact": "Gemeinden werden beteiligt; Kreisverwaltungs-, Naturschutz- und Wasserbehörden müssen Einvernehmen, getrennte Bescheide in Überschwemmungsgebieten, Fristen und gegenseitige Information koordinieren.",
+          "checkpoints": [
+            "Aufforstungsanträge werden ab 2027 nach einem klarer gefassten Verfahren bearbeitet; Ersatzaufforstungen benötigen bei ordnungsgemäßer Einbindung grundsätzlich keine zusätzliche Aufforstungserlaubnis.",
+            "Gemeinden werden beteiligt; Kreisverwaltungs-, Naturschutz- und Wasserbehörden müssen Einvernehmen, getrennte Bescheide in Überschwemmungsgebieten, Fristen und gegenseitige Information koordinieren.",
+            "Musterbescheide, Beteiligungsabläufe und Fristenkontrolle zum 1. Januar aktualisieren.",
+            "01.01.2027; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-610/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Neue AMF-Förderrichtlinie für Arbeitsmarktprojekte",
+          "kind": "Förderrichtlinie",
+          "reference": "BayMBl. 2026 Nr. 606",
+          "published": "23.12.2026",
+          "effective": "01.01.2027 bis 31.12.2029; Vorgängerrichtlinie endet 31.12.2026",
+          "summary": "Die Richtlinie ordnet Zielgruppen, Förderschwerpunkte, Antrag, Bewilligung, Evaluation, Verwendungsnachweis, Prüfrechte und Datenschutz für Projekte des Arbeitsmarktfonds neu. Kommunen können antragsberechtigte Träger sein; Jobcenter sind ausgeschlossen.",
+          "administrationImpact": "Personal-, Sozial-, Integrations-, Förder- und Kämmereistellen müssen Projektkonzept, Kofinanzierung, Stellungnahmen der Arbeitsagentur und Verwendungsnachweise zusammenführen.",
+          "checkpoints": [
+            "Kommunale Projektträger können neue Qualifizierungs- und Arbeitsförderungsprojekte beantragen, müssen aber die festgelegten Abstimmungs-, Nachweis- und Prüfpflichten erfüllen.",
+            "Personal-, Sozial-, Integrations-, Förder- und Kämmereistellen müssen Projektkonzept, Kofinanzierung, Stellungnahmen der Arbeitsagentur und Verwendungsnachweise zusammenführen.",
+            "Neue Anträge ausschließlich an der Richtlinie 2027–2029 ausrichten und Altformulare nicht weiterverwenden.",
+            "01.01.2027 bis 31.12.2029; Vorgängerrichtlinie endet 31.12.2026"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-606/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Pflegeweiterbildungsbonus von 2.000 Euro eingeführt",
+          "kind": "Änderung einer Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 603",
+          "published": "23.12.2026",
+          "effective": "Rückwirkend zum 01.10.2026; Abschlüsse ab 01.01.2026 erstmals berücksichtigungsfähig",
+          "summary": "Die Bonusbekanntmachung wird um einen Pflegeweiterbildungsbonus ergänzt. Begünstigte Pflegefachpersonen erhalten bei erfüllten Voraussetzungen einmalig 2.000 Euro je anerkannter Fachweiterbildung; Bewilligungsbehörde ist die Vereinigung der Pflegenden in Bayern.",
+          "administrationImpact": "Kommunale Kliniken, Pflegeeinrichtungen und Personalstellen sollten anspruchsberechtigte Beschäftigte informieren; die Kommune bewilligt den Bonus nicht selbst.",
+          "checkpoints": [
+            "Bestimmte erfolgreiche Pflege-Fachweiterbildungen aus 2026 können nachträglich förderfähig sein.",
+            "Kommunale Kliniken, Pflegeeinrichtungen und Personalstellen sollten anspruchsberechtigte Beschäftigte informieren; die Kommune bewilligt den Bonus nicht selbst.",
+            "Weiterbildungsabschlüsse, bayerischen Bezug und Registrierung prüfen; Betroffene an die Bewilligungsbehörde verweisen.",
+            "Rückwirkend zum 01.10.2026; Abschlüsse ab 01.01.2026 erstmals berücksichtigungsfähig"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-603/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "RE-ING September 2026 für neue Ingenieurbauwerke eingeführt",
+          "kind": "Technische Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 602",
+          "published": "23.12.2026",
+          "effective": "16.12.2026; Vorgängerfassung mit Ablauf 15.12.2026 außer Kraft",
+          "summary": "Die fortgeschriebenen Richtlinien für Entwurf, konstruktive Ausbildung und Ausstattung von Ingenieurbauten ersetzen die Ausgabe Dezember 2025. Sie gelten für neue Vorhaben an Bundesfern-, Staats- und von Staatlichen Bauämtern verwalteten Kreisstraßen; kommunalen Straßenbaulastträgern wird die Anwendung empfohlen.",
+          "administrationImpact": "Kommunale Tiefbau- und Vergabestellen sollten Leistungsbilder, Vertragsunterlagen und Prüfanforderungen auf die Ausgabe 2026/09 umstellen.",
+          "checkpoints": [
+            "Für neue Brücken und andere Ingenieurbauwerke ist eine aktualisierte technische Regelwerksausgabe maßgeblich.",
+            "Kommunale Tiefbau- und Vergabestellen sollten Leistungsbilder, Vertragsunterlagen und Prüfanforderungen auf die Ausgabe 2026/09 umstellen.",
+            "Bei neuen und laufenden Vergaben den maßgeblichen Regelwerksstand dokumentieren; Abweichungen fachlich begründen.",
+            "16.12.2026; Vorgängerfassung mit Ablauf 15.12.2026 außer Kraft"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-602/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "IKT-Standards werden in behördeninternem Schreiben gebündelt",
+          "kind": "Aufhebung einer Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 601",
+          "published": "23.12.2026",
+          "effective": "31.12.2026; Inhalte laut Bekanntmachung unverändert in IKTSRS überführt",
+          "summary": "Die IKT-Standards-Richtlinien-Bekanntmachung von 2020/2023 wird aufgehoben. Die verbindlichen Standards und Richtlinien werden unverändert in einem behördenintern über Bayern.Recht abrufbaren IKT-Standards-Richtlinien-Schreiben zusammengeführt.",
+          "administrationImpact": "IT-, Organisations-, Beschaffungs- und Datenschutzstellen der bayerischen Verwaltung müssen ab Jahresende auf das neue behördeninterne Dokument verweisen.",
+          "checkpoints": [
+            "Die technischen Vorgaben verschwinden nicht; nur ihre Bereitstellungsform ändert sich.",
+            "IT-, Organisations-, Beschaffungs- und Datenschutzstellen der bayerischen Verwaltung müssen ab Jahresende auf das neue behördeninterne Dokument verweisen.",
+            "Verweise und interne Handbücher zum 31. Dezember umstellen; kommunale Anwendbarkeit anhand des jeweiligen Geltungsbereichs prüfen.",
+            "31.12.2026; Inhalte laut Bekanntmachung unverändert in IKTSRS überführt"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-601/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Augsburg erhöht Straßenreinigungsgebühren und ergänzt das Straßenverzeichnis",
+          "kind": "Zwei kommunale Satzungsänderungen",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 359–360",
+          "published": "22.12.2026",
+          "effective": "Gebühren ab 01.01.2027; Straßenverzeichnis ab 23.12.2026",
+          "summary": "Die Jahresgebühren je Frontmeter steigen je Reinigungsklasse von 21,21/16,97/12,72/8,48/4,24 Euro auf 26,48/21,19/15,89/10,59/5,30 Euro. Kurt-Viermetz-Straße und Wiedehopfweg werden in Reinigungsklasse 5 aufgenommen; für die Adelmannstraße wird ein Abschnittsvermerk ergänzt.",
+          "administrationImpact": "Gebühren-, Straßenreinigungs-, Liegenschafts- und Bescheidstellen müssen Veranlagungsdaten, Straßenverzeichnis und Bürgerinformation aktualisieren.",
+          "checkpoints": [
+            "Grundstückseigentümer in betroffenen Straßen zahlen ab 2027 höhere Gebühren; drei Verzeichniseinträge ändern sich sofort.",
+            "Gebühren-, Straßenreinigungs-, Liegenschafts- und Bescheidstellen müssen Veranlagungsdaten, Straßenverzeichnis und Bürgerinformation aktualisieren.",
+            "Gebührenläufe 2027 kontrollieren und die neuen Straßenabschnitte im Fachverfahren abbilden.",
+            "Gebühren ab 01.01.2027; Straßenverzeichnis ab 23.12.2026"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg erlässt neue Abfallwirtschaftsgebührensatzung",
+          "kind": "Kommunale Satzung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 360–365",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; Satzung vom 25.11.2024 tritt gleichzeitig außer Kraft",
+          "summary": "Gebührenschuldner, Maßstäbe, Gebührensätze, Entstehen und Fälligkeit werden für Abfuhr, Säcke, Anlieferung, Biofilterdeckel und unzulässig behandelte oder abgelagerte Abfälle neu zusammengefasst.",
+          "administrationImpact": "Abfallwirtschaft, Kasse, Kämmerei und Bescheidstellen müssen Gebührenkatalog, Dauerbescheide, Fälligkeiten und Erstattungsabläufe auf die neue Satzung umstellen.",
+          "checkpoints": [
+            "Ab 2027 gilt eine vollständig neue Gebührenfassung statt der bisherigen Satzung mit Einzeländerungen.",
+            "Abfallwirtschaft, Kasse, Kämmerei und Bescheidstellen müssen Gebührenkatalog, Dauerbescheide, Fälligkeiten und Erstattungsabläufe auf die neue Satzung umstellen.",
+            "Fachverfahren und Musterbescheide vor dem ersten Gebührenlauf 2027 gegen §§ 3–7 prüfen.",
+            "01.01.2027; Satzung vom 25.11.2024 tritt gleichzeitig außer Kraft"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg aktualisiert Feuerwehr-Kostenersatz und Pauschalsätze",
+          "kind": "Kommunale Satzungsänderung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 365–372",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Die Satzung über Aufwendungs- und Kostenersatz für Feuerwehreinsätze wird geändert; zugleich wird das Verzeichnis der Strecken-, Ausrückstunden-, Arbeitsstunden- und Sicherheitswachdienst-Pauschalen neu bekannt gemacht.",
+          "administrationImpact": "Feuerwehr, Rechtsamt, Kämmerei und Forderungsmanagement müssen Leistungsnachweise und Kostenbescheide mit den neuen Sätzen erstellen.",
+          "checkpoints": [
+            "Ab 2027 werden kostenpflichtige Feuerwehrleistungen nach aktualisierten Pauschalen berechnet.",
+            "Feuerwehr, Rechtsamt, Kämmerei und Forderungsmanagement müssen Leistungsnachweise und Kostenbescheide mit den neuen Sätzen erstellen.",
+            "Einsatzabrechnung, Gebührenrechner und Bescheidvorlagen zum Jahreswechsel aktualisieren.",
+            "01.01.2027; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg veröffentlicht neue Kita- und KoGa-Gebührensätze",
+          "kind": "Kommunale Gebührenanlagen",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 372–377",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung ausgewiesen",
+          "summary": "Neue Tabellen regeln Besuchs-, Verpflegungs-, Getränke- und Spielgebühren in städtischen Kindertageseinrichtungen und der kooperativen Ganztagsbildung. Bei KoGa liegen die monatlichen Besuchsgebühren je Betreuungszeit ab 123 bis 138 Euro; weitere Ferien- und Randzeiten werden gesondert berechnet.",
+          "administrationImpact": "Kita-, Schul-, Sozial-, Kassen- und Beitragsstellen müssen Buchungsdaten, Elterninformationen, SEPA-Beträge und Bescheide abgleichen.",
+          "checkpoints": [
+            "Familien und Verwaltung verwenden ab Januar neue, nach Buchungsumfang gestaffelte Gebührentabellen.",
+            "Kita-, Schul-, Sozial-, Kassen- und Beitragsstellen müssen Buchungsdaten, Elterninformationen, SEPA-Beträge und Bescheide abgleichen.",
+            "Alle zum 1. Januar aktiven Buchungen automatisiert und stichprobenweise gegen die neue Anlage prüfen.",
+            "01.01.2027; keine Rückwirkung ausgewiesen"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Entschädigung für Beauftragte des Augsburger Stadtrats erweitert",
+          "kind": "Kommunale Satzungsänderung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 377–378",
+          "published": "22.12.2026",
+          "effective": "23.12.2026; keine Rückwirkung",
+          "summary": "Zu Beauftragten bestellte ehrenamtliche Stadtratsmitglieder können auf Antrag eine zusätzliche Entschädigung für beauftragte oder vorab mit dem Fachreferat abgestimmte Termine erhalten.",
+          "administrationImpact": "Sitzungsdienst, Fachreferate, Personal- und Abrechnungsstellen benötigen einen dokumentierten Beauftragungs- beziehungsweise Abstimmungsnachweis.",
+          "checkpoints": [
+            "Bestimmte zusätzliche Repräsentations- und Fachtermine können jetzt gesondert entschädigt werden.",
+            "Sitzungsdienst, Fachreferate, Personal- und Abrechnungsstellen benötigen einen dokumentierten Beauftragungs- beziehungsweise Abstimmungsnachweis.",
+            "Antrags- und Bestätigungsablauf festlegen; Terminbezug und Abstimmung vor Auszahlung aktenkundig machen.",
+            "23.12.2026; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Vergünstigte Fahrausweise im Augsburger Ausbildungsverkehr bis Ende 2027 verlängert",
+          "kind": "Änderung einer Allgemeinverfügung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 378–379",
+          "published": "22.12.2026",
+          "effective": "23.12.2026; Laufzeit bis 31.12.2027",
+          "summary": "Das bisherige Laufzeitende 31.12.2026 wird durch 31.12.2027 ersetzt; zugleich werden Einleitungsformel und Rechtsnatur als Allgemeinverfügung an die geltende Rechtslage angepasst. Im Übrigen bleibt die Regelung unverändert.",
+          "administrationImpact": "ÖPNV-, Schul-, Ausbildungs-, Haushalts- und Verkehrsverbundstellen können die Förderung 2027 fortführen, müssen aber die verlängerte Laufzeit in Verträgen, Abrechnung und Kommunikation abbilden.",
+          "checkpoints": [
+            "Die Bezuschussung vergünstigter Fahrausweise für den Ausbildungsverkehr läuft ein weiteres Jahr.",
+            "ÖPNV-, Schul-, Ausbildungs-, Haushalts- und Verkehrsverbundstellen können die Förderung 2027 fortführen, müssen aber die verlängerte Laufzeit in Verträgen, Abrechnung und Kommunikation abbilden.",
+            "Förder- und Abrechnungsunterlagen auf 31.12.2027 verlängern und Fahrgastinformationen aktualisieren.",
+            "23.12.2026; Laufzeit bis 31.12.2027"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Tagesprüfung 22.12.2026: keine neue einschlägige Veröffentlichung",
           "kind": "Amtliche Tagesprüfung",
@@ -2678,8 +2908,229 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Prüfstand 22.12.2026: Kein zusätzlicher Umstellungsbedarf; die bereits dokumentierten Änderungen bleiben maßgeblich.",
+      "intro": "Zum Jahreswechsel bestehen konkrete Umstellungs- und Fristenaufgaben für kommunale Fachstellen; für Anwärter sind Inkrafttreten, Rückwirkung und Satzungsvollzug besonders prüfungsnah.",
       "changes": [
+        {
+          "title": "Vier ältere Katastrophen- und Zivilschutzvorschriften aufgehoben",
+          "kind": "Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 613",
+          "published": "23.12.2026",
+          "effective": "28.12.2026; keine Rückwirkung oder Übergangsregel angeordnet",
+          "summary": "Aufgehoben werden Vorschriften zum Zivilschutzkennzeichen, zu Rundfunkdurchsagen bei Katastrophen und Sirenenfehlauslösungen, zur staatseigenen Katastrophenschutzausstattung sowie zur Erstattung fortgewährter Leistungen und des Verdienstausfalls selbstständiger Helfer.",
+          "administrationImpact": "Katastrophenschutz-, Sicherheits- und Finanzstellen müssen Verweise, Formulare und Dienstanweisungen bereinigen und die aktuelle Rechtsgrundlage für Warnung, Ausstattung und Helferentschädigung bestimmen.",
+          "checkpoints": [
+            "Diese vier alten Vollzugstexte dürfen ab dem Stichtag nicht mehr als geltende Verwaltungsvorschriften verwendet werden.",
+            "Katastrophenschutz-, Sicherheits- und Finanzstellen müssen Verweise, Formulare und Dienstanweisungen bereinigen und die aktuelle Rechtsgrundlage für Warnung, Ausstattung und Helferentschädigung bestimmen.",
+            "Altverweise bis 28. Dezember kennzeichnen; Ersatzregelungen in Bayern.Recht und den aktuellen Vollzugshinweisen prüfen.",
+            "28.12.2026; keine Rückwirkung oder Übergangsregel angeordnet"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-613/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Wasserrahmenrichtlinie: Maßnahmenprogramme 2028–2033 liegen aus",
+          "kind": "Sonstige Bekanntmachung / Öffentlichkeitsbeteiligung",
+          "reference": "BayMBl. 2026 Nr. 612",
+          "published": "23.12.2026",
+          "effective": "Auslegung ab 23.12.2026; Einsicht bis 22.05.2027; Stellungnahmen bis 22.06.2027",
+          "summary": "Die Entwürfe der Maßnahmenprogramme für Donau, Rhein, Elbe und Weser sowie die Umweltberichte werden veröffentlicht. Für Elbe und Weser stehen die Umweltberichte ab 22.03.2027 bereit.",
+          "administrationImpact": "Kommunale Wasser-, Umwelt-, Planungs- und Tiefbaustellen sollten prüfen, ob Vorhaben, Gewässerunterhaltung oder Abwasserplanung berührt sind. Die Regierung von Schwaben ist Auslegungsort für Donau und Rhein.",
+          "checkpoints": [
+            "Es gilt noch kein neues Maßnahmenprogramm; jetzt läuft das gesetzliche Beteiligungsverfahren.",
+            "Kommunale Wasser-, Umwelt-, Planungs- und Tiefbaustellen sollten prüfen, ob Vorhaben, Gewässerunterhaltung oder Abwasserplanung berührt sind. Die Regierung von Schwaben ist Auslegungsort für Donau und Rhein.",
+            "Betroffenheit fachlich dokumentieren und eine abgestimmte Stellungnahme rechtzeitig vor dem 22. Juni 2027 vorbereiten.",
+            "Auslegung ab 23.12.2026; Einsicht bis 22.05.2027; Stellungnahmen bis 22.06.2027"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-612/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Aufforstungsrichtlinien vollständig neu gefasst",
+          "kind": "Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 610",
+          "published": "23.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Die ErstAuffR heißen künftig Richtlinien zur Aufforstung. Verfahren, Beteiligung, dreimonatige Entscheidungsfrist mit Erlaubnisfiktion, Geltungsdauer, Ersatzaufforstungen und der Umgang mit unerlaubten Aufforstungen werden neu geordnet.",
+          "administrationImpact": "Gemeinden werden beteiligt; Kreisverwaltungs-, Naturschutz- und Wasserbehörden müssen Einvernehmen, getrennte Bescheide in Überschwemmungsgebieten, Fristen und gegenseitige Information koordinieren.",
+          "checkpoints": [
+            "Aufforstungsanträge werden ab 2027 nach einem klarer gefassten Verfahren bearbeitet; Ersatzaufforstungen benötigen bei ordnungsgemäßer Einbindung grundsätzlich keine zusätzliche Aufforstungserlaubnis.",
+            "Gemeinden werden beteiligt; Kreisverwaltungs-, Naturschutz- und Wasserbehörden müssen Einvernehmen, getrennte Bescheide in Überschwemmungsgebieten, Fristen und gegenseitige Information koordinieren.",
+            "Musterbescheide, Beteiligungsabläufe und Fristenkontrolle zum 1. Januar aktualisieren.",
+            "01.01.2027; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-610/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Neue AMF-Förderrichtlinie für Arbeitsmarktprojekte",
+          "kind": "Förderrichtlinie",
+          "reference": "BayMBl. 2026 Nr. 606",
+          "published": "23.12.2026",
+          "effective": "01.01.2027 bis 31.12.2029; Vorgängerrichtlinie endet 31.12.2026",
+          "summary": "Die Richtlinie ordnet Zielgruppen, Förderschwerpunkte, Antrag, Bewilligung, Evaluation, Verwendungsnachweis, Prüfrechte und Datenschutz für Projekte des Arbeitsmarktfonds neu. Kommunen können antragsberechtigte Träger sein; Jobcenter sind ausgeschlossen.",
+          "administrationImpact": "Personal-, Sozial-, Integrations-, Förder- und Kämmereistellen müssen Projektkonzept, Kofinanzierung, Stellungnahmen der Arbeitsagentur und Verwendungsnachweise zusammenführen.",
+          "checkpoints": [
+            "Kommunale Projektträger können neue Qualifizierungs- und Arbeitsförderungsprojekte beantragen, müssen aber die festgelegten Abstimmungs-, Nachweis- und Prüfpflichten erfüllen.",
+            "Personal-, Sozial-, Integrations-, Förder- und Kämmereistellen müssen Projektkonzept, Kofinanzierung, Stellungnahmen der Arbeitsagentur und Verwendungsnachweise zusammenführen.",
+            "Neue Anträge ausschließlich an der Richtlinie 2027–2029 ausrichten und Altformulare nicht weiterverwenden.",
+            "01.01.2027 bis 31.12.2029; Vorgängerrichtlinie endet 31.12.2026"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-606/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Pflegeweiterbildungsbonus von 2.000 Euro eingeführt",
+          "kind": "Änderung einer Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 603",
+          "published": "23.12.2026",
+          "effective": "Rückwirkend zum 01.10.2026; Abschlüsse ab 01.01.2026 erstmals berücksichtigungsfähig",
+          "summary": "Die Bonusbekanntmachung wird um einen Pflegeweiterbildungsbonus ergänzt. Begünstigte Pflegefachpersonen erhalten bei erfüllten Voraussetzungen einmalig 2.000 Euro je anerkannter Fachweiterbildung; Bewilligungsbehörde ist die Vereinigung der Pflegenden in Bayern.",
+          "administrationImpact": "Kommunale Kliniken, Pflegeeinrichtungen und Personalstellen sollten anspruchsberechtigte Beschäftigte informieren; die Kommune bewilligt den Bonus nicht selbst.",
+          "checkpoints": [
+            "Bestimmte erfolgreiche Pflege-Fachweiterbildungen aus 2026 können nachträglich förderfähig sein.",
+            "Kommunale Kliniken, Pflegeeinrichtungen und Personalstellen sollten anspruchsberechtigte Beschäftigte informieren; die Kommune bewilligt den Bonus nicht selbst.",
+            "Weiterbildungsabschlüsse, bayerischen Bezug und Registrierung prüfen; Betroffene an die Bewilligungsbehörde verweisen.",
+            "Rückwirkend zum 01.10.2026; Abschlüsse ab 01.01.2026 erstmals berücksichtigungsfähig"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-603/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "RE-ING September 2026 für neue Ingenieurbauwerke eingeführt",
+          "kind": "Technische Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 602",
+          "published": "23.12.2026",
+          "effective": "16.12.2026; Vorgängerfassung mit Ablauf 15.12.2026 außer Kraft",
+          "summary": "Die fortgeschriebenen Richtlinien für Entwurf, konstruktive Ausbildung und Ausstattung von Ingenieurbauten ersetzen die Ausgabe Dezember 2025. Sie gelten für neue Vorhaben an Bundesfern-, Staats- und von Staatlichen Bauämtern verwalteten Kreisstraßen; kommunalen Straßenbaulastträgern wird die Anwendung empfohlen.",
+          "administrationImpact": "Kommunale Tiefbau- und Vergabestellen sollten Leistungsbilder, Vertragsunterlagen und Prüfanforderungen auf die Ausgabe 2026/09 umstellen.",
+          "checkpoints": [
+            "Für neue Brücken und andere Ingenieurbauwerke ist eine aktualisierte technische Regelwerksausgabe maßgeblich.",
+            "Kommunale Tiefbau- und Vergabestellen sollten Leistungsbilder, Vertragsunterlagen und Prüfanforderungen auf die Ausgabe 2026/09 umstellen.",
+            "Bei neuen und laufenden Vergaben den maßgeblichen Regelwerksstand dokumentieren; Abweichungen fachlich begründen.",
+            "16.12.2026; Vorgängerfassung mit Ablauf 15.12.2026 außer Kraft"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-602/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "IKT-Standards werden in behördeninternem Schreiben gebündelt",
+          "kind": "Aufhebung einer Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 601",
+          "published": "23.12.2026",
+          "effective": "31.12.2026; Inhalte laut Bekanntmachung unverändert in IKTSRS überführt",
+          "summary": "Die IKT-Standards-Richtlinien-Bekanntmachung von 2020/2023 wird aufgehoben. Die verbindlichen Standards und Richtlinien werden unverändert in einem behördenintern über Bayern.Recht abrufbaren IKT-Standards-Richtlinien-Schreiben zusammengeführt.",
+          "administrationImpact": "IT-, Organisations-, Beschaffungs- und Datenschutzstellen der bayerischen Verwaltung müssen ab Jahresende auf das neue behördeninterne Dokument verweisen.",
+          "checkpoints": [
+            "Die technischen Vorgaben verschwinden nicht; nur ihre Bereitstellungsform ändert sich.",
+            "IT-, Organisations-, Beschaffungs- und Datenschutzstellen der bayerischen Verwaltung müssen ab Jahresende auf das neue behördeninterne Dokument verweisen.",
+            "Verweise und interne Handbücher zum 31. Dezember umstellen; kommunale Anwendbarkeit anhand des jeweiligen Geltungsbereichs prüfen.",
+            "31.12.2026; Inhalte laut Bekanntmachung unverändert in IKTSRS überführt"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-601/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Augsburg erhöht Straßenreinigungsgebühren und ergänzt das Straßenverzeichnis",
+          "kind": "Zwei kommunale Satzungsänderungen",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 359–360",
+          "published": "22.12.2026",
+          "effective": "Gebühren ab 01.01.2027; Straßenverzeichnis ab 23.12.2026",
+          "summary": "Die Jahresgebühren je Frontmeter steigen je Reinigungsklasse von 21,21/16,97/12,72/8,48/4,24 Euro auf 26,48/21,19/15,89/10,59/5,30 Euro. Kurt-Viermetz-Straße und Wiedehopfweg werden in Reinigungsklasse 5 aufgenommen; für die Adelmannstraße wird ein Abschnittsvermerk ergänzt.",
+          "administrationImpact": "Gebühren-, Straßenreinigungs-, Liegenschafts- und Bescheidstellen müssen Veranlagungsdaten, Straßenverzeichnis und Bürgerinformation aktualisieren.",
+          "checkpoints": [
+            "Grundstückseigentümer in betroffenen Straßen zahlen ab 2027 höhere Gebühren; drei Verzeichniseinträge ändern sich sofort.",
+            "Gebühren-, Straßenreinigungs-, Liegenschafts- und Bescheidstellen müssen Veranlagungsdaten, Straßenverzeichnis und Bürgerinformation aktualisieren.",
+            "Gebührenläufe 2027 kontrollieren und die neuen Straßenabschnitte im Fachverfahren abbilden.",
+            "Gebühren ab 01.01.2027; Straßenverzeichnis ab 23.12.2026"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg erlässt neue Abfallwirtschaftsgebührensatzung",
+          "kind": "Kommunale Satzung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 360–365",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; Satzung vom 25.11.2024 tritt gleichzeitig außer Kraft",
+          "summary": "Gebührenschuldner, Maßstäbe, Gebührensätze, Entstehen und Fälligkeit werden für Abfuhr, Säcke, Anlieferung, Biofilterdeckel und unzulässig behandelte oder abgelagerte Abfälle neu zusammengefasst.",
+          "administrationImpact": "Abfallwirtschaft, Kasse, Kämmerei und Bescheidstellen müssen Gebührenkatalog, Dauerbescheide, Fälligkeiten und Erstattungsabläufe auf die neue Satzung umstellen.",
+          "checkpoints": [
+            "Ab 2027 gilt eine vollständig neue Gebührenfassung statt der bisherigen Satzung mit Einzeländerungen.",
+            "Abfallwirtschaft, Kasse, Kämmerei und Bescheidstellen müssen Gebührenkatalog, Dauerbescheide, Fälligkeiten und Erstattungsabläufe auf die neue Satzung umstellen.",
+            "Fachverfahren und Musterbescheide vor dem ersten Gebührenlauf 2027 gegen §§ 3–7 prüfen.",
+            "01.01.2027; Satzung vom 25.11.2024 tritt gleichzeitig außer Kraft"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg aktualisiert Feuerwehr-Kostenersatz und Pauschalsätze",
+          "kind": "Kommunale Satzungsänderung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 365–372",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Die Satzung über Aufwendungs- und Kostenersatz für Feuerwehreinsätze wird geändert; zugleich wird das Verzeichnis der Strecken-, Ausrückstunden-, Arbeitsstunden- und Sicherheitswachdienst-Pauschalen neu bekannt gemacht.",
+          "administrationImpact": "Feuerwehr, Rechtsamt, Kämmerei und Forderungsmanagement müssen Leistungsnachweise und Kostenbescheide mit den neuen Sätzen erstellen.",
+          "checkpoints": [
+            "Ab 2027 werden kostenpflichtige Feuerwehrleistungen nach aktualisierten Pauschalen berechnet.",
+            "Feuerwehr, Rechtsamt, Kämmerei und Forderungsmanagement müssen Leistungsnachweise und Kostenbescheide mit den neuen Sätzen erstellen.",
+            "Einsatzabrechnung, Gebührenrechner und Bescheidvorlagen zum Jahreswechsel aktualisieren.",
+            "01.01.2027; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg veröffentlicht neue Kita- und KoGa-Gebührensätze",
+          "kind": "Kommunale Gebührenanlagen",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 372–377",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung ausgewiesen",
+          "summary": "Neue Tabellen regeln Besuchs-, Verpflegungs-, Getränke- und Spielgebühren in städtischen Kindertageseinrichtungen und der kooperativen Ganztagsbildung. Bei KoGa liegen die monatlichen Besuchsgebühren je Betreuungszeit ab 123 bis 138 Euro; weitere Ferien- und Randzeiten werden gesondert berechnet.",
+          "administrationImpact": "Kita-, Schul-, Sozial-, Kassen- und Beitragsstellen müssen Buchungsdaten, Elterninformationen, SEPA-Beträge und Bescheide abgleichen.",
+          "checkpoints": [
+            "Familien und Verwaltung verwenden ab Januar neue, nach Buchungsumfang gestaffelte Gebührentabellen.",
+            "Kita-, Schul-, Sozial-, Kassen- und Beitragsstellen müssen Buchungsdaten, Elterninformationen, SEPA-Beträge und Bescheide abgleichen.",
+            "Alle zum 1. Januar aktiven Buchungen automatisiert und stichprobenweise gegen die neue Anlage prüfen.",
+            "01.01.2027; keine Rückwirkung ausgewiesen"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Entschädigung für Beauftragte des Augsburger Stadtrats erweitert",
+          "kind": "Kommunale Satzungsänderung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 377–378",
+          "published": "22.12.2026",
+          "effective": "23.12.2026; keine Rückwirkung",
+          "summary": "Zu Beauftragten bestellte ehrenamtliche Stadtratsmitglieder können auf Antrag eine zusätzliche Entschädigung für beauftragte oder vorab mit dem Fachreferat abgestimmte Termine erhalten.",
+          "administrationImpact": "Sitzungsdienst, Fachreferate, Personal- und Abrechnungsstellen benötigen einen dokumentierten Beauftragungs- beziehungsweise Abstimmungsnachweis.",
+          "checkpoints": [
+            "Bestimmte zusätzliche Repräsentations- und Fachtermine können jetzt gesondert entschädigt werden.",
+            "Sitzungsdienst, Fachreferate, Personal- und Abrechnungsstellen benötigen einen dokumentierten Beauftragungs- beziehungsweise Abstimmungsnachweis.",
+            "Antrags- und Bestätigungsablauf festlegen; Terminbezug und Abstimmung vor Auszahlung aktenkundig machen.",
+            "23.12.2026; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Vergünstigte Fahrausweise im Augsburger Ausbildungsverkehr bis Ende 2027 verlängert",
+          "kind": "Änderung einer Allgemeinverfügung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 378–379",
+          "published": "22.12.2026",
+          "effective": "23.12.2026; Laufzeit bis 31.12.2027",
+          "summary": "Das bisherige Laufzeitende 31.12.2026 wird durch 31.12.2027 ersetzt; zugleich werden Einleitungsformel und Rechtsnatur als Allgemeinverfügung an die geltende Rechtslage angepasst. Im Übrigen bleibt die Regelung unverändert.",
+          "administrationImpact": "ÖPNV-, Schul-, Ausbildungs-, Haushalts- und Verkehrsverbundstellen können die Förderung 2027 fortführen, müssen aber die verlängerte Laufzeit in Verträgen, Abrechnung und Kommunikation abbilden.",
+          "checkpoints": [
+            "Die Bezuschussung vergünstigter Fahrausweise für den Ausbildungsverkehr läuft ein weiteres Jahr.",
+            "ÖPNV-, Schul-, Ausbildungs-, Haushalts- und Verkehrsverbundstellen können die Förderung 2027 fortführen, müssen aber die verlängerte Laufzeit in Verträgen, Abrechnung und Kommunikation abbilden.",
+            "Förder- und Abrechnungsunterlagen auf 31.12.2027 verlängern und Fahrgastinformationen aktualisieren.",
+            "23.12.2026; Laufzeit bis 31.12.2027"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Tagesprüfung 22.12.2026: keine neue einschlägige Veröffentlichung",
           "kind": "Amtliche Tagesprüfung",
@@ -5070,8 +5521,229 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Tagesprüfung 22.12.2026 ohne neue einschlägige Veröffentlichung; frühere verifizierte Änderungen bleiben mit Fundstelle und Handlungspunkten erhalten.",
+      "intro": "Neue amtliche Veröffentlichungen vom 22./23. Dezember 2026 sowie der fortgeltende, zuvor verifizierte Bestand.",
       "changes": [
+        {
+          "title": "Vier ältere Katastrophen- und Zivilschutzvorschriften aufgehoben",
+          "kind": "Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 613",
+          "published": "23.12.2026",
+          "effective": "28.12.2026; keine Rückwirkung oder Übergangsregel angeordnet",
+          "summary": "Aufgehoben werden Vorschriften zum Zivilschutzkennzeichen, zu Rundfunkdurchsagen bei Katastrophen und Sirenenfehlauslösungen, zur staatseigenen Katastrophenschutzausstattung sowie zur Erstattung fortgewährter Leistungen und des Verdienstausfalls selbstständiger Helfer.",
+          "administrationImpact": "Katastrophenschutz-, Sicherheits- und Finanzstellen müssen Verweise, Formulare und Dienstanweisungen bereinigen und die aktuelle Rechtsgrundlage für Warnung, Ausstattung und Helferentschädigung bestimmen.",
+          "checkpoints": [
+            "Diese vier alten Vollzugstexte dürfen ab dem Stichtag nicht mehr als geltende Verwaltungsvorschriften verwendet werden.",
+            "Katastrophenschutz-, Sicherheits- und Finanzstellen müssen Verweise, Formulare und Dienstanweisungen bereinigen und die aktuelle Rechtsgrundlage für Warnung, Ausstattung und Helferentschädigung bestimmen.",
+            "Altverweise bis 28. Dezember kennzeichnen; Ersatzregelungen in Bayern.Recht und den aktuellen Vollzugshinweisen prüfen.",
+            "28.12.2026; keine Rückwirkung oder Übergangsregel angeordnet"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-613/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Wasserrahmenrichtlinie: Maßnahmenprogramme 2028–2033 liegen aus",
+          "kind": "Sonstige Bekanntmachung / Öffentlichkeitsbeteiligung",
+          "reference": "BayMBl. 2026 Nr. 612",
+          "published": "23.12.2026",
+          "effective": "Auslegung ab 23.12.2026; Einsicht bis 22.05.2027; Stellungnahmen bis 22.06.2027",
+          "summary": "Die Entwürfe der Maßnahmenprogramme für Donau, Rhein, Elbe und Weser sowie die Umweltberichte werden veröffentlicht. Für Elbe und Weser stehen die Umweltberichte ab 22.03.2027 bereit.",
+          "administrationImpact": "Kommunale Wasser-, Umwelt-, Planungs- und Tiefbaustellen sollten prüfen, ob Vorhaben, Gewässerunterhaltung oder Abwasserplanung berührt sind. Die Regierung von Schwaben ist Auslegungsort für Donau und Rhein.",
+          "checkpoints": [
+            "Es gilt noch kein neues Maßnahmenprogramm; jetzt läuft das gesetzliche Beteiligungsverfahren.",
+            "Kommunale Wasser-, Umwelt-, Planungs- und Tiefbaustellen sollten prüfen, ob Vorhaben, Gewässerunterhaltung oder Abwasserplanung berührt sind. Die Regierung von Schwaben ist Auslegungsort für Donau und Rhein.",
+            "Betroffenheit fachlich dokumentieren und eine abgestimmte Stellungnahme rechtzeitig vor dem 22. Juni 2027 vorbereiten.",
+            "Auslegung ab 23.12.2026; Einsicht bis 22.05.2027; Stellungnahmen bis 22.06.2027"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-612/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Aufforstungsrichtlinien vollständig neu gefasst",
+          "kind": "Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 610",
+          "published": "23.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Die ErstAuffR heißen künftig Richtlinien zur Aufforstung. Verfahren, Beteiligung, dreimonatige Entscheidungsfrist mit Erlaubnisfiktion, Geltungsdauer, Ersatzaufforstungen und der Umgang mit unerlaubten Aufforstungen werden neu geordnet.",
+          "administrationImpact": "Gemeinden werden beteiligt; Kreisverwaltungs-, Naturschutz- und Wasserbehörden müssen Einvernehmen, getrennte Bescheide in Überschwemmungsgebieten, Fristen und gegenseitige Information koordinieren.",
+          "checkpoints": [
+            "Aufforstungsanträge werden ab 2027 nach einem klarer gefassten Verfahren bearbeitet; Ersatzaufforstungen benötigen bei ordnungsgemäßer Einbindung grundsätzlich keine zusätzliche Aufforstungserlaubnis.",
+            "Gemeinden werden beteiligt; Kreisverwaltungs-, Naturschutz- und Wasserbehörden müssen Einvernehmen, getrennte Bescheide in Überschwemmungsgebieten, Fristen und gegenseitige Information koordinieren.",
+            "Musterbescheide, Beteiligungsabläufe und Fristenkontrolle zum 1. Januar aktualisieren.",
+            "01.01.2027; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-610/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Neue AMF-Förderrichtlinie für Arbeitsmarktprojekte",
+          "kind": "Förderrichtlinie",
+          "reference": "BayMBl. 2026 Nr. 606",
+          "published": "23.12.2026",
+          "effective": "01.01.2027 bis 31.12.2029; Vorgängerrichtlinie endet 31.12.2026",
+          "summary": "Die Richtlinie ordnet Zielgruppen, Förderschwerpunkte, Antrag, Bewilligung, Evaluation, Verwendungsnachweis, Prüfrechte und Datenschutz für Projekte des Arbeitsmarktfonds neu. Kommunen können antragsberechtigte Träger sein; Jobcenter sind ausgeschlossen.",
+          "administrationImpact": "Personal-, Sozial-, Integrations-, Förder- und Kämmereistellen müssen Projektkonzept, Kofinanzierung, Stellungnahmen der Arbeitsagentur und Verwendungsnachweise zusammenführen.",
+          "checkpoints": [
+            "Kommunale Projektträger können neue Qualifizierungs- und Arbeitsförderungsprojekte beantragen, müssen aber die festgelegten Abstimmungs-, Nachweis- und Prüfpflichten erfüllen.",
+            "Personal-, Sozial-, Integrations-, Förder- und Kämmereistellen müssen Projektkonzept, Kofinanzierung, Stellungnahmen der Arbeitsagentur und Verwendungsnachweise zusammenführen.",
+            "Neue Anträge ausschließlich an der Richtlinie 2027–2029 ausrichten und Altformulare nicht weiterverwenden.",
+            "01.01.2027 bis 31.12.2029; Vorgängerrichtlinie endet 31.12.2026"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-606/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Pflegeweiterbildungsbonus von 2.000 Euro eingeführt",
+          "kind": "Änderung einer Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 603",
+          "published": "23.12.2026",
+          "effective": "Rückwirkend zum 01.10.2026; Abschlüsse ab 01.01.2026 erstmals berücksichtigungsfähig",
+          "summary": "Die Bonusbekanntmachung wird um einen Pflegeweiterbildungsbonus ergänzt. Begünstigte Pflegefachpersonen erhalten bei erfüllten Voraussetzungen einmalig 2.000 Euro je anerkannter Fachweiterbildung; Bewilligungsbehörde ist die Vereinigung der Pflegenden in Bayern.",
+          "administrationImpact": "Kommunale Kliniken, Pflegeeinrichtungen und Personalstellen sollten anspruchsberechtigte Beschäftigte informieren; die Kommune bewilligt den Bonus nicht selbst.",
+          "checkpoints": [
+            "Bestimmte erfolgreiche Pflege-Fachweiterbildungen aus 2026 können nachträglich förderfähig sein.",
+            "Kommunale Kliniken, Pflegeeinrichtungen und Personalstellen sollten anspruchsberechtigte Beschäftigte informieren; die Kommune bewilligt den Bonus nicht selbst.",
+            "Weiterbildungsabschlüsse, bayerischen Bezug und Registrierung prüfen; Betroffene an die Bewilligungsbehörde verweisen.",
+            "Rückwirkend zum 01.10.2026; Abschlüsse ab 01.01.2026 erstmals berücksichtigungsfähig"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-603/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "RE-ING September 2026 für neue Ingenieurbauwerke eingeführt",
+          "kind": "Technische Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 602",
+          "published": "23.12.2026",
+          "effective": "16.12.2026; Vorgängerfassung mit Ablauf 15.12.2026 außer Kraft",
+          "summary": "Die fortgeschriebenen Richtlinien für Entwurf, konstruktive Ausbildung und Ausstattung von Ingenieurbauten ersetzen die Ausgabe Dezember 2025. Sie gelten für neue Vorhaben an Bundesfern-, Staats- und von Staatlichen Bauämtern verwalteten Kreisstraßen; kommunalen Straßenbaulastträgern wird die Anwendung empfohlen.",
+          "administrationImpact": "Kommunale Tiefbau- und Vergabestellen sollten Leistungsbilder, Vertragsunterlagen und Prüfanforderungen auf die Ausgabe 2026/09 umstellen.",
+          "checkpoints": [
+            "Für neue Brücken und andere Ingenieurbauwerke ist eine aktualisierte technische Regelwerksausgabe maßgeblich.",
+            "Kommunale Tiefbau- und Vergabestellen sollten Leistungsbilder, Vertragsunterlagen und Prüfanforderungen auf die Ausgabe 2026/09 umstellen.",
+            "Bei neuen und laufenden Vergaben den maßgeblichen Regelwerksstand dokumentieren; Abweichungen fachlich begründen.",
+            "16.12.2026; Vorgängerfassung mit Ablauf 15.12.2026 außer Kraft"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-602/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "IKT-Standards werden in behördeninternem Schreiben gebündelt",
+          "kind": "Aufhebung einer Verwaltungsvorschrift",
+          "reference": "BayMBl. 2026 Nr. 601",
+          "published": "23.12.2026",
+          "effective": "31.12.2026; Inhalte laut Bekanntmachung unverändert in IKTSRS überführt",
+          "summary": "Die IKT-Standards-Richtlinien-Bekanntmachung von 2020/2023 wird aufgehoben. Die verbindlichen Standards und Richtlinien werden unverändert in einem behördenintern über Bayern.Recht abrufbaren IKT-Standards-Richtlinien-Schreiben zusammengeführt.",
+          "administrationImpact": "IT-, Organisations-, Beschaffungs- und Datenschutzstellen der bayerischen Verwaltung müssen ab Jahresende auf das neue behördeninterne Dokument verweisen.",
+          "checkpoints": [
+            "Die technischen Vorgaben verschwinden nicht; nur ihre Bereitstellungsform ändert sich.",
+            "IT-, Organisations-, Beschaffungs- und Datenschutzstellen der bayerischen Verwaltung müssen ab Jahresende auf das neue behördeninterne Dokument verweisen.",
+            "Verweise und interne Handbücher zum 31. Dezember umstellen; kommunale Anwendbarkeit anhand des jeweiligen Geltungsbereichs prüfen.",
+            "31.12.2026; Inhalte laut Bekanntmachung unverändert in IKTSRS überführt"
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-601/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/"
+        },
+        {
+          "title": "Augsburg erhöht Straßenreinigungsgebühren und ergänzt das Straßenverzeichnis",
+          "kind": "Zwei kommunale Satzungsänderungen",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 359–360",
+          "published": "22.12.2026",
+          "effective": "Gebühren ab 01.01.2027; Straßenverzeichnis ab 23.12.2026",
+          "summary": "Die Jahresgebühren je Frontmeter steigen je Reinigungsklasse von 21,21/16,97/12,72/8,48/4,24 Euro auf 26,48/21,19/15,89/10,59/5,30 Euro. Kurt-Viermetz-Straße und Wiedehopfweg werden in Reinigungsklasse 5 aufgenommen; für die Adelmannstraße wird ein Abschnittsvermerk ergänzt.",
+          "administrationImpact": "Gebühren-, Straßenreinigungs-, Liegenschafts- und Bescheidstellen müssen Veranlagungsdaten, Straßenverzeichnis und Bürgerinformation aktualisieren.",
+          "checkpoints": [
+            "Grundstückseigentümer in betroffenen Straßen zahlen ab 2027 höhere Gebühren; drei Verzeichniseinträge ändern sich sofort.",
+            "Gebühren-, Straßenreinigungs-, Liegenschafts- und Bescheidstellen müssen Veranlagungsdaten, Straßenverzeichnis und Bürgerinformation aktualisieren.",
+            "Gebührenläufe 2027 kontrollieren und die neuen Straßenabschnitte im Fachverfahren abbilden.",
+            "Gebühren ab 01.01.2027; Straßenverzeichnis ab 23.12.2026"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg erlässt neue Abfallwirtschaftsgebührensatzung",
+          "kind": "Kommunale Satzung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 360–365",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; Satzung vom 25.11.2024 tritt gleichzeitig außer Kraft",
+          "summary": "Gebührenschuldner, Maßstäbe, Gebührensätze, Entstehen und Fälligkeit werden für Abfuhr, Säcke, Anlieferung, Biofilterdeckel und unzulässig behandelte oder abgelagerte Abfälle neu zusammengefasst.",
+          "administrationImpact": "Abfallwirtschaft, Kasse, Kämmerei und Bescheidstellen müssen Gebührenkatalog, Dauerbescheide, Fälligkeiten und Erstattungsabläufe auf die neue Satzung umstellen.",
+          "checkpoints": [
+            "Ab 2027 gilt eine vollständig neue Gebührenfassung statt der bisherigen Satzung mit Einzeländerungen.",
+            "Abfallwirtschaft, Kasse, Kämmerei und Bescheidstellen müssen Gebührenkatalog, Dauerbescheide, Fälligkeiten und Erstattungsabläufe auf die neue Satzung umstellen.",
+            "Fachverfahren und Musterbescheide vor dem ersten Gebührenlauf 2027 gegen §§ 3–7 prüfen.",
+            "01.01.2027; Satzung vom 25.11.2024 tritt gleichzeitig außer Kraft"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg aktualisiert Feuerwehr-Kostenersatz und Pauschalsätze",
+          "kind": "Kommunale Satzungsänderung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 365–372",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung",
+          "summary": "Die Satzung über Aufwendungs- und Kostenersatz für Feuerwehreinsätze wird geändert; zugleich wird das Verzeichnis der Strecken-, Ausrückstunden-, Arbeitsstunden- und Sicherheitswachdienst-Pauschalen neu bekannt gemacht.",
+          "administrationImpact": "Feuerwehr, Rechtsamt, Kämmerei und Forderungsmanagement müssen Leistungsnachweise und Kostenbescheide mit den neuen Sätzen erstellen.",
+          "checkpoints": [
+            "Ab 2027 werden kostenpflichtige Feuerwehrleistungen nach aktualisierten Pauschalen berechnet.",
+            "Feuerwehr, Rechtsamt, Kämmerei und Forderungsmanagement müssen Leistungsnachweise und Kostenbescheide mit den neuen Sätzen erstellen.",
+            "Einsatzabrechnung, Gebührenrechner und Bescheidvorlagen zum Jahreswechsel aktualisieren.",
+            "01.01.2027; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Augsburg veröffentlicht neue Kita- und KoGa-Gebührensätze",
+          "kind": "Kommunale Gebührenanlagen",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 372–377",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung ausgewiesen",
+          "summary": "Neue Tabellen regeln Besuchs-, Verpflegungs-, Getränke- und Spielgebühren in städtischen Kindertageseinrichtungen und der kooperativen Ganztagsbildung. Bei KoGa liegen die monatlichen Besuchsgebühren je Betreuungszeit ab 123 bis 138 Euro; weitere Ferien- und Randzeiten werden gesondert berechnet.",
+          "administrationImpact": "Kita-, Schul-, Sozial-, Kassen- und Beitragsstellen müssen Buchungsdaten, Elterninformationen, SEPA-Beträge und Bescheide abgleichen.",
+          "checkpoints": [
+            "Familien und Verwaltung verwenden ab Januar neue, nach Buchungsumfang gestaffelte Gebührentabellen.",
+            "Kita-, Schul-, Sozial-, Kassen- und Beitragsstellen müssen Buchungsdaten, Elterninformationen, SEPA-Beträge und Bescheide abgleichen.",
+            "Alle zum 1. Januar aktiven Buchungen automatisiert und stichprobenweise gegen die neue Anlage prüfen.",
+            "01.01.2027; keine Rückwirkung ausgewiesen"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Entschädigung für Beauftragte des Augsburger Stadtrats erweitert",
+          "kind": "Kommunale Satzungsänderung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 377–378",
+          "published": "22.12.2026",
+          "effective": "23.12.2026; keine Rückwirkung",
+          "summary": "Zu Beauftragten bestellte ehrenamtliche Stadtratsmitglieder können auf Antrag eine zusätzliche Entschädigung für beauftragte oder vorab mit dem Fachreferat abgestimmte Termine erhalten.",
+          "administrationImpact": "Sitzungsdienst, Fachreferate, Personal- und Abrechnungsstellen benötigen einen dokumentierten Beauftragungs- beziehungsweise Abstimmungsnachweis.",
+          "checkpoints": [
+            "Bestimmte zusätzliche Repräsentations- und Fachtermine können jetzt gesondert entschädigt werden.",
+            "Sitzungsdienst, Fachreferate, Personal- und Abrechnungsstellen benötigen einen dokumentierten Beauftragungs- beziehungsweise Abstimmungsnachweis.",
+            "Antrags- und Bestätigungsablauf festlegen; Terminbezug und Abstimmung vor Auszahlung aktenkundig machen.",
+            "23.12.2026; keine Rückwirkung"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Vergünstigte Fahrausweise im Augsburger Ausbildungsverkehr bis Ende 2027 verlängert",
+          "kind": "Änderung einer Allgemeinverfügung",
+          "reference": "Amtsblatt Augsburg Nr. 51/52, S. 378–379",
+          "published": "22.12.2026",
+          "effective": "23.12.2026; Laufzeit bis 31.12.2027",
+          "summary": "Das bisherige Laufzeitende 31.12.2026 wird durch 31.12.2027 ersetzt; zugleich werden Einleitungsformel und Rechtsnatur als Allgemeinverfügung an die geltende Rechtslage angepasst. Im Übrigen bleibt die Regelung unverändert.",
+          "administrationImpact": "ÖPNV-, Schul-, Ausbildungs-, Haushalts- und Verkehrsverbundstellen können die Förderung 2027 fortführen, müssen aber die verlängerte Laufzeit in Verträgen, Abrechnung und Kommunikation abbilden.",
+          "checkpoints": [
+            "Die Bezuschussung vergünstigter Fahrausweise für den Ausbildungsverkehr läuft ein weiteres Jahr.",
+            "ÖPNV-, Schul-, Ausbildungs-, Haushalts- und Verkehrsverbundstellen können die Förderung 2027 fortführen, müssen aber die verlängerte Laufzeit in Verträgen, Abrechnung und Kommunikation abbilden.",
+            "Förder- und Abrechnungsunterlagen auf 31.12.2027 verlängern und Fahrgastinformationen aktualisieren.",
+            "23.12.2026; Laufzeit bis 31.12.2027"
+          ],
+          "sourceUrl": "https://www.augsburg.de/fileadmin/user_upload/footer/amtsblatt/2026/Amtsblatt-2026-51-52_vom-22-12-2026_.pdf",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Tagesprüfung 22.12.2026: keine neue einschlägige Veröffentlichung",
           "kind": "Amtliche Tagesprüfung",
