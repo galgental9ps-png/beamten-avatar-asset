@@ -1,22 +1,139 @@
 {
-  "updatedAt": "2026-12-23T06:40:00+01:00",
+  "updatedAt": "2026-12-24T06:04:45+01:00",
   "checkedSources": [
-    "BVS QE2nVD 2026/2028: Jahrgangsseite, Stoffgliederungsplan (Stand Juli 2026), Zeitliche Gliederung (Stand März 2026), Übersicht Leistungsnachweise 1–20 einschließlich 14.1/14.2 und 20.1/20.2 sowie Hilfsmittelbestimmung vom 06.04.2022 geprüft; keine neue Fassung festgestellt.",
-    "BayMBl.: Veröffentlichungen vom 23.12.2026 bis Nr. 613 geprüft; sieben für Verwaltung oder kommunale Praxis relevante Bekanntmachungen neu aufgenommen.",
-    "GVBl.: Ausgabe Nr. 23 vom 14.12.2026 bis S. 861 erneut geprüft; seit 22.12.2026 kein neuer Stand.",
-    "Bayern.Recht: konsolidierte Lesefassungen und Nachführungshinweise geprüft; bei heute verkündeten Verwaltungsvorschriften kann die Konsolidierung noch nachlaufen.",
-    "Stadt Augsburg Stadtrecht: amtliche Fundstellenlogik und Sammlung geprüft; neue Satzungen aus Amtsblatt Nr. 51/52 sind dort noch nicht als konsolidierte Einzelfassung bestätigt.",
-    "Stadt Augsburg Amtsblatt: neue Ausgabe Nr. 51/52 vom 22.12.2026 vollständig ausgewertet; sechs kommunale Regelungspakete aufgenommen.",
-    "Stadt Augsburg öffentliche Ausbildungsinformationen: Ausbildungsseite und Personalamt-Informationen geprüft; keine fachliche Änderung festgestellt.",
-    "Regierungsamtsblatt Schwaben: amtliche Übersichtsseite geprüft; Nr. 22 mit angekündigtem Erscheinungstag 22.12.2026 war noch nicht verlinkt und daher inhaltlich nicht abrufbar. Letzter abrufbarer Stand Nr. 21 vom 01.12.2026."
+    "BVS QE2nVD 2026/2028: Jahrgangsseite, Stoffgliederungsplan (Juli 2026), zeitliche Gliederung (März 2026), Leistungsnachweise 1–20 und Hilfsmittelbestimmung vom 06.04.2022 geprüft; keine neue Fassung festgestellt.",
+    "BayMBl.: unverändert bis Nr. 613 vom 23.12.2026; keine neuere Veröffentlichung in der Übersicht festgestellt.",
+    "GVBl.: unverändert Ausgabe Nr. 23 vom 14.12.2026 bis S. 861.",
+    "Bayern.Recht: Datenbank und konsolidierten Art. 41 BayVwVfG geprüft. Keine konsolidierten Fassungen für die neu erfassten örtlichen Satzungsänderungen bestätigt.",
+    "Stadt Augsburg Stadtrecht: Sammlung und Fundstellenhinweise erneut abgeglichen; Verkündung im Amtsblatt maßgeblich.",
+    "Stadt Augsburg Amtsblatt: Ausgabe Nr. 51/52 vom 22.12.2026 weiterhin jüngste gelistete Ausgabe; die sechs am 23.12. ausgewerteten Pakete bleiben dokumentiert.",
+    "Stadt Augsburg öffentliche Ausbildungsinformationen: Ausbildungsseite und Personalamt erneut geprüft; keine fachliche Änderung festgestellt.",
+    "Regierungsamtsblatt Schwaben: Nr. 22 vom 22.12.2026 jetzt amtlich verlinkt und ausgewertet; acht verwaltungsrelevante Themen erfasst. Die separat verlinkte Kartenanlage zur Neuabgrenzung im Donau-Ries ließ sich nicht abrufen."
   ],
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Stand 23. Dezember 2026: 13 neue einschlägige Veröffentlichungen seit dem verifizierten Prüftag 22. Dezember.",
+      "intro": "Prüfstand 24.12.2026: Acht Themen aus dem am 22.12. erschienenen und erstmals heute ausgewerteten RABl. Schwaben Nr. 22.",
       "changes": [
+        {
+          "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
+          "kind": "Allgemeinverfügung",
+          "reference": "RABl. Schw. 2026 S. 244–245 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "23.12.2026, am Tag nach Bekanntmachung; keine Rückwirkung angeordnet.",
+          "summary": "Nördlingen 2 wird auf Nördlingen 1, Nördlingen 3, Alerheim und Oettingen verteilt; die Kartenanlage ist Bestandteil der Verfügung. Die separat verlinkte Karte war beim Abruf nicht zugänglich. Einfach erklärt: Für betroffene Anschriften ändert sich die Zuständigkeit, nicht die Kehrpflicht als solche.",
+          "administrationImpact": "Ordnungsstellen müssen adressgenaue Auskünfte anhand der verbindlichen Karte geben.",
+          "checkpoints": [
+            "Bei Einzelfällen Anlage bei der Regierung von Schwaben einsehen oder anfordern.",
+            "Zuständigkeitslisten und Bürgerinformationen abgleichen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=4",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Bezirksschornsteinfeger ab Januar, darunter Augsburg 13",
+          "kind": "Bestellungsbekanntmachung",
+          "reference": "RABl. Schw. 2026 S. 243 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Zehn bevollmächtigte Bezirksschornsteinfeger werden bestellt, darunter für Augsburg 13. Einfach erklärt: In den genannten Bezirken wechselt die zuständige Stelle zum Jahreswechsel.",
+          "administrationImpact": "Bürgerbüros und Ordnungsverwaltung sollten die zuständigen Ansprechpartner zum Stichtag aktualisieren.",
+          "checkpoints": [
+            "Amtliche Zuordnung auf S. 243 prüfen.",
+            "Verzeichnisse und Weiterleitungen ab 1. Januar anpassen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=3",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Öffentliche Anhörung zu wasserwirtschaftlichen Bewirtschaftungsplänen 2028–2033",
+          "kind": "Verfahrensbekanntmachung nach § 83 Abs. 4 WHG",
+          "reference": "RABl. Schw. 2026 S. 246–247 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Auslegung und Stellungnahmen vom 22.12.2026 bis 22.06.2027; endgültige Pläne sollen am 22.12.2027 erscheinen. Noch kein Inkrafttreten eines Plans.",
+          "summary": "Entwürfe für die deutschen Einzugsgebiete von Donau, Rhein, Elbe und Weser sind zur Stellungnahme zugänglich. Einfach erklärt: Stellungnahmen sind jetzt möglich. Das Verfahren zu den Bewirtschaftungsplänen ist vom Verfahren zu den Maßnahmenprogrammen (BayMBl. Nr. 612) zu unterscheiden.",
+          "administrationImpact": "Kommunen können Hinweise zu lokalen Gewässern und Planungsbelangen gebündelt einbringen.",
+          "checkpoints": [
+            "Frist 22. Juni 2027 vormerken.",
+            "Fachstellen einbinden und Stellungnahmen nur einmal übermitteln."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=6",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Woringer Gruppe ändert Grund- und Verbrauchsgebühren für Wasser",
+          "kind": "Zehnte Änderungssatzung",
+          "reference": "RABl. Schw. 2026 S. 249 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder zusätzliche Übergangsregel angeordnet.",
+          "summary": "Die Grundgebühr je Einheit beträgt 58,51 Euro; die Verbrauchsgebühr beträgt 1,32 Euro je m³. Einfach erklärt: Für Gebührenfälle zählt ab Januar die neue Satzungsfassung.",
+          "administrationImpact": "Der Zweckverband muss Tarife, Abrechnung und Bürgerauskünfte anpassen; keine Änderung für Augsburg.",
+          "checkpoints": [
+            "Abrechnungsstichtag und Tarife umstellen.",
+            "Bescheide und Auskünfte anhand der Satzung prüfen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=9",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Fernwasserversorgung Oberes Allgäu erhöht Entschädigungen rückwirkend",
+          "kind": "Zweite Änderungssatzung",
+          "reference": "RABl. Schw. 2026 S. 248–249 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Rückwirkend zum 02.07.2026; keine weitere Übergangsregel genannt.",
+          "summary": "Die Beträge in §§ 2 und 3 steigen von 25 auf 30 und von 45 auf 70 Euro; § 4 Nr. 1 und Nr. 2 sehen jeweils 500 Euro statt 400 bzw. 300 Euro vor. Einfach erklärt: Betroffene Entschädigungen müssen für die Zeit seit dem 2. Juli nachgerechnet werden.",
+          "administrationImpact": "Die Verbandsverwaltung muss Anspruchszeiträume und bereits gezahlte Beträge abgleichen.",
+          "checkpoints": [
+            "Abrechnungen ab 02.07.2026 prüfen.",
+            "Etwaige Differenzen dokumentieren und nach den Satzungsregeln bearbeiten."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=8",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Erholungsgebiete Kempten und Oberallgäu: Haushalt 2027",
+          "kind": "Haushaltssatzung eines Zweckverbands",
+          "reference": "RABl. Schw. 2026 S. 247–248 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Der Verwaltungshaushalt umfasst 208.000 Euro, der Vermögenshaushalt 485.000 Euro; die Verbandsumlage beträgt 484.500 Euro. Einfach erklärt: Die Satzung legt Einnahmen, Ausgaben und Umlagen des Verbands für 2027 fest.",
+          "administrationImpact": "Mitglieder können Umlage und Zahlungsbedarf in ihren Haushalten berücksichtigen.",
+          "checkpoints": [
+            "Umlagebescheide und Haushaltsansätze abgleichen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=7",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Schwabenakademie Irsee: Haushalt 2027",
+          "kind": "Haushaltssatzung eines Zweckverbands",
+          "reference": "RABl. Schw. 2026 S. 250–251 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Der Erfolgsplan umfasst 1.081.200 Euro, der Vermögensplan 1.000 Euro; der Umlagebedarf liegt bei 558.000 Euro. Einfach erklärt: Der Verband legt den Finanzrahmen und die Beiträge für das neue Wirtschaftsjahr fest.",
+          "administrationImpact": "Die Verbandsmitglieder sollten die festgesetzten Umlageanteile in ihre Planung übernehmen.",
+          "checkpoints": [
+            "Umlageanteile und Kassenplanung für 2027 abstimmen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=10",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Regierung von Schwaben veröffentlicht Amtsblatt-Termine für 2027",
+          "kind": "Organisatorische Bekanntmachung",
+          "reference": "RABl. Schw. 2026 S. 242 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Termine für 2027, erste Ausgabe geplant zum 19.01.2027; kein normatives Inkrafttreten.",
+          "summary": "Die Übersicht setzt Erscheinungstage und Redaktionsschlüsse fest. Redaktionsschluss ist jeweils um 10 Uhr. Einfach erklärt: Wer einen Beitrag einreicht, muss ausreichend Vorlauf bis zum Redaktionsschluss einplanen.",
+          "administrationImpact": "Fachstellen können geplante Veröffentlichungen frühzeitig mit der Redaktion abstimmen.",
+          "checkpoints": [
+            "Redaktionsschluss vor der Terminierung von Bekanntmachung und Inkrafttreten prüfen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=2",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Vier ältere Katastrophen- und Zivilschutzvorschriften aufgehoben",
           "kind": "Verwaltungsvorschrift",
@@ -2908,8 +3025,125 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Zum Jahreswechsel bestehen konkrete Umstellungs- und Fristenaufgaben für kommunale Fachstellen; für Anwärter sind Inkrafttreten, Rückwirkung und Satzungsvollzug besonders prüfungsnah.",
+      "intro": "Augsburg 13 erhält zum Jahreswechsel eine neue Zuständigkeit im Schornsteinfegerwesen. Bei wasserwirtschaftlichen Planentwürfen läuft die Stellungnahmefrist bis 22.06.2027.",
       "changes": [
+        {
+          "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
+          "kind": "Allgemeinverfügung",
+          "reference": "RABl. Schw. 2026 S. 244–245 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "23.12.2026, am Tag nach Bekanntmachung; keine Rückwirkung angeordnet.",
+          "summary": "Nördlingen 2 wird auf Nördlingen 1, Nördlingen 3, Alerheim und Oettingen verteilt; die Kartenanlage ist Bestandteil der Verfügung. Die separat verlinkte Karte war beim Abruf nicht zugänglich. Einfach erklärt: Für betroffene Anschriften ändert sich die Zuständigkeit, nicht die Kehrpflicht als solche.",
+          "administrationImpact": "Ordnungsstellen müssen adressgenaue Auskünfte anhand der verbindlichen Karte geben.",
+          "checkpoints": [
+            "Bei Einzelfällen Anlage bei der Regierung von Schwaben einsehen oder anfordern.",
+            "Zuständigkeitslisten und Bürgerinformationen abgleichen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=4",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Bezirksschornsteinfeger ab Januar, darunter Augsburg 13",
+          "kind": "Bestellungsbekanntmachung",
+          "reference": "RABl. Schw. 2026 S. 243 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Zehn bevollmächtigte Bezirksschornsteinfeger werden bestellt, darunter für Augsburg 13. Einfach erklärt: In den genannten Bezirken wechselt die zuständige Stelle zum Jahreswechsel.",
+          "administrationImpact": "Bürgerbüros und Ordnungsverwaltung sollten die zuständigen Ansprechpartner zum Stichtag aktualisieren.",
+          "checkpoints": [
+            "Amtliche Zuordnung auf S. 243 prüfen.",
+            "Verzeichnisse und Weiterleitungen ab 1. Januar anpassen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=3",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Öffentliche Anhörung zu wasserwirtschaftlichen Bewirtschaftungsplänen 2028–2033",
+          "kind": "Verfahrensbekanntmachung nach § 83 Abs. 4 WHG",
+          "reference": "RABl. Schw. 2026 S. 246–247 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Auslegung und Stellungnahmen vom 22.12.2026 bis 22.06.2027; endgültige Pläne sollen am 22.12.2027 erscheinen. Noch kein Inkrafttreten eines Plans.",
+          "summary": "Entwürfe für die deutschen Einzugsgebiete von Donau, Rhein, Elbe und Weser sind zur Stellungnahme zugänglich. Einfach erklärt: Stellungnahmen sind jetzt möglich. Das Verfahren zu den Bewirtschaftungsplänen ist vom Verfahren zu den Maßnahmenprogrammen (BayMBl. Nr. 612) zu unterscheiden.",
+          "administrationImpact": "Kommunen können Hinweise zu lokalen Gewässern und Planungsbelangen gebündelt einbringen.",
+          "checkpoints": [
+            "Frist 22. Juni 2027 vormerken.",
+            "Fachstellen einbinden und Stellungnahmen nur einmal übermitteln."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=6",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Woringer Gruppe ändert Grund- und Verbrauchsgebühren für Wasser",
+          "kind": "Zehnte Änderungssatzung",
+          "reference": "RABl. Schw. 2026 S. 249 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder zusätzliche Übergangsregel angeordnet.",
+          "summary": "Die Grundgebühr je Einheit beträgt 58,51 Euro; die Verbrauchsgebühr beträgt 1,32 Euro je m³. Einfach erklärt: Für Gebührenfälle zählt ab Januar die neue Satzungsfassung.",
+          "administrationImpact": "Der Zweckverband muss Tarife, Abrechnung und Bürgerauskünfte anpassen; keine Änderung für Augsburg.",
+          "checkpoints": [
+            "Abrechnungsstichtag und Tarife umstellen.",
+            "Bescheide und Auskünfte anhand der Satzung prüfen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=9",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Fernwasserversorgung Oberes Allgäu erhöht Entschädigungen rückwirkend",
+          "kind": "Zweite Änderungssatzung",
+          "reference": "RABl. Schw. 2026 S. 248–249 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Rückwirkend zum 02.07.2026; keine weitere Übergangsregel genannt.",
+          "summary": "Die Beträge in §§ 2 und 3 steigen von 25 auf 30 und von 45 auf 70 Euro; § 4 Nr. 1 und Nr. 2 sehen jeweils 500 Euro statt 400 bzw. 300 Euro vor. Einfach erklärt: Betroffene Entschädigungen müssen für die Zeit seit dem 2. Juli nachgerechnet werden.",
+          "administrationImpact": "Die Verbandsverwaltung muss Anspruchszeiträume und bereits gezahlte Beträge abgleichen.",
+          "checkpoints": [
+            "Abrechnungen ab 02.07.2026 prüfen.",
+            "Etwaige Differenzen dokumentieren und nach den Satzungsregeln bearbeiten."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=8",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Erholungsgebiete Kempten und Oberallgäu: Haushalt 2027",
+          "kind": "Haushaltssatzung eines Zweckverbands",
+          "reference": "RABl. Schw. 2026 S. 247–248 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Der Verwaltungshaushalt umfasst 208.000 Euro, der Vermögenshaushalt 485.000 Euro; die Verbandsumlage beträgt 484.500 Euro. Einfach erklärt: Die Satzung legt Einnahmen, Ausgaben und Umlagen des Verbands für 2027 fest.",
+          "administrationImpact": "Mitglieder können Umlage und Zahlungsbedarf in ihren Haushalten berücksichtigen.",
+          "checkpoints": [
+            "Umlagebescheide und Haushaltsansätze abgleichen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=7",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Schwabenakademie Irsee: Haushalt 2027",
+          "kind": "Haushaltssatzung eines Zweckverbands",
+          "reference": "RABl. Schw. 2026 S. 250–251 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Der Erfolgsplan umfasst 1.081.200 Euro, der Vermögensplan 1.000 Euro; der Umlagebedarf liegt bei 558.000 Euro. Einfach erklärt: Der Verband legt den Finanzrahmen und die Beiträge für das neue Wirtschaftsjahr fest.",
+          "administrationImpact": "Die Verbandsmitglieder sollten die festgesetzten Umlageanteile in ihre Planung übernehmen.",
+          "checkpoints": [
+            "Umlageanteile und Kassenplanung für 2027 abstimmen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=10",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Regierung von Schwaben veröffentlicht Amtsblatt-Termine für 2027",
+          "kind": "Organisatorische Bekanntmachung",
+          "reference": "RABl. Schw. 2026 S. 242 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Termine für 2027, erste Ausgabe geplant zum 19.01.2027; kein normatives Inkrafttreten.",
+          "summary": "Die Übersicht setzt Erscheinungstage und Redaktionsschlüsse fest. Redaktionsschluss ist jeweils um 10 Uhr. Einfach erklärt: Wer einen Beitrag einreicht, muss ausreichend Vorlauf bis zum Redaktionsschluss einplanen.",
+          "administrationImpact": "Fachstellen können geplante Veröffentlichungen frühzeitig mit der Redaktion abstimmen.",
+          "checkpoints": [
+            "Redaktionsschluss vor der Terminierung von Bekanntmachung und Inkrafttreten prüfen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=2",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Vier ältere Katastrophen- und Zivilschutzvorschriften aufgehoben",
           "kind": "Verwaltungsvorschrift",
@@ -5521,8 +5755,125 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Neue amtliche Veröffentlichungen vom 22./23. Dezember 2026 sowie der fortgeltende, zuvor verifizierte Bestand.",
+      "intro": "Acht neu ausgewertete regionale Vorgänge sowie der fortgeltende, zuvor verifizierte Bestand.",
       "changes": [
+        {
+          "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
+          "kind": "Allgemeinverfügung",
+          "reference": "RABl. Schw. 2026 S. 244–245 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "23.12.2026, am Tag nach Bekanntmachung; keine Rückwirkung angeordnet.",
+          "summary": "Nördlingen 2 wird auf Nördlingen 1, Nördlingen 3, Alerheim und Oettingen verteilt; die Kartenanlage ist Bestandteil der Verfügung. Die separat verlinkte Karte war beim Abruf nicht zugänglich. Einfach erklärt: Für betroffene Anschriften ändert sich die Zuständigkeit, nicht die Kehrpflicht als solche.",
+          "administrationImpact": "Ordnungsstellen müssen adressgenaue Auskünfte anhand der verbindlichen Karte geben.",
+          "checkpoints": [
+            "Bei Einzelfällen Anlage bei der Regierung von Schwaben einsehen oder anfordern.",
+            "Zuständigkeitslisten und Bürgerinformationen abgleichen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=4",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Neue Bezirksschornsteinfeger ab Januar, darunter Augsburg 13",
+          "kind": "Bestellungsbekanntmachung",
+          "reference": "RABl. Schw. 2026 S. 243 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Zehn bevollmächtigte Bezirksschornsteinfeger werden bestellt, darunter für Augsburg 13. Einfach erklärt: In den genannten Bezirken wechselt die zuständige Stelle zum Jahreswechsel.",
+          "administrationImpact": "Bürgerbüros und Ordnungsverwaltung sollten die zuständigen Ansprechpartner zum Stichtag aktualisieren.",
+          "checkpoints": [
+            "Amtliche Zuordnung auf S. 243 prüfen.",
+            "Verzeichnisse und Weiterleitungen ab 1. Januar anpassen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=3",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Öffentliche Anhörung zu wasserwirtschaftlichen Bewirtschaftungsplänen 2028–2033",
+          "kind": "Verfahrensbekanntmachung nach § 83 Abs. 4 WHG",
+          "reference": "RABl. Schw. 2026 S. 246–247 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Auslegung und Stellungnahmen vom 22.12.2026 bis 22.06.2027; endgültige Pläne sollen am 22.12.2027 erscheinen. Noch kein Inkrafttreten eines Plans.",
+          "summary": "Entwürfe für die deutschen Einzugsgebiete von Donau, Rhein, Elbe und Weser sind zur Stellungnahme zugänglich. Einfach erklärt: Stellungnahmen sind jetzt möglich. Das Verfahren zu den Bewirtschaftungsplänen ist vom Verfahren zu den Maßnahmenprogrammen (BayMBl. Nr. 612) zu unterscheiden.",
+          "administrationImpact": "Kommunen können Hinweise zu lokalen Gewässern und Planungsbelangen gebündelt einbringen.",
+          "checkpoints": [
+            "Frist 22. Juni 2027 vormerken.",
+            "Fachstellen einbinden und Stellungnahmen nur einmal übermitteln."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=6",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Woringer Gruppe ändert Grund- und Verbrauchsgebühren für Wasser",
+          "kind": "Zehnte Änderungssatzung",
+          "reference": "RABl. Schw. 2026 S. 249 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder zusätzliche Übergangsregel angeordnet.",
+          "summary": "Die Grundgebühr je Einheit beträgt 58,51 Euro; die Verbrauchsgebühr beträgt 1,32 Euro je m³. Einfach erklärt: Für Gebührenfälle zählt ab Januar die neue Satzungsfassung.",
+          "administrationImpact": "Der Zweckverband muss Tarife, Abrechnung und Bürgerauskünfte anpassen; keine Änderung für Augsburg.",
+          "checkpoints": [
+            "Abrechnungsstichtag und Tarife umstellen.",
+            "Bescheide und Auskünfte anhand der Satzung prüfen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=9",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Fernwasserversorgung Oberes Allgäu erhöht Entschädigungen rückwirkend",
+          "kind": "Zweite Änderungssatzung",
+          "reference": "RABl. Schw. 2026 S. 248–249 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Rückwirkend zum 02.07.2026; keine weitere Übergangsregel genannt.",
+          "summary": "Die Beträge in §§ 2 und 3 steigen von 25 auf 30 und von 45 auf 70 Euro; § 4 Nr. 1 und Nr. 2 sehen jeweils 500 Euro statt 400 bzw. 300 Euro vor. Einfach erklärt: Betroffene Entschädigungen müssen für die Zeit seit dem 2. Juli nachgerechnet werden.",
+          "administrationImpact": "Die Verbandsverwaltung muss Anspruchszeiträume und bereits gezahlte Beträge abgleichen.",
+          "checkpoints": [
+            "Abrechnungen ab 02.07.2026 prüfen.",
+            "Etwaige Differenzen dokumentieren und nach den Satzungsregeln bearbeiten."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=8",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Erholungsgebiete Kempten und Oberallgäu: Haushalt 2027",
+          "kind": "Haushaltssatzung eines Zweckverbands",
+          "reference": "RABl. Schw. 2026 S. 247–248 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Der Verwaltungshaushalt umfasst 208.000 Euro, der Vermögenshaushalt 485.000 Euro; die Verbandsumlage beträgt 484.500 Euro. Einfach erklärt: Die Satzung legt Einnahmen, Ausgaben und Umlagen des Verbands für 2027 fest.",
+          "administrationImpact": "Mitglieder können Umlage und Zahlungsbedarf in ihren Haushalten berücksichtigen.",
+          "checkpoints": [
+            "Umlagebescheide und Haushaltsansätze abgleichen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=7",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Schwabenakademie Irsee: Haushalt 2027",
+          "kind": "Haushaltssatzung eines Zweckverbands",
+          "reference": "RABl. Schw. 2026 S. 250–251 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "01.01.2027; keine Rückwirkung oder besondere Übergangsregel genannt.",
+          "summary": "Der Erfolgsplan umfasst 1.081.200 Euro, der Vermögensplan 1.000 Euro; der Umlagebedarf liegt bei 558.000 Euro. Einfach erklärt: Der Verband legt den Finanzrahmen und die Beiträge für das neue Wirtschaftsjahr fest.",
+          "administrationImpact": "Die Verbandsmitglieder sollten die festgesetzten Umlageanteile in ihre Planung übernehmen.",
+          "checkpoints": [
+            "Umlageanteile und Kassenplanung für 2027 abstimmen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=10",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Regierung von Schwaben veröffentlicht Amtsblatt-Termine für 2027",
+          "kind": "Organisatorische Bekanntmachung",
+          "reference": "RABl. Schw. 2026 S. 242 (Nr. 22)",
+          "published": "22.12.2026",
+          "effective": "Termine für 2027, erste Ausgabe geplant zum 19.01.2027; kein normatives Inkrafttreten.",
+          "summary": "Die Übersicht setzt Erscheinungstage und Redaktionsschlüsse fest. Redaktionsschluss ist jeweils um 10 Uhr. Einfach erklärt: Wer einen Beitrag einreicht, muss ausreichend Vorlauf bis zum Redaktionsschluss einplanen.",
+          "administrationImpact": "Fachstellen können geplante Veröffentlichungen frühzeitig mit der Redaktion abstimmen.",
+          "checkpoints": [
+            "Redaktionsschluss vor der Terminierung von Bekanntmachung und Inkrafttreten prüfen."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2026/amtsblatt_rvs_2026_22-bf.pdf#page=2",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Vier ältere Katastrophen- und Zivilschutzvorschriften aufgehoben",
           "kind": "Verwaltungsvorschrift",
