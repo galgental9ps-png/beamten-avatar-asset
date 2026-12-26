@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-25T06:05:58+01:00",
+  "updatedAt": "2026-12-26T06:04:21+01:00",
   "checkedSources": [
     "BVS QE2nVD 2026/2028: Jahrgangsseite, Stoffgliederungsplan (Juli 2026), zeitliche Gliederung (März 2026), Leistungsnachweise 1–20 und Hilfsmittelbestimmung vom 06.04.2022 geprüft; keine neue Fassung festgestellt.",
     "BayMBl.: unverändert bis Nr. 613 vom 23.12.2026; keine neuere Veröffentlichung in der Übersicht festgestellt.",
     "GVBl.: unverändert Ausgabe Nr. 23 vom 14.12.2026 bis S. 861.",
     "Bayern.Recht: Startseite und konsolidierten Art. 41 BayVwVfG im Zusammenhang mit der Kehrbezirksregelung erneut abgeglichen; kein neuer einschlägiger Stand festgestellt.",
     "Stadt Augsburg Stadtrecht: Sammlung und Fundstellenhinweise erneut abgeglichen; Verkündung im Amtsblatt maßgeblich.",
-    "Stadt Augsburg Amtsblatt: Ausgabe Nr. 51/52 vom 22.12.2026 weiterhin jüngste gelistete Ausgabe; die sechs am 23.12. ausgewerteten Pakete bleiben dokumentiert.",
+    "Stadt Augsburg Amtsblatt: Ausgabe Nr. 51/52 vom 22.12.2026 erneut eingesehen; weiterhin jüngste gelistete Ausgabe.",
     "Stadt Augsburg öffentliche Ausbildungsinformationen: Ausbildungsseite und Personalamt erneut geprüft; keine fachliche Änderung festgestellt.",
-    "Regierungsamtsblatt Schwaben: Ausgabe Nr. 22 vom 22.12.2026 erneut eingesehen; keine neuere Ausgabe festgestellt. Die gesonderte Kartenanlage zur Kehrbezirksänderung im Donau-Ries war weiterhin nicht abrufbar."
+    "Regierungsamtsblatt Schwaben: Nr. 22 vom 22.12.2026 erneut eingesehen, keine neuere Ausgabe festgestellt. Separat verlinkte Karte zu den Kehrbezirken im Donau-Ries weiterhin nicht abrufbar."
   ],
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 25.12.2026: Keine neue einschlägige Veröffentlichung; bisherige Meldungen bleiben mit ihren Wirksamkeitsdaten dokumentiert.",
+      "intro": "Prüfstand 26.12.2026: Keine neue einschlägige Veröffentlichung; bisherige Meldungen bleiben mit ihren Wirksamkeitsdaten dokumentiert.",
       "changes": [
         {
           "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
@@ -5755,7 +5755,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Fortgeltender, verifizierter Bestand. Am 25.12.2026 kam keine einschlägige Veröffentlichung hinzu.",
+      "intro": "Fortgeltender, verifizierter Bestand. Am 26.12.2026 kam keine einschlägige Veröffentlichung hinzu.",
       "changes": [
         {
           "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
