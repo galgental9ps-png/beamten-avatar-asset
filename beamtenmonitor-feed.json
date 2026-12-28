@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T05:57:16+01:00",
+  "updatedAt": "2026-12-28T06:06:29+01:00",
   "checkedSources": [
     "BVS QE2nVD 2026/2028: Jahrgangsseite, Stoffgliederungsplan (Juli 2026), zeitliche Gliederung (März 2026), Leistungsnachweise 1–20 und Hilfsmittelbestimmung vom 06.04.2022 geprüft; keine neue Fassung festgestellt.",
-    "BayMBl.: unverändert bis Nr. 613 vom 23.12.2026; keine neuere Veröffentlichung festgestellt. Das Inkrafttreten der bereits erfassten Aufhebung am 28.12.2026 ist bestätigt.",
+    "BayMBl.: neueste Veröffentlichung Nr. 613 vom 23.12.2026. Die darin verkündete Aufhebung ist seit 28.12.2026 wirksam; keine neuere Veröffentlichung festgestellt.",
     "GVBl.: unverändert Ausgabe Nr. 23 vom 14.12.2026 bis S. 861.",
     "Bayern.Recht: Startseite und konsolidierten Art. 41 BayVwVfG im Zusammenhang mit der Kehrbezirksregelung erneut abgeglichen; kein neuer einschlägiger Stand festgestellt.",
     "Stadt Augsburg Stadtrecht: Sammlung und Fundstellenhinweise erneut abgeglichen; Verkündung im Amtsblatt maßgeblich.",
@@ -15,7 +15,7 @@
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 27.12.2026: Keine neue einschlägige Veröffentlichung; bisherige Meldungen bleiben mit ihren Wirksamkeitsdaten dokumentiert.",
+      "intro": "Prüfstand 28.12.2026: Keine neue einschlägige Veröffentlichung; bisherige Meldungen bleiben mit ihren Wirksamkeitsdaten dokumentiert.",
       "changes": [
         {
           "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
@@ -3025,7 +3025,7 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Bereits veröffentlicht: Die Aufhebung von vier Verwaltungsvorschriften zum Zivil- und Katastrophenschutz tritt am 28.12.2026 in Kraft (BayMBl. 2026 Nr. 613). Augsburg 13 erhält zum Jahreswechsel eine neue Zuständigkeit im Schornsteinfegerwesen. Bei wasserwirtschaftlichen Planentwürfen läuft die Stellungnahmefrist bis 22.06.2027.",
+      "intro": "Seit 28.12.2026 wirksam: Aufhebung von vier Verwaltungsvorschriften zum Zivil- und Katastrophenschutz (BayMBl. 2026 Nr. 613, veröffentlicht am 23.12.2026). Zuständige Stellen sollten Verweise und Vorlagen überprüfen. Augsburg 13 erhält zum Jahreswechsel eine neue Zuständigkeit im Schornsteinfegerwesen. Bei wasserwirtschaftlichen Planentwürfen läuft die Stellungnahmefrist bis 22.06.2027.",
       "changes": [
         {
           "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
@@ -5755,7 +5755,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Fortgeltender, verifizierter Bestand. Am 27.12.2026 kam keine einschlägige Veröffentlichung hinzu.",
+      "intro": "Fortgeltender, verifizierter Bestand. Am 28.12.2026 kam keine einschlägige Veröffentlichung hinzu.",
       "changes": [
         {
           "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
