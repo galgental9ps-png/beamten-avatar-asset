@@ -1,22 +1,229 @@
 {
-  "updatedAt": "2026-12-29T06:04:22+01:00",
+  "updatedAt": "2026-12-30T06:07:14+01:00",
   "checkedSources": [
-    "BVS QE2nVD 2026/2028: Jahrgangsseite, Stoffgliederungsplan (Juli 2026), zeitliche Gliederung (März 2026), Leistungsnachweise 1–20 und Hilfsmittelbestimmung vom 06.04.2022 geprüft; keine neue Fassung festgestellt.",
-    "BayMBl.: weiterhin bis Nr. 613 vom 23.12.2026; die darin verkündete Aufhebung gilt seit 28.12.2026. Keine Neuveröffentlichung festgestellt.",
-    "GVBl.: unverändert Ausgabe Nr. 23 vom 14.12.2026 bis S. 861.",
-    "Bayern.Recht: Startseite und konsolidierten Art. 41 BayVwVfG im Zusammenhang mit der Kehrbezirksregelung erneut abgeglichen; kein neuer einschlägiger Stand festgestellt.",
-    "Stadt Augsburg Stadtrecht: Sammlung und Fundstellenhinweise erneut abgeglichen; Verkündung im Amtsblatt maßgeblich.",
-    "Stadt Augsburg Amtsblatt: Ausgabe Nr. 51/52 vom 22.12.2026 erneut eingesehen; weiterhin jüngste gelistete Ausgabe.",
-    "Stadt Augsburg öffentliche Ausbildungsinformationen: Ausbildungsseite und Personalamt erneut geprüft; keine fachliche Änderung festgestellt.",
-    "Regierungsamtsblatt Schwaben: Nr. 22 vom 22.12.2026 erneut eingesehen, keine neuere Ausgabe festgestellt. Separat verlinkte Karte zu den Kehrbezirken im Donau-Ries weiterhin nicht abrufbar."
+    "BVS QE2nVD 2026/2028: Jahrgangsseite, Stoffgliederungsplan Juli 2026, zeitliche Gliederung, Leistungsnachweise und Hilfsmittelbestimmung erneut geprüft; keine neue Fassung festgestellt.",
+    "BayMBl.: Nrn. 614–617 vom 30.12.2026 geprüft und aufgenommen.",
+    "GVBl.: Ausgabe Nr. 24 vom 30.12.2026 einschließlich Inhaltsübersicht und einschlägiger Änderungstexte geprüft; letzte Anfangsfundstelle S. 920.",
+    "Bayern.Recht: aktuelle Lesefassungen u. a. zu GO, BayDiV, DVAsyl, ZustV, ZustVAuslR, GBestV-Bau, BayNatSchG, BayBQFG und GesVSV geprüft. Verlinkte Stammfassungen weisen noch frühere Geltungsstände aus; für Neuerungen den Änderungstext und seine Stichtage beachten.",
+    "Augsburger Stadtrecht: amtliche Übersicht geprüft; keine neue einschlägige Änderung ermittelt.",
+    "Augsburger Amtsblatt: Nr. 51/52 vom 22.12.2026 weiterhin jüngste gelistete Ausgabe; erneut eingesehen.",
+    "Augsburger öffentliche Ausbildungsinformationen und Personalamt geprüft; keine neue einschlägige Änderung festgestellt.",
+    "Regierung von Schwaben: RABl. Nr. 22 vom 22.12.2026 geprüft. Auf 01.01.2027 datierte Sonderausgabe I online vorgefunden und als Ausblick geprüft. Die separat verlinkte Kehrbezirkskarte Donau-Ries–Nördlingen war nicht abrufbar."
   ],
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Prüfstand 29.12.2026: Keine neue einschlägige Veröffentlichung; bisherige Meldungen bleiben mit ihren Wirksamkeitsdaten dokumentiert.",
+      "intro": "14 für die Verwaltungspraxis ausgewählte Themenpakete aus GVBl. Nr. 24 (bis S. 920 als letzte Anfangsfundstelle) und BayMBl. Nrn. 614–617. Besonders wichtig: fakultativer konsolidierter Kommunalabschluss ab 01.01.2027 auch für abgeschlossene Haushaltsjahre, verlängerter Papierakten-Ausnahmezeitraum und neue Regeln für Asylverteilung und Fachkräfteverfahren. BVS-Jahrgangsunterlagen und Augsburger Amtsblattstand blieben unverändert.",
       "changes": [
+        {
+          "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
+          "kind": "Änderungsgesetz",
+          "reference": "GVBl. 2026 S. 871–874",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; Wegfall der Aufstellungs- und Prüfungspflicht auch für vor dem 01.01.2027 abgeschlossene Haushaltsjahre.",
+          "summary": "Gemeinden, Landkreise und Bezirke dürfen einen konsolidierten Jahresabschluss weiterhin freiwillig aufstellen. Die Pflicht und zugehörige Prüfvorgaben entfallen; der eigene Jahresabschluss bleibt davon unberührt.",
+          "administrationImpact": "Kämmerei und Rechnungsprüfung sollten offene Konsolidierungsvorgänge neu bewerten.",
+          "checkpoints": [
+            "Offene Prüf- und Konsolidierungsaufträge abgleichen.",
+            "Entscheidung über freiwillige Konsolidierung dokumentieren."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/files/gvbl/2026/24/gvbl-2026-24.pdf#page=3",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayGO"
+        },
+        {
+          "title": "Verordnung zur Änderung der Bayerischen Digitalverordnung und weiterer Rechtsvorschriften",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 896",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; die befristete Ausnahme in § 12 Abs. 2 BayDiV läuft bis einschließlich 31.12.2027.",
+          "summary": "Die Möglichkeit der Papierführung bei Bußgeldakten wird um ein Jahr verlängert. Sie gilt nicht automatisch: Anzeige der einzelnen Behörde und öffentlich bekanntgemachte Anordnung der Regierung bleiben erforderlich. Die Änderung hebt außerdem zwei Bestimmungen der Änderungsverordnung vom 12.12.2025 auf.",
+          "administrationImpact": "Kommunale Bußgeldstellen prüfen ihre eigene Anordnung; für 2027 ist bereits eine auf den 01.01.2027 datierte Sonderausgabe Schwabens mit 40 benannten Stellen online auffindbar. Das ist keine Verkündung mit Datum 30.12.2026.",
+          "checkpoints": [
+            "Aktenführungsform und Frist 31.12.2027 prüfen.",
+            "Vordatierte Sonderausgabe nicht als heute wirksam behandeln."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-896/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayDiV-12"
+        },
+        {
+          "title": "Verordnung zur Änderung der Asyldurchführungsverordnung",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 898–903",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; keine besondere Rückwirkung im Inkrafttretenssatz vorgesehen.",
+          "summary": "Besondere Aufnahmebedürfnisse und Kindeswohl sind nach den neuen Vorgaben zu berücksichtigen. Die Verteilungsquoten werden neu gefasst: Schwaben 14,6 % auf Landesebene; innerhalb Schwabens Augsburg-Stadt 15,6 % und Landkreis Augsburg 13,6 %.",
+          "administrationImpact": "Aufnahme- und Integrationsstellen sollen Quoten, Kapazitätsplanung und Abläufe für die Unterstützung Schutzbedürftiger abgleichen.",
+          "checkpoints": [
+            "Landes- und Bezirksquoten nicht verwechseln.",
+            "Aufnahme- und Weiterleitungsprozesse auf Zuständigkeit und Bedarf prüfen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-898/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayDVAsyl"
+        },
+        {
+          "title": "Verordnung zur Änderung der Zuständigkeitsverordnung Ausländerrecht",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 917",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; für bis einschließlich 31.12.2026 gestellte Anträge gilt § 4 in der bisherigen Fassung weiter (§ 7a).",
+          "summary": "§ 4 verliert Satz 3 und die Absätze 2 und 3; die bisherige Parallelzuständigkeit der Kreisverwaltungsbehörden für neue beschleunigte Fachkräfteverfahren entfällt. § 8a wird aufgehoben.",
+          "administrationImpact": "Ausländerbehörden müssen Neu- und Altanträge anhand des Eingangsdatums richtig zuordnen.",
+          "checkpoints": [
+            "Antragseingänge zum Jahreswechsel eindeutig dokumentieren.",
+            "Zuständigkeits- und Servicehinweise aktualisieren."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-917/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustVAuslR-4"
+        },
+        {
+          "title": "Verordnung zur Änderung der Zuständigkeitsverordnung – Parkgebühren und Bewohnerparkausweise",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 895",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "§ 10 wird neu gefasst: Er regelt Gebührenordnungen für öffentliches Parken, bestimmte Großveranstaltungen und Bewohnerparkausweise. Für gekennzeichnete E-Fahrzeuge bleiben die ersten drei Stunden unter den genannten Nachweisbedingungen gebührenfrei.",
+          "administrationImpact": "Straßenverkehrs- und Gebührenstellen sollen Gebührenordnungen, Vollzug und Bürgerinformationen am neuen Wortlaut prüfen.",
+          "checkpoints": [
+            "Gebührenordnungen und digitale Parkzeitnachweise prüfen.",
+            "Drei-Stunden-Regel nicht ohne die Nachweisbedingungen darstellen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-895/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustV-10"
+        },
+        {
+          "title": "Verordnung zur Änderung der Gebietsbestimmungsverordnung Bau",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 897",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; nun befristet bis 30.09.2027 statt bis 31.12.2026.",
+          "summary": "Die Änderung verlängert die bisherige Gebietsbestimmung für angespannte Wohnungsmärkte nach § 201a BauGB. Sie ändert durch diesen Normtext nicht die Gebietsliste.",
+          "administrationImpact": "Bau- und Planungsstellen sollten Fristvermerke für die betroffenen Gebiete aktualisieren.",
+          "checkpoints": [
+            "Gebietsliste und gesetzliche Voraussetzungen im konkreten Fall prüfen.",
+            "Fristen auf 30.09.2027 fortschreiben."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-897/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayGBestVBau"
+        },
+        {
+          "title": "Vorläufige Fluglärmschutzverordnungen Lechfeld, München und Salzburg",
+          "kind": "Drei Rechtsverordnungen",
+          "reference": "GVBl. 2026 S. 904–906",
+          "published": "30.12.2026",
+          "effective": "01.01.2027 bis spätestens 31.12.2029; vorläufige Sicherung jeweils bis zur entsprechenden Festsetzung nach § 4 FluglärmG.",
+          "summary": "Für Lechfeld, München und den bayerischen Wirkungsbereich des Flughafens Salzburg wird die bisherige vorläufige landesplanerische Sicherung ausdrücklich fortgeführt. Die Verordnungen setzen nicht selbst neue endgültige Lärmschutzbereiche fest.",
+          "administrationImpact": "Bauleitplanung in den betroffenen Gemeinden muss die jeweils einschlägige Sicherung berücksichtigen; im Raum Augsburg ist besonders Lechfeld relevant.",
+          "checkpoints": [
+            "Bei Vorhaben den zutreffenden Flugplatz und die Karten prüfen.",
+            "Einzelfundstellen S. 904, 905 und 906 heranziehen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/files/gvbl/2026/24/gvbl-2026-24.pdf#page=36",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Gesetz zur Änderung des Bayerischen Naturschutzgesetzes und weiterer Rechtsvorschriften",
+          "kind": "Änderungsgesetz",
+          "reference": "GVBl. 2026 S. 880–889",
+          "published": "30.12.2026",
+          "effective": "Überwiegend 01.01.2027; § 2 des Änderungsgesetzes erst 01.02.2027.",
+          "summary": "Aktualisiert u. a. die Regeln zur Umwandlung von Dauergrünland in Schutzlagen, die Zuständigkeiten bei Bewirtschaftungsplänen, die Einordnung bestimmter Moorwiedervernässungen als Gewässerausbau und das Ökoflächenkataster. Der abweichende Beginn des § 2 betrifft Änderungen des BayNatSchG zur Eingriffsregelung.",
+          "administrationImpact": "Untere Naturschutz- und Wasserbehörden sollen Zuständigkeiten, Genehmigungswege und digitale Meldungen abgleichen.",
+          "checkpoints": [
+            "Bei Grünlandumwandlungen Schutzlage, Ausnahmen und Genehmigungserfordernis prüfen.",
+            "Änderungen zum Februar vom Januar-Stand trennen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-880/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayNatSchG"
+        },
+        {
+          "title": "Gesetz zur Änderung des Bayerischen Berufsqualifikationsfeststellungsgesetzes",
+          "kind": "Änderungsgesetz",
+          "reference": "GVBl. 2026 S. 890–892",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "Unterlagen können in Kopie oder elektronisch eingereicht werden. Deutsch oder Englisch ist bei erforderlichen Übersetzungen grundsätzlich möglich; begründete Ausnahmen und dokumentierte Erleichterungen bleiben möglich. Der partielle Berufszugang wird präzisiert.",
+          "administrationImpact": "Anerkennungsstellen sollen Formulare, Nachforderungsschreiben und Beratungsabläufe anpassen.",
+          "checkpoints": [
+            "Hinweise zu Sprachen und Dokumentenformaten aktualisieren.",
+            "Bei Teilzugang über Voraussetzungen und Grenzen informieren."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-890/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBQFG"
+        },
+        {
+          "title": "Verordnung zur Änderung der Gesundheitlicher Verbraucherschutz-Verordnung",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 918–919",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "Die Verordnung ändert u. a. Aufgaben bei Veterinärkontrollen, die Zuständigkeit der Regierungen für bestimmte arznei- und betäubungsmittelrechtliche Aufgaben bei Tierärzten, Anforderungen an Mitteilungen sowie Referenzwerte der Lebensmittelüberwachung.",
+          "administrationImpact": "Veterinär- und Lebensmittelüberwachungsstellen prüfen neue Zuständigkeiten, Ausnahmen und Kontrollplanung.",
+          "checkpoints": [
+            "Verweisungen und Kontrolltabellen aktualisieren.",
+            "Ausnahmen in § 7 GesVSV einzelfallbezogen prüfen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-918/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayGesVSV"
+        },
+        {
+          "title": "Änderung der Förderrichtlinie Reparaturinitiativen",
+          "kind": "Verwaltungsvorschrift / Förderbekanntmachung",
+          "reference": "BayMBl. 2026 Nr. 617",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; Laufzeit bis Ende 2029. Antrag für das Förderjahr 2027 bis 31.01.2027.",
+          "summary": "Gefördert werden nicht wirtschaftliche Reparaturangebote geeigneter Träger; Kommunen und rechtsfähige kommunale Zusammenschlüsse sind als Träger ausgeschlossen. Je nach Umfang der Öffnung sind Festbeträge von 1.000, 3.000 oder 5.000 Euro vorgesehen; mindestens 10 % Eigenmittel.",
+          "administrationImpact": "Kommunen können über die Förderung informieren, sind aber als eigene Träger nicht antragsberechtigt.",
+          "checkpoints": [
+            "Antragsberechtigung und Eigenmittel früh prüfen.",
+            "Sonderfrist 31.01.2027 für das Förderjahr 2027 beachten."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-617/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Änderung der Auslandsreisekostenbekanntmachung",
+          "kind": "Verwaltungsvorschrift / Bekanntmachung",
+          "reference": "BayMBl. 2026 Nr. 616",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "Die beiden Tabellen für Auslandstage- und Übernachtungsgelder sowie für Pauschbeträge bei Verpflegung und Übernachtung werden ersetzt.",
+          "administrationImpact": "Reisekostenstellen prüfen die Anwendbarkeit auf den jeweiligen Dienstherrn und hinterlegen die neuen Tabellen für einschlägige Reisen.",
+          "checkpoints": [
+            "Amtliche Anlagen 1 und 2 verwenden, nicht alte Tabellen fortschreiben."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-616/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Fahrtkostenerstattung für Schulbesuche von Gedenkstätten und des Museums Mödlareuth",
+          "kind": "Förderbekanntmachung",
+          "reference": "BayMBl. 2026 Nr. 615",
+          "published": "30.12.2026",
+          "effective": "01.01.2027 bis 31.12.2032; neue Regel für Anträge ab 01.01.2027, Vorgängerregel endet am 31.12.2026.",
+          "summary": "Bayerische Schulklassen können für bestimmte Ziele anteilige Fahrtkostenerstattung erhalten; Mittel- und Förderschulen ab Jahrgangsstufe 8, übrige Schularten ab 9. Maßgeblich sind u. a. Entfernung, tatsächlich entstandene Kosten und weitere Erstattungen.",
+          "administrationImpact": "Schulen und kommunale Schulverwaltungen können über Antragstellung beim Landesamt für Schule informieren.",
+          "checkpoints": [
+            "Antragsdatum, Jahrgangsstufe, Ziel und Fahrtkostenbelege prüfen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-615/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Änderung der Bekanntmachung über Bewährungshilfe, Führungsaufsicht und Gerichtshilfe",
+          "kind": "Verwaltungsvorschrift / Bekanntmachung",
+          "reference": "BayMBl. 2026 Nr. 614",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; frühere eigenständige BewHAusbBek tritt gleichzeitig außer Kraft.",
+          "summary": "Die Bekanntmachung aktualisiert Vorgaben der sozialen Dienste der Justiz und regelt das praktische Studiensemester für Bachelorstudierende der Sozialen Arbeit einschließlich Auswahl, Anleitung und Rahmenbedingungen.",
+          "administrationImpact": "Keine allgemeine neue kommunale Zuständigkeit; kooperierende Sozialstellen prüfen Schnittstellen mit den Justizdiensten.",
+          "checkpoints": [
+            "Bei Kooperationen aktuelle Ansprechpartner und Verfahren der Justizdienste nutzen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-614/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
           "kind": "Allgemeinverfügung",
@@ -3025,8 +3232,113 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Seit 28.12.2026 wirksam: Aufhebung von vier Verwaltungsvorschriften zum Zivil- und Katastrophenschutz (BayMBl. 2026 Nr. 613, veröffentlicht am 23.12.2026). Zuständige Stellen sollten Verweise und Vorlagen überprüfen. Augsburg 13 erhält zum Jahreswechsel eine neue Zuständigkeit im Schornsteinfegerwesen. Bei wasserwirtschaftlichen Planentwürfen läuft die Stellungnahmefrist bis 22.06.2027.",
+      "intro": "Besonders wichtig: konsolidierter Kommunalabschluss, Bußgeldakten und neue Zuständigkeiten. Die Regierung von Schwaben verlinkt bereits die auf 01.01.2027 datierte Sonderausgabe I zur Bußgeldaktenführung (40 benannte Stellen). Sie ist hier ein Ausblick, keine auf den 30.12. datierte Verkündung. Die separate Nördlinger Kehrbezirkskarte war weiterhin nicht abrufbar.",
       "changes": [
+        {
+          "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
+          "kind": "Änderungsgesetz",
+          "reference": "GVBl. 2026 S. 871–874",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; Wegfall der Aufstellungs- und Prüfungspflicht auch für vor dem 01.01.2027 abgeschlossene Haushaltsjahre.",
+          "summary": "Gemeinden, Landkreise und Bezirke dürfen einen konsolidierten Jahresabschluss weiterhin freiwillig aufstellen. Die Pflicht und zugehörige Prüfvorgaben entfallen; der eigene Jahresabschluss bleibt davon unberührt.",
+          "administrationImpact": "Kämmerei und Rechnungsprüfung sollten offene Konsolidierungsvorgänge neu bewerten.",
+          "checkpoints": [
+            "Offene Prüf- und Konsolidierungsaufträge abgleichen.",
+            "Entscheidung über freiwillige Konsolidierung dokumentieren."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/files/gvbl/2026/24/gvbl-2026-24.pdf#page=3",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayGO"
+        },
+        {
+          "title": "Verordnung zur Änderung der Bayerischen Digitalverordnung und weiterer Rechtsvorschriften",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 896",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; die befristete Ausnahme in § 12 Abs. 2 BayDiV läuft bis einschließlich 31.12.2027.",
+          "summary": "Die Möglichkeit der Papierführung bei Bußgeldakten wird um ein Jahr verlängert. Sie gilt nicht automatisch: Anzeige der einzelnen Behörde und öffentlich bekanntgemachte Anordnung der Regierung bleiben erforderlich. Die Änderung hebt außerdem zwei Bestimmungen der Änderungsverordnung vom 12.12.2025 auf.",
+          "administrationImpact": "Kommunale Bußgeldstellen prüfen ihre eigene Anordnung; für 2027 ist bereits eine auf den 01.01.2027 datierte Sonderausgabe Schwabens mit 40 benannten Stellen online auffindbar. Das ist keine Verkündung mit Datum 30.12.2026.",
+          "checkpoints": [
+            "Aktenführungsform und Frist 31.12.2027 prüfen.",
+            "Vordatierte Sonderausgabe nicht als heute wirksam behandeln."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-896/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayDiV-12"
+        },
+        {
+          "title": "Verordnung zur Änderung der Asyldurchführungsverordnung",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 898–903",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; keine besondere Rückwirkung im Inkrafttretenssatz vorgesehen.",
+          "summary": "Besondere Aufnahmebedürfnisse und Kindeswohl sind nach den neuen Vorgaben zu berücksichtigen. Die Verteilungsquoten werden neu gefasst: Schwaben 14,6 % auf Landesebene; innerhalb Schwabens Augsburg-Stadt 15,6 % und Landkreis Augsburg 13,6 %.",
+          "administrationImpact": "Aufnahme- und Integrationsstellen sollen Quoten, Kapazitätsplanung und Abläufe für die Unterstützung Schutzbedürftiger abgleichen.",
+          "checkpoints": [
+            "Landes- und Bezirksquoten nicht verwechseln.",
+            "Aufnahme- und Weiterleitungsprozesse auf Zuständigkeit und Bedarf prüfen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-898/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayDVAsyl"
+        },
+        {
+          "title": "Verordnung zur Änderung der Zuständigkeitsverordnung Ausländerrecht",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 917",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; für bis einschließlich 31.12.2026 gestellte Anträge gilt § 4 in der bisherigen Fassung weiter (§ 7a).",
+          "summary": "§ 4 verliert Satz 3 und die Absätze 2 und 3; die bisherige Parallelzuständigkeit der Kreisverwaltungsbehörden für neue beschleunigte Fachkräfteverfahren entfällt. § 8a wird aufgehoben.",
+          "administrationImpact": "Ausländerbehörden müssen Neu- und Altanträge anhand des Eingangsdatums richtig zuordnen.",
+          "checkpoints": [
+            "Antragseingänge zum Jahreswechsel eindeutig dokumentieren.",
+            "Zuständigkeits- und Servicehinweise aktualisieren."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-917/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustVAuslR-4"
+        },
+        {
+          "title": "Verordnung zur Änderung der Zuständigkeitsverordnung – Parkgebühren und Bewohnerparkausweise",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 895",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "§ 10 wird neu gefasst: Er regelt Gebührenordnungen für öffentliches Parken, bestimmte Großveranstaltungen und Bewohnerparkausweise. Für gekennzeichnete E-Fahrzeuge bleiben die ersten drei Stunden unter den genannten Nachweisbedingungen gebührenfrei.",
+          "administrationImpact": "Straßenverkehrs- und Gebührenstellen sollen Gebührenordnungen, Vollzug und Bürgerinformationen am neuen Wortlaut prüfen.",
+          "checkpoints": [
+            "Gebührenordnungen und digitale Parkzeitnachweise prüfen.",
+            "Drei-Stunden-Regel nicht ohne die Nachweisbedingungen darstellen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-895/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustV-10"
+        },
+        {
+          "title": "Verordnung zur Änderung der Gebietsbestimmungsverordnung Bau",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 897",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; nun befristet bis 30.09.2027 statt bis 31.12.2026.",
+          "summary": "Die Änderung verlängert die bisherige Gebietsbestimmung für angespannte Wohnungsmärkte nach § 201a BauGB. Sie ändert durch diesen Normtext nicht die Gebietsliste.",
+          "administrationImpact": "Bau- und Planungsstellen sollten Fristvermerke für die betroffenen Gebiete aktualisieren.",
+          "checkpoints": [
+            "Gebietsliste und gesetzliche Voraussetzungen im konkreten Fall prüfen.",
+            "Fristen auf 30.09.2027 fortschreiben."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-897/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayGBestVBau"
+        },
+        {
+          "title": "Vorläufige Fluglärmschutzverordnungen Lechfeld, München und Salzburg",
+          "kind": "Drei Rechtsverordnungen",
+          "reference": "GVBl. 2026 S. 904–906",
+          "published": "30.12.2026",
+          "effective": "01.01.2027 bis spätestens 31.12.2029; vorläufige Sicherung jeweils bis zur entsprechenden Festsetzung nach § 4 FluglärmG.",
+          "summary": "Für Lechfeld, München und den bayerischen Wirkungsbereich des Flughafens Salzburg wird die bisherige vorläufige landesplanerische Sicherung ausdrücklich fortgeführt. Die Verordnungen setzen nicht selbst neue endgültige Lärmschutzbereiche fest.",
+          "administrationImpact": "Bauleitplanung in den betroffenen Gemeinden muss die jeweils einschlägige Sicherung berücksichtigen; im Raum Augsburg ist besonders Lechfeld relevant.",
+          "checkpoints": [
+            "Bei Vorhaben den zutreffenden Flugplatz und die Karten prüfen.",
+            "Einzelfundstellen S. 904, 905 und 906 heranziehen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/files/gvbl/2026/24/gvbl-2026-24.pdf#page=36",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
           "kind": "Allgemeinverfügung",
@@ -5755,8 +6067,215 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Fortgeltender, verifizierter Bestand. Am 29.12.2026 kam keine einschlägige Veröffentlichung hinzu.",
+      "intro": "Neue Veröffentlichungen vom 30.12.2026 und ältere verifizierte Meldungen.",
       "changes": [
+        {
+          "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
+          "kind": "Änderungsgesetz",
+          "reference": "GVBl. 2026 S. 871–874",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; Wegfall der Aufstellungs- und Prüfungspflicht auch für vor dem 01.01.2027 abgeschlossene Haushaltsjahre.",
+          "summary": "Gemeinden, Landkreise und Bezirke dürfen einen konsolidierten Jahresabschluss weiterhin freiwillig aufstellen. Die Pflicht und zugehörige Prüfvorgaben entfallen; der eigene Jahresabschluss bleibt davon unberührt.",
+          "administrationImpact": "Kämmerei und Rechnungsprüfung sollten offene Konsolidierungsvorgänge neu bewerten.",
+          "checkpoints": [
+            "Offene Prüf- und Konsolidierungsaufträge abgleichen.",
+            "Entscheidung über freiwillige Konsolidierung dokumentieren."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/files/gvbl/2026/24/gvbl-2026-24.pdf#page=3",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayGO"
+        },
+        {
+          "title": "Verordnung zur Änderung der Bayerischen Digitalverordnung und weiterer Rechtsvorschriften",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 896",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; die befristete Ausnahme in § 12 Abs. 2 BayDiV läuft bis einschließlich 31.12.2027.",
+          "summary": "Die Möglichkeit der Papierführung bei Bußgeldakten wird um ein Jahr verlängert. Sie gilt nicht automatisch: Anzeige der einzelnen Behörde und öffentlich bekanntgemachte Anordnung der Regierung bleiben erforderlich. Die Änderung hebt außerdem zwei Bestimmungen der Änderungsverordnung vom 12.12.2025 auf.",
+          "administrationImpact": "Kommunale Bußgeldstellen prüfen ihre eigene Anordnung; für 2027 ist bereits eine auf den 01.01.2027 datierte Sonderausgabe Schwabens mit 40 benannten Stellen online auffindbar. Das ist keine Verkündung mit Datum 30.12.2026.",
+          "checkpoints": [
+            "Aktenführungsform und Frist 31.12.2027 prüfen.",
+            "Vordatierte Sonderausgabe nicht als heute wirksam behandeln."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-896/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayDiV-12"
+        },
+        {
+          "title": "Verordnung zur Änderung der Asyldurchführungsverordnung",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 898–903",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; keine besondere Rückwirkung im Inkrafttretenssatz vorgesehen.",
+          "summary": "Besondere Aufnahmebedürfnisse und Kindeswohl sind nach den neuen Vorgaben zu berücksichtigen. Die Verteilungsquoten werden neu gefasst: Schwaben 14,6 % auf Landesebene; innerhalb Schwabens Augsburg-Stadt 15,6 % und Landkreis Augsburg 13,6 %.",
+          "administrationImpact": "Aufnahme- und Integrationsstellen sollen Quoten, Kapazitätsplanung und Abläufe für die Unterstützung Schutzbedürftiger abgleichen.",
+          "checkpoints": [
+            "Landes- und Bezirksquoten nicht verwechseln.",
+            "Aufnahme- und Weiterleitungsprozesse auf Zuständigkeit und Bedarf prüfen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-898/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayDVAsyl"
+        },
+        {
+          "title": "Verordnung zur Änderung der Zuständigkeitsverordnung Ausländerrecht",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 917",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; für bis einschließlich 31.12.2026 gestellte Anträge gilt § 4 in der bisherigen Fassung weiter (§ 7a).",
+          "summary": "§ 4 verliert Satz 3 und die Absätze 2 und 3; die bisherige Parallelzuständigkeit der Kreisverwaltungsbehörden für neue beschleunigte Fachkräfteverfahren entfällt. § 8a wird aufgehoben.",
+          "administrationImpact": "Ausländerbehörden müssen Neu- und Altanträge anhand des Eingangsdatums richtig zuordnen.",
+          "checkpoints": [
+            "Antragseingänge zum Jahreswechsel eindeutig dokumentieren.",
+            "Zuständigkeits- und Servicehinweise aktualisieren."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-917/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustVAuslR-4"
+        },
+        {
+          "title": "Verordnung zur Änderung der Zuständigkeitsverordnung – Parkgebühren und Bewohnerparkausweise",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 895",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "§ 10 wird neu gefasst: Er regelt Gebührenordnungen für öffentliches Parken, bestimmte Großveranstaltungen und Bewohnerparkausweise. Für gekennzeichnete E-Fahrzeuge bleiben die ersten drei Stunden unter den genannten Nachweisbedingungen gebührenfrei.",
+          "administrationImpact": "Straßenverkehrs- und Gebührenstellen sollen Gebührenordnungen, Vollzug und Bürgerinformationen am neuen Wortlaut prüfen.",
+          "checkpoints": [
+            "Gebührenordnungen und digitale Parkzeitnachweise prüfen.",
+            "Drei-Stunden-Regel nicht ohne die Nachweisbedingungen darstellen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-895/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayZustV-10"
+        },
+        {
+          "title": "Verordnung zur Änderung der Gebietsbestimmungsverordnung Bau",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 897",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; nun befristet bis 30.09.2027 statt bis 31.12.2026.",
+          "summary": "Die Änderung verlängert die bisherige Gebietsbestimmung für angespannte Wohnungsmärkte nach § 201a BauGB. Sie ändert durch diesen Normtext nicht die Gebietsliste.",
+          "administrationImpact": "Bau- und Planungsstellen sollten Fristvermerke für die betroffenen Gebiete aktualisieren.",
+          "checkpoints": [
+            "Gebietsliste und gesetzliche Voraussetzungen im konkreten Fall prüfen.",
+            "Fristen auf 30.09.2027 fortschreiben."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-897/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayGBestVBau"
+        },
+        {
+          "title": "Vorläufige Fluglärmschutzverordnungen Lechfeld, München und Salzburg",
+          "kind": "Drei Rechtsverordnungen",
+          "reference": "GVBl. 2026 S. 904–906",
+          "published": "30.12.2026",
+          "effective": "01.01.2027 bis spätestens 31.12.2029; vorläufige Sicherung jeweils bis zur entsprechenden Festsetzung nach § 4 FluglärmG.",
+          "summary": "Für Lechfeld, München und den bayerischen Wirkungsbereich des Flughafens Salzburg wird die bisherige vorläufige landesplanerische Sicherung ausdrücklich fortgeführt. Die Verordnungen setzen nicht selbst neue endgültige Lärmschutzbereiche fest.",
+          "administrationImpact": "Bauleitplanung in den betroffenen Gemeinden muss die jeweils einschlägige Sicherung berücksichtigen; im Raum Augsburg ist besonders Lechfeld relevant.",
+          "checkpoints": [
+            "Bei Vorhaben den zutreffenden Flugplatz und die Karten prüfen.",
+            "Einzelfundstellen S. 904, 905 und 906 heranziehen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/files/gvbl/2026/24/gvbl-2026-24.pdf#page=36",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Gesetz zur Änderung des Bayerischen Naturschutzgesetzes und weiterer Rechtsvorschriften",
+          "kind": "Änderungsgesetz",
+          "reference": "GVBl. 2026 S. 880–889",
+          "published": "30.12.2026",
+          "effective": "Überwiegend 01.01.2027; § 2 des Änderungsgesetzes erst 01.02.2027.",
+          "summary": "Aktualisiert u. a. die Regeln zur Umwandlung von Dauergrünland in Schutzlagen, die Zuständigkeiten bei Bewirtschaftungsplänen, die Einordnung bestimmter Moorwiedervernässungen als Gewässerausbau und das Ökoflächenkataster. Der abweichende Beginn des § 2 betrifft Änderungen des BayNatSchG zur Eingriffsregelung.",
+          "administrationImpact": "Untere Naturschutz- und Wasserbehörden sollen Zuständigkeiten, Genehmigungswege und digitale Meldungen abgleichen.",
+          "checkpoints": [
+            "Bei Grünlandumwandlungen Schutzlage, Ausnahmen und Genehmigungserfordernis prüfen.",
+            "Änderungen zum Februar vom Januar-Stand trennen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-880/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayNatSchG"
+        },
+        {
+          "title": "Gesetz zur Änderung des Bayerischen Berufsqualifikationsfeststellungsgesetzes",
+          "kind": "Änderungsgesetz",
+          "reference": "GVBl. 2026 S. 890–892",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "Unterlagen können in Kopie oder elektronisch eingereicht werden. Deutsch oder Englisch ist bei erforderlichen Übersetzungen grundsätzlich möglich; begründete Ausnahmen und dokumentierte Erleichterungen bleiben möglich. Der partielle Berufszugang wird präzisiert.",
+          "administrationImpact": "Anerkennungsstellen sollen Formulare, Nachforderungsschreiben und Beratungsabläufe anpassen.",
+          "checkpoints": [
+            "Hinweise zu Sprachen und Dokumentenformaten aktualisieren.",
+            "Bei Teilzugang über Voraussetzungen und Grenzen informieren."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-890/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayBQFG"
+        },
+        {
+          "title": "Verordnung zur Änderung der Gesundheitlicher Verbraucherschutz-Verordnung",
+          "kind": "Änderungsverordnung",
+          "reference": "GVBl. 2026 S. 918–919",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "Die Verordnung ändert u. a. Aufgaben bei Veterinärkontrollen, die Zuständigkeit der Regierungen für bestimmte arznei- und betäubungsmittelrechtliche Aufgaben bei Tierärzten, Anforderungen an Mitteilungen sowie Referenzwerte der Lebensmittelüberwachung.",
+          "administrationImpact": "Veterinär- und Lebensmittelüberwachungsstellen prüfen neue Zuständigkeiten, Ausnahmen und Kontrollplanung.",
+          "checkpoints": [
+            "Verweisungen und Kontrolltabellen aktualisieren.",
+            "Ausnahmen in § 7 GesVSV einzelfallbezogen prüfen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/gvbl/2026-918/",
+          "consolidatedUrl": "https://www.gesetze-bayern.de/Content/Document/BayGesVSV"
+        },
+        {
+          "title": "Änderung der Förderrichtlinie Reparaturinitiativen",
+          "kind": "Verwaltungsvorschrift / Förderbekanntmachung",
+          "reference": "BayMBl. 2026 Nr. 617",
+          "published": "30.12.2026",
+          "effective": "31.12.2026; Laufzeit bis Ende 2029. Antrag für das Förderjahr 2027 bis 31.01.2027.",
+          "summary": "Gefördert werden nicht wirtschaftliche Reparaturangebote geeigneter Träger; Kommunen und rechtsfähige kommunale Zusammenschlüsse sind als Träger ausgeschlossen. Je nach Umfang der Öffnung sind Festbeträge von 1.000, 3.000 oder 5.000 Euro vorgesehen; mindestens 10 % Eigenmittel.",
+          "administrationImpact": "Kommunen können über die Förderung informieren, sind aber als eigene Träger nicht antragsberechtigt.",
+          "checkpoints": [
+            "Antragsberechtigung und Eigenmittel früh prüfen.",
+            "Sonderfrist 31.01.2027 für das Förderjahr 2027 beachten."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-617/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Änderung der Auslandsreisekostenbekanntmachung",
+          "kind": "Verwaltungsvorschrift / Bekanntmachung",
+          "reference": "BayMBl. 2026 Nr. 616",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; keine besondere Übergangs- oder Rückwirkungsregel im Änderungstext.",
+          "summary": "Die beiden Tabellen für Auslandstage- und Übernachtungsgelder sowie für Pauschbeträge bei Verpflegung und Übernachtung werden ersetzt.",
+          "administrationImpact": "Reisekostenstellen prüfen die Anwendbarkeit auf den jeweiligen Dienstherrn und hinterlegen die neuen Tabellen für einschlägige Reisen.",
+          "checkpoints": [
+            "Amtliche Anlagen 1 und 2 verwenden, nicht alte Tabellen fortschreiben."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-616/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Fahrtkostenerstattung für Schulbesuche von Gedenkstätten und des Museums Mödlareuth",
+          "kind": "Förderbekanntmachung",
+          "reference": "BayMBl. 2026 Nr. 615",
+          "published": "30.12.2026",
+          "effective": "01.01.2027 bis 31.12.2032; neue Regel für Anträge ab 01.01.2027, Vorgängerregel endet am 31.12.2026.",
+          "summary": "Bayerische Schulklassen können für bestimmte Ziele anteilige Fahrtkostenerstattung erhalten; Mittel- und Förderschulen ab Jahrgangsstufe 8, übrige Schularten ab 9. Maßgeblich sind u. a. Entfernung, tatsächlich entstandene Kosten und weitere Erstattungen.",
+          "administrationImpact": "Schulen und kommunale Schulverwaltungen können über Antragstellung beim Landesamt für Schule informieren.",
+          "checkpoints": [
+            "Antragsdatum, Jahrgangsstufe, Ziel und Fahrtkostenbelege prüfen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-615/",
+          "consolidatedUrl": ""
+        },
+        {
+          "title": "Änderung der Bekanntmachung über Bewährungshilfe, Führungsaufsicht und Gerichtshilfe",
+          "kind": "Verwaltungsvorschrift / Bekanntmachung",
+          "reference": "BayMBl. 2026 Nr. 614",
+          "published": "30.12.2026",
+          "effective": "01.01.2027; frühere eigenständige BewHAusbBek tritt gleichzeitig außer Kraft.",
+          "summary": "Die Bekanntmachung aktualisiert Vorgaben der sozialen Dienste der Justiz und regelt das praktische Studiensemester für Bachelorstudierende der Sozialen Arbeit einschließlich Auswahl, Anleitung und Rahmenbedingungen.",
+          "administrationImpact": "Keine allgemeine neue kommunale Zuständigkeit; kooperierende Sozialstellen prüfen Schnittstellen mit den Justizdiensten.",
+          "checkpoints": [
+            "Bei Kooperationen aktuelle Ansprechpartner und Verfahren der Justizdienste nutzen."
+          ],
+          "sourceUrl": "https://www.verkuendung-bayern.de/baymbl/2026-614/",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Nördlingen 2 aufgelöst: Kehrbezirke im Donau-Ries neu abgegrenzt",
           "kind": "Allgemeinverfügung",
