@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T06:07:14+01:00",
+  "updatedAt": "2026-12-31T06:03:06+01:00",
   "checkedSources": [
-    "BVS QE2nVD 2026/2028: Jahrgangsseite, Stoffgliederungsplan Juli 2026, zeitliche Gliederung, Leistungsnachweise und Hilfsmittelbestimmung erneut geprüft; keine neue Fassung festgestellt.",
-    "BayMBl.: Nrn. 614–617 vom 30.12.2026 geprüft und aufgenommen.",
-    "GVBl.: Ausgabe Nr. 24 vom 30.12.2026 einschließlich Inhaltsübersicht und einschlägiger Änderungstexte geprüft; letzte Anfangsfundstelle S. 920.",
-    "Bayern.Recht: aktuelle Lesefassungen u. a. zu GO, BayDiV, DVAsyl, ZustV, ZustVAuslR, GBestV-Bau, BayNatSchG, BayBQFG und GesVSV geprüft. Verlinkte Stammfassungen weisen noch frühere Geltungsstände aus; für Neuerungen den Änderungstext und seine Stichtage beachten.",
-    "Augsburger Stadtrecht: amtliche Übersicht geprüft; keine neue einschlägige Änderung ermittelt.",
-    "Augsburger Amtsblatt: Nr. 51/52 vom 22.12.2026 weiterhin jüngste gelistete Ausgabe; erneut eingesehen.",
+    "BVS QE2nVD 2026/2028: Jahrgangsseite, zeitliche Gliederung, Leistungsnachweise, Stoffgliederungsplan und Hilfsmittelbestimmung erneut geprüft; keine neue Fassung festgestellt.",
+    "BayMBl.: weiterhin bis Nr. 617 vom 30.12.2026; keine neuere Veröffentlichung gelistet. Die Änderung der Förderrichtlinie Reparaturinitiativen gilt ab heute.",
+    "GVBl.: weiterhin Ausgabe Nr. 24 vom 30.12.2026 bis S. 920 (letzte Anfangsfundstelle); Änderungsverordnungen S. 896–903 heute wirksam.",
+    "Bayern.Recht: Lesefassungen zu DVAsyl, § 12 BayDiV und GBestV-Bau erneut geprüft. Diese zeigten noch frühere Fassungsstände; für die heute wirksamen Änderungen sind die amtlichen Änderungstexte heranzuziehen.",
+    "Augsburger Stadtrecht: amtliche Sammlung geprüft; keine neue einschlägige Veröffentlichung festgestellt.",
+    "Augsburger Amtsblatt: Nr. 51/52 vom 22.12.2026 weiterhin jüngste gelistete Ausgabe; PDF erneut eingesehen.",
     "Augsburger öffentliche Ausbildungsinformationen und Personalamt geprüft; keine neue einschlägige Änderung festgestellt.",
-    "Regierung von Schwaben: RABl. Nr. 22 vom 22.12.2026 geprüft. Auf 01.01.2027 datierte Sonderausgabe I online vorgefunden und als Ausblick geprüft. Die separat verlinkte Kehrbezirkskarte Donau-Ries–Nördlingen war nicht abrufbar."
+    "Regierung von Schwaben: RABl. Nr. 22 vom 22.12.2026 und die auf 01.01.2027 datierte Sonderausgabe I geprüft; letztere als Ausblick. Die separate Kehrbezirkskarte Donau-Ries–Nördlingen war nicht abrufbar."
   ],
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "14 für die Verwaltungspraxis ausgewählte Themenpakete aus GVBl. Nr. 24 (bis S. 920 als letzte Anfangsfundstelle) und BayMBl. Nrn. 614–617. Besonders wichtig: fakultativer konsolidierter Kommunalabschluss ab 01.01.2027 auch für abgeschlossene Haushaltsjahre, verlängerter Papierakten-Ausnahmezeitraum und neue Regeln für Asylverteilung und Fachkräfteverfahren. BVS-Jahrgangsunterlagen und Augsburger Amtsblattstand blieben unverändert.",
+      "intro": "Seit der verifizierten Prüfung vom 30.12.2026 wurde keine neue einschlägige Veröffentlichung festgestellt. Heute treten die Änderungen zur Papierführung von Bußgeldakten, zur Asylverteilung, zur Gebietsbestimmung Bau und zur Förderung von Reparaturinitiativen in Kraft. Das sind bereits am 30.12.2026 veröffentlichte Regelungen, keine neuen Verkündungen.",
       "changes": [
         {
           "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
@@ -3232,7 +3232,7 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Besonders wichtig: konsolidierter Kommunalabschluss, Bußgeldakten und neue Zuständigkeiten. Die Regierung von Schwaben verlinkt bereits die auf 01.01.2027 datierte Sonderausgabe I zur Bußgeldaktenführung (40 benannte Stellen). Sie ist hier ein Ausblick, keine auf den 30.12. datierte Verkündung. Die separate Nördlinger Kehrbezirkskarte war weiterhin nicht abrufbar.",
+      "intro": "Seit der verifizierten Prüfung vom 30.12.2026 wurde keine neue einschlägige Veröffentlichung festgestellt. Heute treten die Änderungen zur Papierführung von Bußgeldakten, zur Asylverteilung, zur Gebietsbestimmung Bau und zur Förderung von Reparaturinitiativen in Kraft. Das sind bereits am 30.12.2026 veröffentlichte Regelungen, keine neuen Verkündungen. Die Schwabener Sonderausgabe I ist auf den 01.01.2027 datiert und bleibt heute ein Ausblick. Die separate Kehrbezirkskarte Donau-Ries–Nördlingen war weiterhin nicht abrufbar.",
       "changes": [
         {
           "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
@@ -6067,7 +6067,7 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Neue Veröffentlichungen vom 30.12.2026 und ältere verifizierte Meldungen.",
+      "intro": "Bereits verifizierte Änderungen mit Veröffentlichungs- und Wirksamkeitsdatum. Seit 30.12.2026 keine neue einschlägige Veröffentlichung festgestellt.",
       "changes": [
         {
           "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
