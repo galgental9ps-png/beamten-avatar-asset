@@ -1,22 +1,37 @@
 {
-  "updatedAt": "2026-12-31T06:03:06+01:00",
+  "updatedAt": "2027-01-01T06:02:44+01:00",
   "checkedSources": [
     "BVS QE2nVD 2026/2028: Jahrgangsseite, zeitliche Gliederung, Leistungsnachweise, Stoffgliederungsplan und Hilfsmittelbestimmung erneut geprüft; keine neue Fassung festgestellt.",
-    "BayMBl.: weiterhin bis Nr. 617 vom 30.12.2026; keine neuere Veröffentlichung gelistet. Die Änderung der Förderrichtlinie Reparaturinitiativen gilt ab heute.",
-    "GVBl.: weiterhin Ausgabe Nr. 24 vom 30.12.2026 bis S. 920 (letzte Anfangsfundstelle); Änderungsverordnungen S. 896–903 heute wirksam.",
-    "Bayern.Recht: Lesefassungen zu DVAsyl, § 12 BayDiV und GBestV-Bau erneut geprüft. Diese zeigten noch frühere Fassungsstände; für die heute wirksamen Änderungen sind die amtlichen Änderungstexte heranzuziehen.",
-    "Augsburger Stadtrecht: amtliche Sammlung geprüft; keine neue einschlägige Veröffentlichung festgestellt.",
-    "Augsburger Amtsblatt: Nr. 51/52 vom 22.12.2026 weiterhin jüngste gelistete Ausgabe; PDF erneut eingesehen.",
+    "BayMBl.: weiterhin bis Nr. 617 vom 30.12.2026; keine neuere gelistete Ausgabe. Änderungsbekanntmachung zu Auslandsreisekosten Nr. 616 heute wirksam.",
+    "GVBl.: weiterhin Ausgabe Nr. 24 vom 30.12.2026 bis S. 920 (letzte Anfangsfundstelle); bereits veröffentlichte Stichtage zum Jahreswechsel berücksichtigt.",
+    "Bayern.Recht: GO und § 4 ZustVAuslR abgeglichen; die abrufbaren Lesefassungen zeigten noch frühere Geltungsstände. Für den Jahreswechsel sind die amtlichen Änderungstexte maßgeblich.",
+    "Augsburger Stadtrecht: amtliche Sammlung erneut geprüft; keine neue einschlägige Veröffentlichung festgestellt.",
+    "Augsburger Amtsblatt: Nr. 51/52 vom 22.12.2026 weiterhin jüngste gelistete Ausgabe; PDF und die Stichtage der Gebührenregelungen erneut geprüft.",
     "Augsburger öffentliche Ausbildungsinformationen und Personalamt geprüft; keine neue einschlägige Änderung festgestellt.",
-    "Regierung von Schwaben: RABl. Nr. 22 vom 22.12.2026 und die auf 01.01.2027 datierte Sonderausgabe I geprüft; letztere als Ausblick. Die separate Kehrbezirkskarte Donau-Ries–Nördlingen war nicht abrufbar."
+    "Regierung von Schwaben: Nr. I/2027 (Sonderausgabe vom 01.01.2027), Anordnung zur elektronischen Bußgeldaktenführung, jetzt als Tagesmeldung; Nr. 22/2026 erneut geprüft, separate Karte Donau-Ries–Nördlingen nicht abrufbar."
   ],
   "fullMonitorUrl": "https://github.com/galgental9ps-png/Beamten-Monitor-/blob/main/index.html",
   "topics": [
     {
       "id": "latest",
       "label": "Neueste Gesetzesänderungen",
-      "intro": "Seit der verifizierten Prüfung vom 30.12.2026 wurde keine neue einschlägige Veröffentlichung festgestellt. Heute treten die Änderungen zur Papierführung von Bußgeldakten, zur Asylverteilung, zur Gebietsbestimmung Bau und zur Förderung von Reparaturinitiativen in Kraft. Das sind bereits am 30.12.2026 veröffentlichte Regelungen, keine neuen Verkündungen.",
+      "intro": "Die für den 01.01.2027 datierte Schwabener Sonderausgabe ist jetzt als Tagesmeldung erfasst. Die Papierführung gilt nur für die 40 ausdrücklich genannten Stellen und nicht allgemein für Schwaben. Außerdem greifen bereits im Dezember veröffentlichte Änderungen, darunter der freiwillige konsolidierte Kommunalabschluss, die neue Zuständigkeit bei beschleunigten Fachkräfteverfahren und neue Augsburger Abfall- und Straßenreinigungsgebühren.",
       "changes": [
+        {
+          "title": "Anordnung zur elektronischen Bußgeldaktenführung der Regierung von Schwaben",
+          "kind": "Behördenbezogene Anordnung nach § 12 Abs. 2 Satz 1 BayDiV",
+          "reference": "RABl. Schw. 2027 S. I (Nr. I, Sonderausgabe); Anordnung vom 11.12.2026",
+          "published": "01.01.2027",
+          "effective": "01.01.2027 bis einschließlich 31.12.2027; keine Rückwirkung auf Zeiträume vor dem 01.01.2027 angeordnet.",
+          "summary": "Die Anordnung sieht Papierakten für die Verfahren von 40 einzeln genannten Stellen vor. Sie umfasst auch ab dem genannten Stichtag bis Ende 2027 von anderer Stelle übermittelte elektronische Akten, die in Papierform geführt oder weitergeführt werden. Augsburg-Stadt ist in dieser Liste nicht genannt.",
+          "administrationImpact": "Bußgeldstellen müssen vor der Papierführung ihre konkrete Nennung und den Zeitraum prüfen. Die Anordnung ist keine allgemeine Ausnahme für alle Kommunen in Schwaben.",
+          "checkpoints": [
+            "Eigene Behörde in der Liste nachschlagen; für nicht genannte Stellen keine Ausnahme aus dieser Anordnung ableiten.",
+            "Eingangsdatum elektronisch übermittelter Akten und Befristung bis 31.12.2027 dokumentieren."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2027/amtsblatt_rvs_2027_i_sa-bf.pdf",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
           "kind": "Änderungsgesetz",
@@ -3232,8 +3247,23 @@
     {
       "id": "important",
       "label": "Was ist wichtig?",
-      "intro": "Seit der verifizierten Prüfung vom 30.12.2026 wurde keine neue einschlägige Veröffentlichung festgestellt. Heute treten die Änderungen zur Papierführung von Bußgeldakten, zur Asylverteilung, zur Gebietsbestimmung Bau und zur Förderung von Reparaturinitiativen in Kraft. Das sind bereits am 30.12.2026 veröffentlichte Regelungen, keine neuen Verkündungen. Die Schwabener Sonderausgabe I ist auf den 01.01.2027 datiert und bleibt heute ein Ausblick. Die separate Kehrbezirkskarte Donau-Ries–Nördlingen war weiterhin nicht abrufbar.",
+      "intro": "Die für den 01.01.2027 datierte Schwabener Sonderausgabe ist jetzt als Tagesmeldung erfasst. Die Papierführung gilt nur für die 40 ausdrücklich genannten Stellen und nicht allgemein für Schwaben. Außerdem greifen bereits im Dezember veröffentlichte Änderungen, darunter der freiwillige konsolidierte Kommunalabschluss, die neue Zuständigkeit bei beschleunigten Fachkräfteverfahren und neue Augsburger Abfall- und Straßenreinigungsgebühren. Die separat verlinkte Kehrbezirkskarte Donau-Ries–Nördlingen war weiterhin nicht abrufbar.",
       "changes": [
+        {
+          "title": "Anordnung zur elektronischen Bußgeldaktenführung der Regierung von Schwaben",
+          "kind": "Behördenbezogene Anordnung nach § 12 Abs. 2 Satz 1 BayDiV",
+          "reference": "RABl. Schw. 2027 S. I (Nr. I, Sonderausgabe); Anordnung vom 11.12.2026",
+          "published": "01.01.2027",
+          "effective": "01.01.2027 bis einschließlich 31.12.2027; keine Rückwirkung auf Zeiträume vor dem 01.01.2027 angeordnet.",
+          "summary": "Die Anordnung sieht Papierakten für die Verfahren von 40 einzeln genannten Stellen vor. Sie umfasst auch ab dem genannten Stichtag bis Ende 2027 von anderer Stelle übermittelte elektronische Akten, die in Papierform geführt oder weitergeführt werden. Augsburg-Stadt ist in dieser Liste nicht genannt.",
+          "administrationImpact": "Bußgeldstellen müssen vor der Papierführung ihre konkrete Nennung und den Zeitraum prüfen. Die Anordnung ist keine allgemeine Ausnahme für alle Kommunen in Schwaben.",
+          "checkpoints": [
+            "Eigene Behörde in der Liste nachschlagen; für nicht genannte Stellen keine Ausnahme aus dieser Anordnung ableiten.",
+            "Eingangsdatum elektronisch übermittelter Akten und Befristung bis 31.12.2027 dokumentieren."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2027/amtsblatt_rvs_2027_i_sa-bf.pdf",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
           "kind": "Änderungsgesetz",
@@ -6067,8 +6097,23 @@
     {
       "id": "changes",
       "label": "Gesetzesänderungen anzeigen",
-      "intro": "Bereits verifizierte Änderungen mit Veröffentlichungs- und Wirksamkeitsdatum. Seit 30.12.2026 keine neue einschlägige Veröffentlichung festgestellt.",
+      "intro": "Neue amtliche Bekanntmachung und bereits verifizierte Änderungen. Die für den 01.01.2027 datierte Schwabener Sonderausgabe ist jetzt als Tagesmeldung erfasst. Die Papierführung gilt nur für die 40 ausdrücklich genannten Stellen und nicht allgemein für Schwaben. Außerdem greifen bereits im Dezember veröffentlichte Änderungen, darunter der freiwillige konsolidierte Kommunalabschluss, die neue Zuständigkeit bei beschleunigten Fachkräfteverfahren und neue Augsburger Abfall- und Straßenreinigungsgebühren.",
       "changes": [
+        {
+          "title": "Anordnung zur elektronischen Bußgeldaktenführung der Regierung von Schwaben",
+          "kind": "Behördenbezogene Anordnung nach § 12 Abs. 2 Satz 1 BayDiV",
+          "reference": "RABl. Schw. 2027 S. I (Nr. I, Sonderausgabe); Anordnung vom 11.12.2026",
+          "published": "01.01.2027",
+          "effective": "01.01.2027 bis einschließlich 31.12.2027; keine Rückwirkung auf Zeiträume vor dem 01.01.2027 angeordnet.",
+          "summary": "Die Anordnung sieht Papierakten für die Verfahren von 40 einzeln genannten Stellen vor. Sie umfasst auch ab dem genannten Stichtag bis Ende 2027 von anderer Stelle übermittelte elektronische Akten, die in Papierform geführt oder weitergeführt werden. Augsburg-Stadt ist in dieser Liste nicht genannt.",
+          "administrationImpact": "Bußgeldstellen müssen vor der Papierführung ihre konkrete Nennung und den Zeitraum prüfen. Die Anordnung ist keine allgemeine Ausnahme für alle Kommunen in Schwaben.",
+          "checkpoints": [
+            "Eigene Behörde in der Liste nachschlagen; für nicht genannte Stellen keine Ausnahme aus dieser Anordnung ableiten.",
+            "Eingangsdatum elektronisch übermittelter Akten und Befristung bis 31.12.2027 dokumentieren."
+          ],
+          "sourceUrl": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/rabl2027/amtsblatt_rvs_2027_i_sa-bf.pdf",
+          "consolidatedUrl": ""
+        },
         {
           "title": "Gesetz zur Änderung der Gemeindeordnung und weiterer Rechtsvorschriften",
           "kind": "Änderungsgesetz",
